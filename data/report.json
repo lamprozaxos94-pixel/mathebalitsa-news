@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798812071977,
+   "m": "write",
+   "w": 5,
+   "s": 2,
+   "e": 15
+  },
+  {
    "at": 1798809054547,
    "m": "write",
    "w": 0,
@@ -692,57 +699,104 @@
    "w": 5,
    "s": 3,
    "e": 3
-  },
-  {
-   "at": 1798476586604,
-   "m": "write",
-   "w": 6,
-   "s": 2,
-   "e": 11
   }
  ],
  "last": {
-  "at": 1798809054547,
+  "at": 1798812071977,
   "feeds": {
+   "Gazzetta": 47,
+   "Athletic.gr": 20,
    "Metrosport": 50,
+   "to10": 20,
    "Athletiko": 50,
-   "BasketNews": "ERR HTTP 403",
-   "ESPN NBA (en)": 21,
-   "90min (en)": 90,
-   "Sky Sports (en)": 10,
+   "Sportal": 20,
+   "Sportime": 50,
+   "Novasports": 50,
+   "Eurohoops (en)": 20,
+   "Eurohoops": 20,
+   "BasketNews (en)": 10,
+   "Sky Sports (en)": 11,
+   "ESPN NBA (en)": 0,
    "RealGM (en)": 31,
    "BBC Sport (en)": 77,
-   "Sportime": 50,
-   "Athletic.gr": 20,
-   "Kingsport": "ERR HTTP 415",
-   "to10": 20,
-   "Enwsi": 0,
-   "inPAOK": 20,
-   "Sportal": 20,
-   "Novasports": 50,
-   "Eurohoops": 20,
-   "Eurohoops (en)": 20,
-   "Gazzetta": 47,
+   "Enwsi": 20,
+   "90min (en)": 90,
+   "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
-   "ΕΡΤ Sports": 35
+   "inPAOK": 20,
+   "Kingsport": 20
   },
-  "picked": 2,
-  "written": [],
-  "skipped": [],
-  "errors": [],
-  "foreignJoined": 1,
-  "notSerious": 111,
+  "picked": 12,
+  "written": [
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ράζβαν Λουτσέσκου: «Έχω αλλάξει ως άνθρωπος μετά τον θάνατο του πατέρα μου – Υπέφερα φεύγοντας από τον ΠΑΟΚ»",
+    "src": "Enwsi, to10, Sportal, Metrosport, Athletiko"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Η Μπαρτσελόνα ανακοίνωσε την πρόσληψη του Πάολο Γκαλμπιάτι",
+    "src": "Athletiko, Eurohoops, BasketNews"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ο Άρης εξετάζει την περίπτωση του Τόμας Σατοράνσκι",
+    "src": "to10, Athletiko"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Νίκολιτς: «Δεν είμαι συνωμοσιολόγος, αλλά έχω σοβαρές υποψίες για τις διοικητικές εξελίξεις στην Παρτίζαν»",
+    "src": "ΕΡΤ Sports, Athletiko"
+   },
+   {
+    "slug": "mpartselona-kindynos-montzouik-100-ekat",
+    "t": "Μπαρτσελόνα: Κίνδυνος να μείνει όλη τη σεζόν στο Μονζουίκ και ζημιά 100 εκατ. ευρώ",
+    "src": "Enwsi, Novasports"
+   }
+  ],
+  "skipped": [
+   {
+    "t": "Χρήστος Τζόλης: Η μεγάλη άνοδος στη λίστα αξιολόγησης των θερινών μεταγραφών της Premier League",
+    "why": "δέθηκε με το θέμα «The Athletic: Οι κορυφαίες καλοκαιρινές μεταγραφές της Premier League – Πού βρίσκονται Τζολάκης και Τζόλης» (+1 πηγές)"
+   },
+   {
+    "t": "Κίνδυνος για την Μπαρτσελόνα να μείνει έναν χρόνο εκτός «Καμπ Νου» – Ζημιά 100 εκατ. ευρώ",
+    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιέχει ενότητα με στατιστικά ομάδας (La Liga, Ευρωλίγκα) που είναι άσχετα με το κύριο θέμα της ανακατασκευής του γηπέδου."
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "github openai/gpt-4.1: 200 {}",
+   "github openai/gpt-4o: 200 {}",
+   "github openai/gpt-4.1-mini: 200 {}",
+   "επιμελητής: δεν απάντησε — ξανά στον επόμενο έλεγχο"
+  ],
+  "foreignJoined": 2,
+  "notSerious": 137,
   "foreignOnly": {
-   "candidates": 2,
+   "candidates": 4,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-lite-latest": 3
+  },
   "mode": "write",
-  "queue": 77
+  "queue": 80
  },
  "lastReview": {
-  "at": 1798807953952,
+  "at": 1798812071977,
   "pub": 1,
   "upd": 0,
-  "q": 81
+  "q": 80
  }
 }

@@ -1,5 +1,5 @@
 {
- "at": 1798809054547,
+ "at": 1798812071977,
  "apprOk": true,
  "items": [
   {
@@ -1074,10 +1074,12 @@
    "t": "The Athletic: Οι κορυφαίες καλοκαιρινές μεταγραφές της Premier League – Πού βρίσκονται Τζολάκης και Τζόλης",
    "slug": "",
    "src": [
-    "Sportal"
+    "Sportal",
+    "Metrosport"
    ],
    "urls": [
-    "https://www.sportal.gr/podosfairo/article/the-athletic-oi-koryfaies-kalokairines-metagrafes-tis-premier-league-pou-vriskontai-tzolakis-kai-tzolis"
+    "https://www.sportal.gr/podosfairo/article/the-athletic-oi-koryfaies-kalokairines-metagrafes-tis-premier-league-pou-vriskontai-tzolakis-kai-tzolis",
+    "https://www.metrosport.gr/christos-tzolis-i-megali-anodos-sti-lista-axiologisis-ton-therinon-metagrafon-tis-premier-league-1338884"
    ],
    "at": 1798807953952
   },
@@ -1093,6 +1095,72 @@
     "https://www.gazzetta.gr/basketball/nba/2599450/pelikans-leikers-111-116-niki-me-mageia-ntontsits"
    ],
    "at": 1798807953952
+  },
+  {
+   "id": "1nh0pjm",
+   "kind": "new",
+   "t": "Ράζβαν Λουτσέσκου: «Έχω αλλάξει ως άνθρωπος μετά τον θάνατο του πατέρα μου – Υπέφερα φεύγοντας από τον ΠΑΟΚ»",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "to10",
+    "Sportal",
+    "Metrosport",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899028/podosfairo/razvan-loutseskou-echo-allaxei-os-anthropos-meta-ton-thanato-tou-patera-mou-ypefera-fevgodas-apo-ton-paok.html",
+    "https://www.to10.gr/podosfero/superleague/4532236/sygklonistikos-loutseskou-i-chiroteri-chronia-pou-echo-zisi-ypefera-otan-efyga-apo-ton-paok/",
+    "https://www.sportal.gr/podosfairo/article/sygklonizei-o-loutseskou-to-2026-itan-i-cheiroteri-chronia-tis-zois-mou-ypefera-otan-efyga-apo-ton-paok"
+   ],
+   "at": 1798812071977
+  },
+  {
+   "id": "12zd8ng",
+   "kind": "new",
+   "t": "Η Μπαρτσελόνα ανακοίνωσε την πρόσληψη του Πάολο Γκαλμπιάτι",
+   "slug": "",
+   "src": [
+    "Athletiko",
+    "Eurohoops",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/i-mpartselona-anakoinose-tin-proslipsi-toy-paolo-gkalmpiati-125781",
+    "https://www.eurohoops.net/en/euroleague/2058126/paolo-galbiati-has-a-deal-with-barcelona-to-replace-sekulic/",
+    "https://basketnews.com/news-262207-barcelona-fire-aleksander-sekulic-hire-paolo-galbiati.html"
+   ],
+   "at": 1798812071977
+  },
+  {
+   "id": "1bgvb69",
+   "kind": "new",
+   "t": "Ο Άρης εξετάζει την περίπτωση του Τόμας Σατοράνσκι",
+   "slug": "",
+   "src": [
+    "to10",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.to10.gr/basket/eurocup/4532245/o-aris-exetazi-tin-periptosi-tou-tomas-satoranski/",
+    "https://www.athletiko.gr/psachnetai-o-aris-stin-agora-sti-lista-i-periptosi-satoranski-125774"
+   ],
+   "at": 1798812071977
+  },
+  {
+   "id": "lz86sh",
+   "kind": "new",
+   "t": "Νίκολιτς: «Δεν είμαι συνωμοσιολόγος, αλλά έχω σοβαρές υποψίες για τις διοικητικές εξελίξεις στην Παρτίζαν»",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/podosfairo/diethni-podosfairo/nikolits-den-eimai-synomosiologos-alla-exo-sovares-ypopsies-gia-tis-dioikitikes-ekselikseis-stin-partizan/",
+    "https://www.athletiko.gr/nikolits-den-eimai-synomosiologos-alla-echo-sovares-ypopsies-gia-tis-dioikitikes-exelixeis-stin-partizan-125751"
+   ],
+   "at": 1798812071977
   }
  ]
 }
