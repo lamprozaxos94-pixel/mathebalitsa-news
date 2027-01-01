@@ -1,5 +1,5 @@
 {
- "at": 1798833698446,
+ "at": 1798837270533,
  "apprOk": true,
  "items": [
   {
@@ -21,19 +21,6 @@
     "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
    ],
    "at": 1798718476032
-  },
-  {
-   "id": "11pavie",
-   "kind": "new",
-   "t": "Ρεάλ Μαδρίτης: Παρακολουθεί στενά Αμερικανό σκόρερ!",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15318702/real-madritis-parakolouthei-stena-amerikano-skorer/"
-   ],
-   "at": 1798750868026
   },
   {
    "id": "189ivcs",
@@ -959,7 +946,9 @@
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
     "Novasports",
-    "ESPN NBA"
+    "ΕΡΤ Sports",
+    "Sportal",
+    "BasketNews"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
@@ -1078,11 +1067,14 @@
    "slug": "",
    "src": [
     "to10",
-    "Novasports"
+    "Novasports",
+    "Metrosport",
+    "Enwsi"
    ],
    "urls": [
     "https://www.to10.gr/podosfero/superleague/4532725/symfonise-me-ti-sarleroua-gia-ton-ebeba-o-panathinaikos-to-poso-tis-metagrafis/",
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320157/o-panathinaikos-symfonise-me-sarleroua-gia-empempa-to-kostos-metagrafis/"
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320157/o-panathinaikos-symfonise-me-sarleroua-gia-empempa-to-kostos-metagrafis/",
+    "https://www.metrosport.gr/symfonia-panathinaikoy-me-sarleroya-gia-ton-empempa-1338920"
    ],
    "at": 1798832887577
   },
@@ -1161,12 +1153,10 @@
    "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
    "slug": "sakil-o-nil-giokis-leikers",
    "src": [
-    "Novasports",
-    "Eurohoops"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/",
-    "https://www.eurohoops.net/en/aba/2058193/chinese-prospect-boxin-zhao-joins-nikola-jokics-former-club-in-serbia/"
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/"
    ],
    "at": 1798833698446
   },
@@ -1176,12 +1166,10 @@
    "t": "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο",
    "slug": "",
    "src": [
-    "ΕΡΤ Sports",
-    "ESPN NBA"
+    "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://www.ertsports.gr/mpasket/nba/mvp-nba-paramenei-protos-o-gouempaniama-anevike-tritos-o-flagk-epese-pemptos-o-antetokounmpo/",
-    "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
+    "https://www.ertsports.gr/mpasket/nba/mvp-nba-paramenei-protos-o-gouempaniama-anevike-tritos-o-flagk-epese-pemptos-o-antetokounmpo/"
    ],
    "at": 1798833698446
   },
@@ -1191,14 +1179,83 @@
    "t": "Σισκάουσκας για τον χαμένο τελικό κόντρα στον Ολυμπιακό το 2012: «Άφησέ με να παίξω και ίσως να μη χρειάζονταν οι τελευταίες βολές»",
    "slug": "",
    "src": [
-    "Novasports",
-    "Eurohoops"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320131/siskaouskas-gia-ton-xameno-teliko-kontra-ston-olympiako-to-2012-afise-me-na-paikso-kai-isos-na-mi-xreiazontan-oi-teleytaies-voles/",
-    "https://www.eurohoops.net/en/fiba-champions-league/2058253/joventut-sign-kaodirichi-akobundu-ehiogu-on-loan-from-zalgiris/"
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320131/siskaouskas-gia-ton-xameno-teliko-kontra-ston-olympiako-to-2012-afise-me-na-paikso-kai-isos-na-mi-xreiazontan-oi-teleytaies-voles/"
    ],
    "at": 1798833698446
+  },
+  {
+   "id": "syp1mv",
+   "kind": "new",
+   "t": "«Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα»",
+   "slug": "",
+   "src": [
+    "Athletiko",
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/o-paok-thelei-daneiko-ton-royi-silva-125816",
+    "https://www.gazzetta.gr/football/superleague/2599557/paok-thelei-daneiko-ton-royi-silba-polisi-zita-i-sportingk"
+   ],
+   "at": 1798837270533
+  },
+  {
+   "id": "10umv61",
+   "kind": "new",
+   "t": "Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι",
+   "slug": "",
+   "src": [
+    "Sportal",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/apo-ti-zalgkiris-stin-bantalona-o-kaontiritsi",
+    "https://basketnews.com/news-262254-kaodirichi-akobundu-ehiogu-leaves-zalgiris-on-loan.html"
+   ],
+   "at": 1798837270533
+  },
+  {
+   "id": "144ud1p",
+   "kind": "new",
+   "t": "Παναθηναϊκός: Ο Νίστρουπ έφερε ρεκόρ 15ετίας στο ΟΑΚΑ!",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320255/panathinaikos-o-nistroup-efere-rekor-15etias-sto-oaka/"
+   ],
+   "at": 1798837270533
+  },
+  {
+   "id": "f68bxd",
+   "kind": "new",
+   "t": "Πώς ο νέος Νόμος για τα Εργασιακά Δικαιώματα επηρεάζει την Premier League",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899113/podosfairo/pos-o-neos-nomos-gia-ta-ergasiaka-dikaiomata-epireazei-tin-premier-league.html",
+    "https://www.athletiko.gr/pos-o-neos-nomos-gia-ta-ergasiaka-dikaiomata-epireazei-tin-premier-league-apo-tin-proti-mera-toy-2027-125809"
+   ],
+   "at": 1798837270533
+  },
+  {
+   "id": "1wu86ow",
+   "kind": "upd",
+   "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
+   "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
+   "src": [
+    "Athletic.gr"
+   ],
+   "urls": [
+    "https://www.athletic.gr/europe-football/1072062-upegrapse-sti-napoli-o-20chronos-antre-louiz/"
+   ],
+   "at": 1798837270533
   }
  ]
 }
