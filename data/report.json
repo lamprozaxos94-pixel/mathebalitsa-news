@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798829057916,
+   "m": "write",
+   "w": 0,
+   "s": 1,
+   "e": 0
+  },
+  {
    "at": 1798828926450,
    "m": "write",
    "w": 7,
@@ -692,119 +699,47 @@
    "w": 4,
    "s": 2,
    "e": 0
-  },
-  {
-   "at": 1798534878359,
-   "m": "write",
-   "w": 4,
-   "s": 8,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798828926450,
+  "at": 1798829057916,
   "feeds": {
    "Metrosport": 50,
-   "Sportime": 50,
    "Athletiko": 50,
+   "Sportime": 50,
    "Gazzetta": 48,
+   "Athletic.gr": 20,
    "Eurohoops (en)": 20,
-   "Eurohoops": 20,
+   "ESPN NBA (en)": 0,
    "Sky Sports (en)": 12,
-   "BasketNews": "ERR HTTP 403",
+   "BasketNews (en)": 10,
+   "to10": 20,
    "RealGM (en)": 31,
    "90min (en)": 90,
-   "ESPN NBA (en)": 21,
    "BBC Sport (en)": 72,
-   "to10": 20,
-   "Enwsi": 0,
-   "Novasports": 50,
-   "Athletic.gr": 20,
    "Sportal": 20,
-   "Kingsport": "ERR HTTP 415",
+   "Eurohoops": 20,
+   "Novasports": 50,
    "inPAOK": 20,
+   "Enwsi": 20,
    "Ola Prasina 1908": 10,
+   "Kingsport": 20,
    "ΕΡΤ Sports": 35
   },
-  "picked": 11,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Μαρίν: «2026 ήσουν ξεχωριστό»",
-    "src": "Sportal, Eurohoops"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ρεάλ Μαδρίτης: Κοντά στην απόκτηση του Τζόνι Ντέιβις",
-    "src": "ΕΡΤ Sports, Eurohoops"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ολυμπιακός: Πώς δουλεύει το δίδυμο Αντόνιο Κορδόν και Τζόφρι Μονκαντά",
-    "src": "Sportime, Athletiko"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Λίβερπουλ: Παραμένει εκτός ο Φαν Ντάικ, άγνωστο πότε θα επιστρέψει",
-    "src": "Athletic.gr, ΕΡΤ Sports"
-   },
-   {
-    "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-    "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA» (ενημέρωση)",
-    "src": "Athletiko, Novasports, Eurohoops, Gazzetta, Enwsi"
-   },
-   {
-    "slug": "panathinaikos-gigantonetai-entos-ki-ektos-gipedou",
-    "t": "Παναθηναϊκός: Γιγαντώνεται εντός κι εκτός γηπέδου",
-    "src": "Gazzetta"
-   },
-   {
-    "slug": "los-antzeles-leikers-polisi-12-5-dis-dolaria",
-    "t": "Οριστική συμφωνία για την πώληση των Λος Άντζελες Λέικερς (ενημέρωση)",
-    "src": "Novasports, Sportal"
-   }
-  ],
+  "picked": 8,
+  "written": [],
   "skipped": [
    {
-    "t": "ΣOK με Έντρικ στη Ρεάλ",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "ΟΦΗ: Τρεις ομάδες από το εξωτερικό για τον Κωνσταντίνο Κωστούλα",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Όσιμεν: «Τρεις μήνες δεν παίρνω μισθό – Αν δεν ήμουν εγώ… »",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Τρίσταν Βούκσεβιτς: Θα μπορούσε να παίξει στην Ελλάδα; – Όλα τα δεδομένα",
-    "why": "δέθηκε με το θέμα «Ελεύθερος ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς» (+2 πηγές)"
+    "t": "Το «αντίο» του Στιβ Κερ στον Ντρέιμοντ Γκριν",
+    "why": "δέθηκε με το θέμα «Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς» (+2 πηγές)"
    }
   ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 5,
-  "notSerious": 113,
+  "errors": [],
+  "foreignJoined": 4,
+  "notSerious": 114,
   "foreignOnly": {
-   "candidates": 6,
+   "candidates": 4,
    "kept": 0
-  },
-  "wby": {
-   "gemini-flash-lite-latest": 6
   },
   "mode": "write",
   "queue": 85

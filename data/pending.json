@@ -1,5 +1,5 @@
 {
- "at": 1798828926450,
+ "at": 1798829057916,
  "apprOk": true,
  "items": [
   {
@@ -1096,10 +1096,13 @@
    "t": "Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς",
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
-    "Novasports"
+    "Novasports",
+    "BasketNews"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/"
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319936/to-antio-tou-stiv-ker-ston-ntreimont-gkrin/",
+    "https://basketnews.com/news-262253-spurs-forward-to-miss-his-first-game-in-nearly-three-years.html"
    ],
    "at": 1798826473444
   },
@@ -1122,12 +1125,10 @@
    "t": "Μαρίν: «2026 ήσουν ξεχωριστό»",
    "slug": "",
    "src": [
-    "Sportal",
-    "Eurohoops"
+    "Sportal"
    ],
    "urls": [
-    "https://www.sportal.gr/podosfairo/article/marin-2026-isoun-xechoristo",
-    "https://www.eurohoops.net/en/fiba-champions-league/2058241/rytas-vilnius-appoints-kazys-maksvytis-as-head-coach/"
+    "https://www.sportal.gr/podosfairo/article/marin-2026-isoun-xechoristo"
    ],
    "at": 1798828926450
   },
@@ -1137,12 +1138,10 @@
    "t": "Ρεάλ Μαδρίτης: Κοντά στην απόκτηση του Τζόνι Ντέιβις",
    "slug": "",
    "src": [
-    "ΕΡΤ Sports",
-    "Eurohoops"
+    "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://www.ertsports.gr/mpasket/euroleague/real-madritis-konta-stin-apoktisi-tou-tzoni-nteivis/",
-    "https://www.eurohoops.net/en/euroleague/2058221/real-madrid-reportedly-reach-agreement-with-johnny-davis/"
+    "https://www.ertsports.gr/mpasket/euroleague/real-madritis-konta-stin-apoktisi-tou-tzoni-nteivis/"
    ],
    "at": 1798828926450
   },
@@ -1156,7 +1155,7 @@
     "Athletiko"
    ],
    "urls": [
-    "https://sportime.gr/podosfairo/olimpiakos-pos-doulevi-to-didimo-antonio-kordon-ke-tzofri-monkanta?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://sportime.gr/podosfairo/olimpiakos-pos-doulevi-to-didimo-antonio-kordon-ke-tzofri-monkanta",
     "https://www.athletiko.gr/olympiakos-to-triptycho-dioikisi-kordon-monkanta-125755"
    ],
    "at": 1798828926450
@@ -1182,12 +1181,10 @@
    "t": "Ελεύθερος ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
    "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
    "src": [
-    "Sportal",
-    "ESPN NBA"
+    "Sportal"
    ],
    "urls": [
-    "https://www.sportal.gr/basket/article/tristan-vouksevits-tha-borouse-na-paixei-stin-ellada-ola-ta-dedomena",
-    "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards"
+    "https://www.sportal.gr/basket/article/tristan-vouksevits-tha-borouse-na-paixei-stin-ellada-ola-ta-dedomena"
    ],
    "at": 1798828926450
   }
