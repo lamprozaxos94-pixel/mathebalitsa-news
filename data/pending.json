@@ -1,5 +1,5 @@
 {
- "at": 1798821582846,
+ "at": 1798821953902,
  "apprOk": true,
  "items": [
   {
@@ -688,8 +688,7 @@
     "Metrosport",
     "Sportal",
     "Novasports",
-    "Eurohoops",
-    "Athletiko"
+    "Eurohoops"
    ],
    "urls": [
     "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869",
@@ -1050,21 +1049,6 @@
    "at": 1798815675270
   },
   {
-   "id": "i1cj3l",
-   "kind": "new",
-   "t": "Δεν εγκαταλείπει το όνειρο του NBA ο Χιφί: «Είμαι καλύτερος από πολλούς παίκτες εκεί»",
-   "slug": "",
-   "src": [
-    "Athletiko",
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/den-egkataleipei-to-oneiro-toy-nba-o-chifi-eimai-kalyteros-apo-polloys-paiktes-ekei-125792",
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319889/ifi-eimai-kalyteros-apo-pollous-paiktes-tou-nba/"
-   ],
-   "at": 1798819271324
-  },
-  {
    "id": "z7chc5",
    "kind": "new",
    "t": "Το πιο τρελό ρεπορτάζ του Ρομάνο: «Με έπαιρναν επίμονα τηλέφωνο από την Μπάγερν»",
@@ -1091,32 +1075,6 @@
     "https://www.gazzetta.gr/basketball/nba/2599519/nba-neo-rekor-gia-ton-astamatito-ntontsits-me-toys-leikers"
    ],
    "at": 1798819271324
-  },
-  {
-   "id": "scdix6",
-   "kind": "new",
-   "t": "Άδεια τέλος στην ΑΕΚ: Η επιστροφή στις προπονήσεις, οι μεταγραφές και το πρόγραμμα του Ιανουαρίου που κρίνει τους στόχους",
-   "slug": "",
-   "src": [
-    "to10"
-   ],
-   "urls": [
-    "https://www.to10.gr/podosfero/superleague/4532380/adia-telos-stin-aek-i-epistrofi-stis-proponisis-i-metagrafes-ke-to-programma-tou-ianouariou-pou-krini-tous-stochous/"
-   ],
-   "at": 1798819271324
-  },
-  {
-   "id": "mhm0ny",
-   "kind": "new",
-   "t": "EuroLeague: Οι πέντε αλλαγές προπονητών και η τεράστια αστάθεια που παρατηρείται σε σχέση με τα προηγούμενα χρόνια",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599524/euroleague-oi-pente-allages-proponiton-kai-i-terastia-astatheia-poy"
-   ],
-   "at": 1798819966535
   },
   {
    "id": "6toyv2",
@@ -1169,7 +1127,7 @@
     "Novasports"
    ],
    "urls": [
-    "https://sportime.gr/podosfairo/paok-antagonismos-apo-to-exoteriko-gia-chorche-pompo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://sportime.gr/podosfairo/paok-antagonismos-apo-to-exoteriko-gia-chorche-pompo",
     "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319911/panathinaikos-kai-paok-gia-pompo/"
    ],
    "at": 1798821582846
@@ -1180,12 +1138,10 @@
    "t": "Αργεί η επιστροφή του Φαν Ντάικ",
    "slug": "",
    "src": [
-    "Novasports",
-    "Sky Sports"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319844/argei-i-epistrofi-tou-fan-ntaik/",
-    "https://www.skysports.com/football/news/12040/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football"
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319844/argei-i-epistrofi-tou-fan-ntaik/"
    ],
    "at": 1798821582846
   },
