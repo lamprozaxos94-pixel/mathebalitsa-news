@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798833081154,
+   "m": "write",
+   "w": 0,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798832887577,
    "m": "write",
    "w": 8,
@@ -692,160 +699,42 @@
    "w": 4,
    "s": 5,
    "e": 4
-  },
-  {
-   "at": 1798541496591,
-   "m": "write",
-   "w": 4,
-   "s": 5,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798832887577,
+  "at": 1798833081154,
   "feeds": {
+   "to10": 20,
    "Gazzetta": 47,
+   "Metrosport": 50,
    "Athletiko": 50,
    "Sportime": 50,
-   "Sportal": 20,
-   "Metrosport": 50,
-   "to10": 20,
    "Eurohoops (en)": 20,
-   "Athletic.gr": 20,
-   "Sky Sports (en)": 9,
-   "Novasports": 50,
-   "90min (en)": 90,
-   "ESPN NBA (en)": 0,
-   "RealGM (en)": 31,
-   "BBC Sport (en)": 68,
-   "Enwsi": 20,
-   "Ola Prasina 1908": 10,
    "Eurohoops": 20,
+   "Sky Sports (en)": 9,
    "BasketNews (en)": 10,
-   "ΕΡΤ Sports": 35,
+   "RealGM (en)": 31,
+   "ESPN NBA (en)": 0,
+   "BBC Sport (en)": 68,
+   "90min (en)": 90,
+   "Sportal": 20,
+   "Novasports": 50,
+   "Enwsi": 20,
+   "Athletic.gr": 20,
+   "Ola Prasina 1908": 10,
    "inPAOK": 20,
+   "ΕΡΤ Sports": 35,
    "Kingsport": 20
   },
-  "picked": 9,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Κουτλουάι: «Ο Φρανσίσκο ήταν σαν φάντασμα στο παρκέ, η αντίδραση του Ομπράντοβιτς ήταν φυσιολογική»",
-    "src": "ΕΡΤ Sports, Ola Prasina 1908, Eurohoops, Gazzetta, Athletiko"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Παναθηναϊκός: Μια ανάσα από τη συμφωνία με τον Φρέντι Εμπεμπά",
-    "src": "ΕΡΤ Sports, Sportal"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "«Συμφώνησε με τη Σαρλερουά για τον Εμπεμπά ο Παναθηναϊκός – Το ποσό της μεταγραφής»",
-    "src": "to10, Novasports"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Φενέρμπαχτσε: Παρελθόν ο Μακσβίτις, ανακοινώθηκε από τη Ρίτας",
-    "src": "Gazzetta, Athletiko"
-   },
-   {
-    "slug": "real-madriti-konta-ston-tzoni-nteivis",
-    "t": "Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις",
-    "src": "ΕΡΤ Sports"
-   },
-   {
-    "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-    "t": "Τρίσταν Βούκσεβιτς: Θα μπορούσε να παίξει στην Ελλάδα; (ενημέρωση)",
-    "src": "ΕΡΤ Sports, Athletic.gr, Metrosport, Sportal"
-   },
-   {
-    "slug": "sakil-o-nil-giokis-leikers",
-    "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
-    "src": "Gazzetta, Enwsi, Athletiko"
-   },
-   {
-    "slug": "senaria-gia-nterozan-sper-h-mpaks-gianni",
-    "t": "Σενάρια για ΝτεΡόζαν: Σπερς ή Μπακς του Γιάννη;",
-    "src": "Novasports"
-   }
-  ],
-  "skipped": [
-   {
-    "t": "Το αντίο του Ματσάρι στον κόσμο του Ηρακλή",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "ΟΦΗ: Ένα ιστορικό 2026 σε αριθμούς – Μια χρονιά χαραγμένη στην ιστορία του! | PICS",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Βαλένθια: Αποχωρεί πρώην Πειραιώτες!",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Απαλλάχθηκε από τον αθλητικό δικαστή του ΕΣΑΚΕ ο Γιώργος Μπαρτζώκας για το παιχνίδι με την ΑΕΚ",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Αν γυρίσει, τελείωσε: Ο Ευρωπαίος παικταράς του NBA που σκέφτεται επιστροφή στη EuroLeague",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Το Big 5 έσπασε το φράγμα των 200 εκατομμυρίων ευρώ για μεταγραφές μέσα στο 2026",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "ΠΑΟΚ: Αποχαιρέτησε το 2026 με backstage στιγμές από το Xmas Project",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Χίφι: «Είμαι καλύτερος από πολλούς παίκτες του ΝΒΑ, κάποια στιγμή θα έρθει η ευκαιρία μου»",
-    "why": "δέθηκε με το θέμα «Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»» (+2 πηγές)"
-   },
-   {
-    "t": "Σακίλ Ο' Νιλ: «Έχω ακούσει φήμες πως ο Γιόκιτς θα πάει στο Λος Άντζελες...»",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο παρουσιάζει τη φήμη για μετακίνηση του Γιόκιτς μαζί με τον Ντόντσιτς ως τετελεσμένο γεγονός στη δήλωση, ενώ οι πηγές αναφέρουν απλώς φήμες που άκουσε ο Σακίλ Ο' Νιλ."
-   },
-   {
-    "t": "Κούρσα MVP στο NBA: Η άνοδος του Φλαγκ, η υποχώρηση του Γιάννη και η κορυφή!",
-    "why": "λείπει τίτλος/εισαγωγή/κείμενο"
-   },
-   {
-    "t": "Συμπαίκτης του Γιάννη ο Ντερόζαν;",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιέχει αυτούσιες αντιγραμμένες φράσεις από την πηγή. · Το άρθρο περιέχει ενότητα με 'Δεδομένα ομάδων' που αποτελεί δικό μας σχόλιο/προσθήκη εκτός πηγής (παρότι βασίζεται στα δεδομένα μας, δεν υπήρχε στο αρχικό δομημένο κείμενο του άρθρου)."
-   }
-  ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
+  "picked": 4,
+  "written": [],
+  "skipped": [],
+  "errors": [],
   "foreignJoined": 2,
-  "notSerious": 116,
+  "notSerious": 117,
   "foreignOnly": {
    "candidates": 4,
    "kept": 0
-  },
-  "wby": {
-   "gemini-flash-lite-latest": 10
   },
   "mode": "write",
   "queue": 83
