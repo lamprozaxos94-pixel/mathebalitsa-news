@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798826473444,
+   "m": "write",
+   "w": 4,
+   "s": 9,
+   "e": 2
+  },
+  {
    "at": 1798822873163,
    "m": "write",
    "w": 7,
@@ -692,86 +699,88 @@
    "w": 4,
    "s": 6,
    "e": 0
-  },
-  {
-   "at": 1798527673432,
-   "m": "write",
-   "w": 5,
-   "s": 8,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798822873163,
+  "at": 1798826473444,
   "feeds": {
    "Gazzetta": 48,
-   "Metrosport": 50,
-   "Sportime": 50,
-   "to10": 20,
-   "Sportal": 20,
-   "Athletiko": 50,
-   "Eurohoops (en)": 20,
-   "Eurohoops": 20,
    "Athletic.gr": 20,
-   "BasketNews (en)": 10,
-   "Sky Sports (en)": 8,
+   "Metrosport": 50,
+   "Athletiko": 50,
+   "Sportime": 50,
+   "Sportal": 20,
+   "to10": 20,
    "Novasports": 50,
-   "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
+   "Eurohoops (en)": 20,
+   "Sky Sports (en)": 12,
+   "BasketNews (en)": 10,
    "90min (en)": 90,
-   "BBC Sport (en)": 79,
+   "ESPN NBA (en)": 0,
    "Enwsi": 20,
+   "RealGM (en)": 31,
+   "BBC Sport (en)": 72,
    "inPAOK": 20,
+   "Eurohoops": 20,
    "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
    "Kingsport": 20
   },
-  "picked": 8,
+  "picked": 13,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "«Παγώνια» για Ευρώπη!",
-    "src": "Novasports, Eurohoops"
+    "t": "EuroLeague: Το buzzer-beater του Βεζένκοβ κόντρα στη Μακάμπι, το πιο τρελό σουτ της χρονιάς",
+    "src": "Gazzetta, Eurohoops"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Παναθηναϊκός: Το «ντόμινο» που μπορεί να προκαλέσει η μεταγραφή του Εμπεμπά! – Τα χρήματα ανά θέση",
-    "src": "Ola Prasina 1908"
+    "t": "«Ρίβερ για Ντομίνγκες – Παρακολουθεί τις εξελίξεις και ο Ολυμπιακός!»",
+    "src": "Novasports, ΕΡΤ Sports"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Υπογράφηκε το deal για την πώληση των Λέικερς!",
+    "t": "Μπαρτσελόνα: Επιστρέφει ο Γιαμάλ",
     "src": "Novasports"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Παναθηναϊκός: Τι αλλάζει στα μεταγραφικά από σήμερα!",
-    "src": "Ola Prasina 1908"
-   },
-   {
-    "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-    "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
-    "src": "Athletiko, Novasports"
-   },
-   {
-    "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
-    "t": "ΑΕΚ: Επιστροφή στα Σπάτα, μεταγραφές και απαιτητικός Ιανουάριος",
-    "src": "to10"
-   },
-   {
-    "slug": "euroleague-i-pempti-allagi-proponiti-stin-mpartselona",
-    "t": "EuroLeague: Η 5η αλλαγή προπονητή στην [Βαθμολογία Ευρωλίγκα](/prognostika/vathmologia-euroleague)",
+    "t": "Παναθηναϊκός: Γιγαντώνεται εντός κι εκτός γηπέδου",
     "src": "Gazzetta"
    }
   ],
   "skipped": [
    {
-    "t": "Άδεια τέλος στην ΑΕΚ: Η επιστροφή στις προπονήσεις, οι μεταγραφές και το πρόγραμμα του Ιανουαρίου που κρίνει τους στόχους",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο ανακατεύει τη Basket League η οποία δεν αναφέρεται στις πηγές."
+    "t": "ΠΑΟΚ: Το εμπόδιο της Σπόρτινγκ για τον Ρουί Σίλβα και η πίεση του χρόνου",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "EuroLeague: Οι πέντε αλλαγές προπονητών και η τεράστια αστάθεια που παρατηρείται σε σχέση με τα προηγούμενα χρόνια",
-    "why": "ο επιμελητής διόρθωσε: Λανθασμένοι σύνδεσμοι: Η Μπαρτσελόνα συνδέεται με τη βαθμολογία της Ευρωλίγκας αντί για τη σελίδα της ομάδας."
+    "t": "Η Ρεάλ Μαδρίτης απέκτησε τον 16χρονο Τζέι-Τζέι Γκάμπριελ από την Μάντσεστερ Γιουνάιτεντ",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Παναθηναϊκός: Το «ευχαριστώ» της ΚΑΕ στους φιλάθλους για τη στήριξη μέσα στο 2026",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Εντζάι: «Έκανα τη σωστή επιλογή με τον Ολυμπιακό, δεν αγχώνεσαι δίπλα σε Φουρνιέ και Βεζένκοφ – Οι οπαδοί είναι… τρελοί»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Το ελληνικό μπάσκετ δεν επιστρέφει απλώς, αλλάζει επίπεδο",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Χίφι καλεί… NBA: “Είμαι καλύτερος από πολλούς παίκτες του”",
+    "why": "δέθηκε με το θέμα «Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»» (+3 πηγές)"
+   },
+   {
+    "t": "Ντρέιμοντ Γκριν – ΛεΜπρόν Τζέιμς: Το παρασκήνιο της πίεσης στους Σίξερς και η στάση των Ουίζαρντς",
+    "why": "δέθηκε με το θέμα «Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς» (+3 πηγές)"
+   },
+   {
+    "t": "Αλλάζουν εποχή οι Λέικερς: Οριστική συμφωνία για την πώλησή τους έναντι 12,5 δισ. δολαρίων",
+    "why": "δέθηκε με το θέμα «Λος Άντζελες Λέικερς: Οριστική συμφωνία πώλησης για 12,5 δισ. δολάρια» (+1 πηγές)"
    },
    {
     "t": "Επιστρέφει η ΑΕΚ και στο βόλεϊ ανδρών!",
@@ -780,32 +789,19 @@
   ],
   "errors": [
    "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: The operation was aborted due to timeout",
-   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
   ],
-  "foreignJoined": 1,
-  "notSerious": 122,
+  "foreignJoined": 5,
+  "notSerious": 123,
   "foreignOnly": {
-   "candidates": 6,
+   "candidates": 4,
    "kept": 0
   },
   "wby": {
-   "gemini-flash-lite-latest": 7
+   "gemini-flash-lite-latest": 1
   },
   "mode": "write",
-  "queue": 85
+  "queue": 87
  },
  "lastReview": {
   "at": 1798822873163,
