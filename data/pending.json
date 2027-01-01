@@ -1,20 +1,7 @@
 {
- "at": 1798801286412,
+ "at": 1798803912783,
  "apprOk": true,
  "items": [
-  {
-   "id": "2eg29z",
-   "kind": "upd",
-   "t": "Ολυμπιακός - Βιλερμπάν: Οι διαιτητές της αναμέτρησης στην EuroLeague",
-   "slug": "olympiacos-vilerban-diaitites-euroleague",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599255/bilermpan-olympiakos-83-109-ta-highlights-toy-agona"
-   ],
-   "at": 1798673349588
-  },
   {
    "id": "p2vcgr",
    "kind": "upd",
@@ -22,11 +9,15 @@
    "slug": "anthony-davis-warriors-wizards-trade",
    "src": [
     "to10",
-    "Sportal"
+    "Sportal",
+    "Athletiko",
+    "Eurohoops",
+    "BasketNews"
    ],
    "urls": [
     "https://www.to10.gr/basket/nba/4531015/nba-me-megales-nikes-gia-seltiks-ke-gouoriors-ke-thriler-sti-giouta/",
-    "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin"
+    "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin",
+    "https://www.athletiko.gr/o-porzingkis-paraiteitai-apo-to-symvolaio-toy-stoys-goyizarnts-kai-toys-charizei-20-ekatommyria-dolaria-125763"
    ],
    "at": 1798696874943
   },
@@ -899,11 +890,14 @@
    "slug": "",
    "src": [
     "to10",
-    "Athletiko"
+    "Athletiko",
+    "Novasports",
+    "Gazzetta"
    ],
    "urls": [
     "https://www.to10.gr/basket/nba/4532026/spoelstra-gia-antetokounbo-den-echo-parapono-apo-tis-apofasis-tou-i-antipali-prosarmozoun-tis-amynes-epano-tou/",
-    "https://www.athletiko.gr/spoelstra-gia-gianni-den-echo-kanena-parapono-apo-tis-apofaseis-toy-oi-antipaloi-prosarmozoyn-tis-amynes-toys-epano-toy-125732"
+    "https://www.athletiko.gr/spoelstra-gia-gianni-den-echo-kanena-parapono-apo-tis-apofaseis-toy-oi-antipaloi-prosarmozoyn-tis-amynes-toys-epano-toy-125732",
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319640/spoelstra-den-exo-parapono-apo-tis-apofaseis-tou-gianni/"
    ],
    "at": 1798790470132
   },
@@ -928,8 +922,7 @@
    "src": [
     "Sportal",
     "Athletiko",
-    "Novasports",
-    "Gazzetta"
+    "Novasports"
    ],
    "urls": [
     "https://www.sportal.gr/podosfairo/article/mme-tourkias-o-entiage-einai-eftychismenos-ston-paok-kai-thelei-na-parameinei",
@@ -1095,34 +1088,75 @@
    "at": 1798801286412
   },
   {
-   "id": "1p9v22v",
-   "kind": "new",
-   "t": "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports",
-    "Eurohoops"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/mpasket/nba/apodesmeythike-apo-tous-gouizarnts-o-tristan-vouktsevits/",
-    "https://www.eurohoops.net/en/nba-news/2058130/kristaps-porzingis-to-give-away-his-20m-in-buyout-with-wizards/"
-   ],
-   "at": 1798801286412
-  },
-  {
    "id": "1uqewse",
    "kind": "new",
    "t": "ΟΦΗ: Η χρονιά των δύο τίτλων, η κόπωση και η ανάγκη ενίσχυσης για το 2027",
    "slug": "",
    "src": [
-    "Novasports",
-    "BBC Sport"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313526/ofi-i-xronia-ton-dyo-titlon-i-koposi-kai-i-anagki-enisxysis-gia-to-2027/",
-    "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss"
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313526/ofi-i-xronia-ton-dyo-titlon-i-koposi-kai-i-anagki-enisxysis-gia-to-2027/"
    ],
    "at": 1798801286412
+  },
+  {
+   "id": "xw91qq",
+   "kind": "new",
+   "t": "Εντζάι: «Στην αρχή έλεγαν “ποιος είναι αυτός”, τώρα, όμως, όλοι με αγαπούν»",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/euroleague-el-2/2058149/entzai-stin-archi-elegan-pios-ine-aftos-tora-omos-oli-me-agapoun/",
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15319690/entzai-otan-irtha-ston-olympiakos-elegan-poios-einai-aytos-tora-oloi-me-agapoun/"
+   ],
+   "at": 1798803912783
+  },
+  {
+   "id": "8jq7c1",
+   "kind": "new",
+   "t": "Κίνδυνος για την Μπαρτσελόνα να μείνει έναν χρόνο εκτός «Καμπ Νου» – Ζημιά 100 εκατ. ευρώ",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1898987/podosfairo/kindynos-gia-tin-bartselona-na-meinei-enan-chrono-ektos-kab-nou-zimia-100-ekat-evro.html",
+    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15319594/mpartselona-kindyneyei-na-xasei-oli-ti-nea-sezon-sto-kamp-nou-zimia-100-ekat-eyro/"
+   ],
+   "at": 1798803912783
+  },
+  {
+   "id": "rnsvhe",
+   "kind": "new",
+   "t": "ΚΑΕ Άρης-Το «ευχαριστώ» και η υπόσχεση για το 2027: «Ό,τι πρέπει θα γίνει!»",
+   "slug": "",
+   "src": [
+    "Metrosport",
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/kae-aris-o-ti-prepei-na-ginei-tha-ginei-to-2027-1338876",
+    "https://www.gazzetta.gr/football/superleague/2599367/aris-2027-prepei-na-ginei-i-hronia-ton-epibebaioseon"
+   ],
+   "at": 1798803912783
+  },
+  {
+   "id": "zeubvr",
+   "kind": "new",
+   "t": "Ηρακλής: Ο καλύτερος προπονητής είναι ο πρόεδρός του!",
+   "slug": "",
+   "src": [
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.sportal.gr/blogs/article/iraklis-o-kalyteros-proponitis-einai-o-proedros-tou"
+   ],
+   "at": 1798803912783
   }
  ]
 }
