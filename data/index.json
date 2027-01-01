@@ -1,6 +1,212 @@
 {
  "items": [
   {
+   "slug": "los-antzeles-leikers-polisi-12-5-dis-dolaria",
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Οριστική συμφωνία για την πώληση των Λος Άντζελες Λέικερς",
+   "te": "Final agreement for the sale of the Los Angeles Lakers",
+   "x": "Οι Λος Άντζελες Λέικερς περριέρχονται σε νέα εποχή, καθώς υπήρξε οριστική συμφωνία για την πώλησή τους έναντι 12,5 δισ. δολαρίων.",
+   "xe": "The Los Angeles Lakers enter a new era as a final agreement has been reached for their sale for 12.5 billion dollars.",
+   "kw": [
+    "Λος Άντζελες Λέικερς",
+    "Τζος Κούσνερ",
+    "Μπομπ Άιγκερ",
+    "NBA"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Λος Άντζελες Λέικερς",
+     "ne": "Los Angeles Lakers Transfers",
+     "h": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς",
+     "he": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς"
+    },
+    {
+     "n": "NBA",
+     "ne": "NBA",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    },
+    {
+     "n": "Βαθμολογία NBA",
+     "ne": "NBA Standings",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    }
+   ],
+   "src": [
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319064/oristiki-symfonia-gia-tin-polisi-ton-leikers-enanti-12-5-dis-dolarion/"
+    },
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/basket/article/allazoun-epochi-oi-leikers-oristiki-symfonia-gia-tin-polisi-tous-enanti-125-dis-dolarion"
+    }
+   ],
+   "srcT": [
+    "Οριστική συμφωνία για την πώληση των Λέικερς έναντι 12,5 δισ. δολαρίων!",
+    "Αλλάζουν εποχή οι Λέικερς: Οριστική συμφωνία για την πώλησή τους έναντι 12,5 δισ. δολαρίων"
+   ],
+   "teams": [
+    "Λος Άντζελες Λέικερς"
+   ],
+   "keys": [
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798825919000,
+   "up": 1798746127772,
+   "mod": 1798828926450,
+   "pr": 2,
+   "checked": 1798828926450
+  },
+  {
+   "slug": "panathinaikos-gigantonetai-entos-ki-ektos-gipedou",
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Παναθηναϊκός: Γιγαντώνεται εντός κι εκτός γηπέδου",
+   "te": "Panathinaikos is growing bigger on and off the pitch",
+   "x": "Ο Παναθηναϊκός διανύει τη χρονιά της μεγάλης του αναβάθμισης, η οποία ξεκίνησε από το στελεχιακό και το αγωνιστικό δυναμικό και θα κορυφωθεί με την είσοδό του στο νέο γήπεδο.",
+   "xe": "Panathinaikos is going through a year of major upgrade, starting from the staff and competitive roster and culminating with the entry into the new stadium.",
+   "kw": [
+    "Παναθηναϊκός",
+    "Basket League",
+    "Ευρωλίγκα",
+    "Super League",
+    "γήπεδο"
+   ],
+   "lk": [
+    {
+     "n": "Basket League",
+     "ne": "Basket League",
+     "h": "/prognostika/vathmologia-basket-league",
+     "he": "/prognostika/vathmologia-basket-league"
+    },
+    {
+     "n": "Παναθηναϊκός",
+     "ne": "Panathinaikos",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/prognostika/vathmologia-euroleague"
+    },
+    {
+     "n": "Super League",
+     "ne": "Super League",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/football/superleague/2599081/panathinaikos-gigantonetai-entos-ki-ektos-gipedoy"
+    }
+   ],
+   "srcT": [
+    "Παναθηναϊκός: Γιγαντώνεται εντός κι εκτός γηπέδου"
+   ],
+   "teams": [
+    "Παναθηναϊκός",
+    "Παναθηναϊκός",
+    "Παναθηναϊκός"
+   ],
+   "keys": [
+    "bk_eu",
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798825500000,
+   "up": 1798828926450,
+   "pr": 1,
+   "checked": 1798828926450
+  },
+  {
+   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg/1280px-2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Martin2035",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg",
+    "what": ""
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
+   "te": "Nadir Hifi: I am better than many NBA players",
+   "x": "Ο Ναντίρ Χιφί δηλώνει με αυτοπεποίθηση ότι είναι καλύτερος από πολλούς παίκτες του NBA, διατηρώντας ζωντανό τον στόχο του για το μέλλον.",
+   "xe": "Nadir Hifi expresses confidence that he is better than many NBA players, keeping his goal alive.",
+   "kw": [
+    "Ναντίρ Χιφί",
+    "Παρί",
+    "EuroLeague",
+    "NBA"
+   ],
+   "lk": [
+    {
+     "n": "EuroLeague",
+     "ne": "EuroLeague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    },
+    {
+     "n": "Μπαρτσελόνα",
+     "ne": "Barcelona",
+     "h": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα",
+     "he": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα"
+    },
+    {
+     "n": "Βαθμολογία Ευρωλίγκα",
+     "ne": "Euroleague Standings",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/prognostika/vathmologia-euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/den-egkataleipei-to-oneiro-toy-nba-o-chifi-eimai-kalyteros-apo-polloys-paiktes-ekei-125792"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319889/ifi-eimai-kalyteros-apo-pollous-paiktes-tou-nba/"
+    },
+    {
+     "n": "Eurohoops",
+     "u": "https://www.eurohoops.net/el/euroleague-el-2/2058229/chifi-kali-nba-ime-kaliteros-apo-pollous-pektes-tou/"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/nba/2599537/ifi-eimai-poly-kalyteros-apo-polloys-paiktes-sto-nba"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899074/basket/thelei-nba-o-chifi-eimai-kalyteros-apo-pollous-paiktes-ekei.html"
+    }
+   ],
+   "srcT": [
+    "Χίφι καλεί… NBA: “Είμαι καλύτερος από πολλούς παίκτες του”",
+    "Ιφί: «Είμαι πολύ καλύτερος από πολλούς παίκτες στο ΝΒΑ»",
+    "Θέλει NBA ο Χιφί: «Είμαι καλύτερος από πολλούς παίκτες εκεί»"
+   ],
+   "teams": [
+    "Μπαρτσελόνα",
+    "Βιλερμπάν",
+    "Μπαρτσελόνα"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw",
+    "bk_eu"
+   ],
+   "lg": "NBA",
+   "d": 1798826166000,
+   "up": 1798822873163,
+   "mod": 1798828926450,
+   "pr": 5,
+   "checked": 1798828926450
+  },
+  {
    "slug": "euroleague-i-pempti-allagi-proponiti-stin-mpartselona",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Palau_Blaugrana_05_%282013%29.jpg/1280px-Palau_Blaugrana_05_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -122,72 +328,6 @@
    "d": 1798818337000,
    "up": 1798822873163,
    "pr": 1,
-   "checked": 1798822873163
-  },
-  {
-   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg/1280px-2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Martin2035",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg",
-    "what": ""
-   },
-   "sp": "bk",
-   "tag": "gen",
-   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
-   "te": "Nadir Hifi: I am better than many NBA players",
-   "x": "Ο Ναντίρ Χιφί διατηρεί ζωντανό τον στόχο του NBA, δηλώνοντας με αυτοπεποίθηση ότι είναι καλύτερος από πολλούς παίκτες της αμερικανικής λίγκας.",
-   "xe": "Nadir Hifi keeps his NBA dream alive, stating with confidence that he is better than many players in the American league.",
-   "kw": [
-    "Ναντίρ Χιφί",
-    "NBA",
-    "EuroLeague",
-    "Παρί",
-    "μπάσκετ"
-   ],
-   "lk": [
-    {
-     "n": "EuroLeague",
-     "ne": "EuroLeague",
-     "h": "/prognostika/euroleague",
-     "he": "/prognostika/euroleague"
-    },
-    {
-     "n": "Μπαρτσελόνα",
-     "ne": "Barcelona",
-     "h": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα",
-     "he": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα"
-    }
-   ],
-   "src": [
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/den-egkataleipei-to-oneiro-toy-nba-o-chifi-eimai-kalyteros-apo-polloys-paiktes-ekei-125792"
-    },
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319889/ifi-eimai-kalyteros-apo-pollous-paiktes-tou-nba/"
-    }
-   ],
-   "srcT": [
-    "Δεν εγκαταλείπει το όνειρο του NBA ο Χιφί: «Είμαι καλύτερος από πολλούς παίκτες εκεί»",
-    "Ιφί: “Είμαι καλύτερος από πολλούς παίκτες του NBA”"
-   ],
-   "teams": [
-    "Μπαρτσελόνα",
-    "Βιλερμπάν",
-    "Μπαρτσελόνα"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw",
-    "bk_eu"
-   ],
-   "lg": "NBA",
-   "d": 1798817820000,
-   "up": 1798822873163,
-   "pr": 2,
    "checked": 1798822873163
   },
   {
@@ -1480,62 +1620,6 @@
    ],
    "lg": "Ευρωλίγκα",
    "d": 1798736160000,
-   "up": 1798746127772,
-   "pr": 1,
-   "checked": 1798746127772
-  },
-  {
-   "slug": "los-antzeles-leikers-polisi-12-5-dis-dolaria",
-   "sp": "bk",
-   "tag": "con",
-   "t": "Λος Άντζελες Λέικερς: Οριστική συμφωνία πώλησης για 12,5 δισ. δολάρια",
-   "te": "Los Angeles Lakers: Definitive sale agreement signed for $12.5 billion",
-   "x": "Υπεγράφη η οριστική συμφωνία για την πώληση των Λος Άντζελες Λέικερς στους Τζος Κούσνερ και Μπομπ Άιγκερ έναντι 12,5 δισ. δολαρίων. Ο απερχόμενος ιδιοκτήτης Μαρκ Γουόλτερ παραδίδει την ιδιοκτησία, ενώ η διαδικασία έγκρισης αναμένεται στις αρχές του 2027.",
-   "xe": "A definitive purchase agreement for the sale of the Los Angeles Lakers to Josh Kushner and Bob Iger for $12.5 billion has been signed, with outgoing owner Mark Walter selling the franchise.",
-   "kw": [
-    "Λος Άντζελες Λέικερς",
-    "NBA",
-    "Τζος Κούσνερ",
-    "Μπομπ Άιγκερ",
-    "Μαρκ Γουόλτερ"
-   ],
-   "lk": [
-    {
-     "n": "Λος Άντζελες Λέικερς",
-     "ne": "Los Angeles Lakers",
-     "h": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς",
-     "he": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς"
-    },
-    {
-     "n": "NBA",
-     "ne": "NBA",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    },
-    {
-     "n": "βαθμολογία του NBA",
-     "ne": "NBA standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319064/oristiki-symfonia-gia-tin-polisi-ton-leikers-enanti-12-5-dis-dolarion/"
-    }
-   ],
-   "srcT": [
-    "Οριστική συμφωνία για την πώληση των Λέικερς έναντι 12,5 δισ. δολαρίων!"
-   ],
-   "teams": [
-    "Λος Άντζελες Λέικερς"
-   ],
-   "keys": [
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798743113000,
    "up": 1798746127772,
    "pr": 1,
    "checked": 1798746127772
@@ -3956,74 +4040,7 @@
    "up": 1798552017572,
    "pr": 4,
    "checked": 1798552017572
-  },
-  {
-   "slug": "olympiacos-vilerban-diaitites-euroleague",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Peace_and_Friendship_stadium.jpg/1280px-Peace_and_Friendship_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Jamppa4720",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Peace_and_Friendship_stadium.jpg",
-    "what": "Στάδιο Ειρήνης και Φιλίας"
-   },
-   "sp": "bk",
-   "tag": "gen",
-   "t": "Ολυμπιακός - Βιλερμπάν: Οι διαιτητές της αναμέτρησης στην EuroLeague",
-   "te": "Olympiacos vs ASVEL: Referees announced for EuroLeague clash",
-   "x": "Γνωστοποιήθηκε η διαιτητική τριάδα που θα διευθύνει την αναμέτρηση του Ολυμπιακού απέναντι στη Βιλερμπάν για την 20ή αγωνιστική της EuroLeague.",
-   "xe": "The refereeing trio for the EuroLeague round 20 match between ASVEL and Olympiacos has been announced.",
-   "kw": [
-    "Ολυμπιακός",
-    "Βιλερμπάν",
-    "EuroLeague",
-    "διαιτητές",
-    "μπάσκετ"
-   ],
-   "lk": [
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiacos",
-     "h": "/prognostika/metagrafes-euroleague#t-ολυμπιακος",
-     "he": "/prognostika/metagrafes-euroleague#t-ολυμπιακος"
-    },
-    {
-     "n": "βαθμολογία της Ευρωλίγκα",
-     "ne": "EuroLeague standings",
-     "h": "/prognostika/vathmologia-euroleague",
-     "he": "/prognostika/vathmologia-euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15314368/olympiakos-oi-diaitites-tou-agona-me-ti-vilermpan-2/"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/vilermpan-olympiakos-i-ora-kai-to-kanali-metadosis-toy-agona-125307"
-    }
-   ],
-   "srcT": [
-    "Ολυμπιακός: Οι διαιτητές του αγώνα με τη Βιλερμπάν",
-    "Βιλερμπάν - Ολυμπιακός: Η ώρα και το κανάλι μετάδοσης του αγώνα"
-   ],
-   "teams": [
-    "Ολυμπιακός",
-    "Βιλερμπάν",
-    "Ολυμπιακός",
-    "Ολυμπιακός"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798539240000,
-   "up": 1798549257918,
-   "pr": 2,
-   "checked": 1798549257918
   }
  ],
- "at": 1798826473444
+ "at": 1798828926450
 }

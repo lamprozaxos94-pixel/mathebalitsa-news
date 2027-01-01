@@ -1,22 +1,7 @@
 {
- "at": 1798826473444,
+ "at": 1798828926450,
  "apprOk": true,
  "items": [
-  {
-   "id": "p2vcgr",
-   "kind": "upd",
-   "t": "Βόμβα στο NBA: Στους Γκόλντεν Στέιτ Γουόριορς ο Άντονι Ντέιβις",
-   "slug": "anthony-davis-warriors-wizards-trade",
-   "src": [
-    "to10",
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.to10.gr/basket/nba/4531015/nba-me-megales-nikes-gia-seltiks-ke-gouoriors-ke-thriler-sti-giouta/",
-    "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin"
-   ],
-   "at": 1798696874943
-  },
   {
    "id": "1d8dr9e",
    "kind": "upd",
@@ -36,61 +21,6 @@
     "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
    ],
    "at": 1798718476032
-  },
-  {
-   "id": "12vkg5a",
-   "kind": "new",
-   "t": "ΣOK με Έντρικ στη Ρεάλ",
-   "slug": "",
-   "src": [
-    "inPAOK",
-    "Athletiko",
-    "Novasports",
-    "Sportal",
-    "Gazzetta",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://inpaok.com/928585/sok-me-entrik-sti-real/",
-    "https://www.athletiko.gr/sok-stin-real-madritis-me-entrik-cheiroyrgeitai-amesa-kai-kindyneyei-na-chasei-oli-ti-sezon-125719",
-    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15318993/real-madritis-sok-me-entrik-ektos-gia-3-eos-5-mines-telos-sta-senaria-apoxorisis/"
-   ],
-   "at": 1798740398582
-  },
-  {
-   "id": "1yb2i5p",
-   "kind": "new",
-   "t": "ΟΦΗ: Τρεις ομάδες από το εξωτερικό για τον Κωνσταντίνο Κωστούλα",
-   "slug": "",
-   "src": [
-    "Sportime",
-    "Athletiko",
-    "Novasports",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://sportime.gr/podosfairo/ofi-tris-omades-apo-to-exoteriko-gia-ton-konstantino-kostoula",
-    "https://www.athletiko.gr/endiaferon-apo-agglia-italia-kai-mls-gia-ton-konstantino-kostoyla-toy-ofi-125714",
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319179/ofi-endiaferon-apo-to-eksoteriko-gia-kostoula/"
-   ],
-   "at": 1798740398582
-  },
-  {
-   "id": "102ivi0",
-   "kind": "new",
-   "t": "Όσιμεν: «Τρεις μήνες δεν παίρνω μισθό – Αν δεν ήμουν εγώ… »",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "Gazzetta",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/osimen-treis-mines-den-pairno-mistho-an-den-imoun-ego",
-    "https://www.gazzetta.gr/football/2599415/xespase-o-osimen-treis-mines-den-pairno-mistho",
-    "https://www.metrosport.gr/osimen-kata-galatasarai-treis-mines-eimai-aplirotos-an-den-moy-dosete-ta-lefta-moy-tha-fygo-1338832"
-   ],
-   "at": 1798740398582
   },
   {
    "id": "1h30w8l",
@@ -1138,12 +1068,10 @@
    "t": "EuroLeague: Το buzzer-beater του Βεζένκοβ κόντρα στη Μακάμπι, το πιο τρελό σουτ της χρονιάς",
    "slug": "",
    "src": [
-    "Gazzetta",
-    "Eurohoops"
+    "Gazzetta"
    ],
    "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599539/euroleague-buzzer-beater-toy-bezenkob-kontra-sti-makampi-pio-trelo",
-    "https://www.eurohoops.net/en/euroleague/2058219/nadir-hifi-i-know-im-better-than-many-nba-players/"
+    "https://www.gazzetta.gr/basketball/euroleague/2599539/euroleague-buzzer-beater-toy-bezenkob-kontra-sti-makampi-pio-trelo"
    ],
    "at": 1798826473444
   },
@@ -1163,36 +1091,15 @@
    "at": 1798826473444
   },
   {
-   "id": "b4oafa",
-   "kind": "upd",
-   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
-   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-   "src": [
-    "Eurohoops",
-    "Gazzetta",
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.eurohoops.net/el/euroleague-el-2/2058229/chifi-kali-nba-ime-kaliteros-apo-pollous-pektes-tou/",
-    "https://www.gazzetta.gr/basketball/nba/2599537/ifi-eimai-poly-kalyteros-apo-polloys-paiktes-sto-nba",
-    "https://www.enwsi.gr/1899074/basket/thelei-nba-o-chifi-eimai-kalyteros-apo-pollous-paiktes-ekei.html"
-   ],
-   "at": 1798826473444
-  },
-  {
    "id": "19wvqd0",
    "kind": "upd",
    "t": "Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς",
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
-    "Novasports",
-    "BasketNews",
-    "RealGM"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
-    "https://basketnews.com/news-262250-when-will-anthony-davis-make-his-golden-state-warriors-debut.html",
-    "https://basketball.realgm.com/wiretap/289180/Keegan-Murray-Unsure-If-Ankle-Will-Need-Managed-All-Season"
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/"
    ],
    "at": 1798826473444
   },
@@ -1210,30 +1117,79 @@
    "at": 1798826473444
   },
   {
-   "id": "agru0y",
+   "id": "1adp1to",
    "kind": "new",
-   "t": "Παναθηναϊκός: Γιγαντώνεται εντός κι εκτός γηπέδου",
+   "t": "Μαρίν: «2026 ήσουν ξεχωριστό»",
    "slug": "",
    "src": [
-    "Gazzetta"
+    "Sportal",
+    "Eurohoops"
    ],
    "urls": [
-    "https://www.gazzetta.gr/football/superleague/2599081/panathinaikos-gigantonetai-entos-ki-ektos-gipedoy"
+    "https://www.sportal.gr/podosfairo/article/marin-2026-isoun-xechoristo",
+    "https://www.eurohoops.net/en/fiba-champions-league/2058241/rytas-vilnius-appoints-kazys-maksvytis-as-head-coach/"
    ],
-   "at": 1798826473444
+   "at": 1798828926450
   },
   {
-   "id": "1dd5hyu",
-   "kind": "upd",
-   "t": "Λος Άντζελες Λέικερς: Οριστική συμφωνία πώλησης για 12,5 δισ. δολάρια",
-   "slug": "los-antzeles-leikers-polisi-12-5-dis-dolaria",
+   "id": "jqk9z4",
+   "kind": "new",
+   "t": "Ρεάλ Μαδρίτης: Κοντά στην απόκτηση του Τζόνι Ντέιβις",
+   "slug": "",
    "src": [
-    "Sportal"
+    "ΕΡΤ Sports",
+    "Eurohoops"
    ],
    "urls": [
-    "https://www.sportal.gr/basket/article/allazoun-epochi-oi-leikers-oristiki-symfonia-gia-tin-polisi-tous-enanti-125-dis-dolarion"
+    "https://www.ertsports.gr/mpasket/euroleague/real-madritis-konta-stin-apoktisi-tou-tzoni-nteivis/",
+    "https://www.eurohoops.net/en/euroleague/2058221/real-madrid-reportedly-reach-agreement-with-johnny-davis/"
    ],
-   "at": 1798826473444
+   "at": 1798828926450
+  },
+  {
+   "id": "1rck632",
+   "kind": "new",
+   "t": "Ολυμπιακός: Πώς δουλεύει το δίδυμο Αντόνιο Κορδόν και Τζόφρι Μονκαντά",
+   "slug": "",
+   "src": [
+    "Sportime",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://sportime.gr/podosfairo/olimpiakos-pos-doulevi-to-didimo-antonio-kordon-ke-tzofri-monkanta?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://www.athletiko.gr/olympiakos-to-triptycho-dioikisi-kordon-monkanta-125755"
+   ],
+   "at": 1798828926450
+  },
+  {
+   "id": "14mvhm2",
+   "kind": "new",
+   "t": "Λίβερπουλ: Παραμένει εκτός ο Φαν Ντάικ, άγνωστο πότε θα επιστρέψει",
+   "slug": "",
+   "src": [
+    "Athletic.gr",
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.athletic.gr/europe-football/1072055-liberpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/",
+    "https://www.ertsports.gr/podosfairo/premier-league/liverpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/"
+   ],
+   "at": 1798828926450
+  },
+  {
+   "id": "a82okp",
+   "kind": "upd",
+   "t": "Ελεύθερος ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
+   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
+   "src": [
+    "Sportal",
+    "ESPN NBA"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/tristan-vouksevits-tha-borouse-na-paixei-stin-ellada-ola-ta-dedomena",
+    "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards"
+   ],
+   "at": 1798828926450
   }
  ]
 }
