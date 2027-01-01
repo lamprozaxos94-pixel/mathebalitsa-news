@@ -158,7 +158,10 @@ function check(A, srcText, ourText, allowed) {
   const links = [...all.matchAll(/\[[^\]]+\]\((\/[^)]*)\)/g)].map((m) => m[1]), ok = new Set(allowed.map((l) => l.h));
   for (const h of links) if (!ok.has(h)) why.push("σύνδεσμος εκτός λίστας " + h);
   if (links.length > 6) why.push("πάνω από 6 σύνδεσμοι");
-  if (!A.t || A.t.length > 110 || !A.x || !Array.isArray(A.body) || A.body.length < 3) why.push("λείπει τίτλος/εισαγωγή/κείμενο");
+  // 1/1: χωριστά μηνύματα + 2 παράγραφοι αρκούν (μικρή είδηση με 1 πηγή, όταν ο επιμελητής βγάλει τα άσχετα)
+  if (!A.t) why.push("λείπει τίτλος"); else if (A.t.length > 110) why.push("τίτλος πάνω από 110");
+  if (!A.x) why.push("λείπει εισαγωγή");
+  if (!Array.isArray(A.body) || A.body.filter((p) => String(p || "").trim().length > 40).length < 2) why.push("λιγότερες από 2 παράγραφοι");
   if (!/^[a-z0-9-]{3,100}$/.test(A.slug || "")) why.push("κακό slug");
   return [...new Set(why)];
 }
