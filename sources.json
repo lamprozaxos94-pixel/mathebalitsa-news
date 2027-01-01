@@ -1,0 +1,23 @@
+[
+ {"n":"Gazzetta","u":"https://www.gazzetta.gr/rss","lang":"el"},
+ {"n":"Novasports","u":"https://www.novasports.gr/feed/","lang":"el"},
+ {"n":"Sportal","u":"https://www.sportal.gr/feed","lang":"el"},
+ {"n":"Athletic.gr","u":"https://www.athletic.gr/feed/","lang":"el"},
+ {"n":"to10","u":"https://www.to10.gr/feed/","lang":"el"},
+ {"n":"Metrosport","u":"https://www.metrosport.gr/feed","lang":"el"},
+ {"n":"Athletiko","u":"https://www.athletiko.gr/feed","lang":"el"},
+ {"n":"Sportime","u":"https://sportime.gr/feed","lang":"el"},
+ {"n":"Kingsport","u":"https://kingsport.gr/feed/","lang":"el"},
+ {"n":"ΕΡΤ Sports","u":"https://www.ertsports.gr/feed/","lang":"el"},
+ {"n":"Enwsi","u":"https://www.enwsi.gr/feed","lang":"el"},
+ {"n":"Eurohoops","u":"https://www.eurohoops.net/el/feed/","lang":"el"},
+ {"n":"Eurohoops","u":"https://www.eurohoops.net/en/feed/","lang":"en"},
+ {"n":"Sky Sports","u":"https://www.skysports.com/rss/12040","lang":"en","path":"/football/"},
+ {"n":"BasketNews","u":"https://basketnews.com/news/rss","lang":"en"},
+ {"n":"RealGM","u":"https://basketball.realgm.com/rss/wiretap/0/0.xml","lang":"en"},
+ {"n":"90min","u":"https://www.90min.com/feed","lang":"en"},
+ {"n":"inPAOK","u":"https://inpaok.com/feed/","lang":"el","fan":1},
+ {"n":"Ola Prasina 1908","u":"https://olaprasina1908.gr/feed/","lang":"el","fan":1},
+ {"n":"ESPN NBA","u":"https://www.espn.com/espn/rss/nba/news","lang":"en"},
+ {"n":"BBC Sport","u":"https://feeds.bbci.co.uk/sport/football/rss.xml","lang":"en"}
+]

@@ -1,0 +1,78 @@
+{
+ "slug": "olympiacos-vilerban-diaitites-euroleague",
+ "img": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Peace_and_Friendship_stadium.jpg/1280px-Peace_and_Friendship_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "by": "Jamppa4720",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Peace_and_Friendship_stadium.jpg",
+  "what": "Στάδιο Ειρήνης και Φιλίας"
+ },
+ "sp": "bk",
+ "tag": "gen",
+ "t": "Ολυμπιακός - Βιλερμπάν: Οι διαιτητές της αναμέτρησης στην EuroLeague",
+ "te": "Olympiacos vs ASVEL: Referees announced for EuroLeague clash",
+ "x": "Γνωστοποιήθηκε η διαιτητική τριάδα που θα διευθύνει την αναμέτρηση του Ολυμπιακού απέναντι στη Βιλερμπάν για την 20ή αγωνιστική της EuroLeague.",
+ "xe": "The refereeing trio for the EuroLeague round 20 match between ASVEL and Olympiacos has been announced.",
+ "body": [
+  "Ο [Ολυμπιακός](/prognostika/metagrafes-euroleague#t-ολυμπιακος) αντιμετωπίζει τη Βιλερμπάν στο πλαίσιο της 20ής αγωνιστικής, με στόχο να ολοκληρώσει το 2026 στην κορυφή της διοργάνωσης.",
+  "Για την εκτός έδρας αναμέτρηση στη γαλλική πόλη, η διαιτητική τριάδα αποτελείται από τους Τόμισλαβ Χορντόφ (Κροατία), Μανουέλ Ατάρ (Γαλλία) και Ματέο Λουκότι (Ιταλία).",
+  "Στη [βαθμολογία της Ευρωλίγκα](/prognostika/vathmologia-euroleague), οι Πειραιώτες βρίσκονται στην 1η θέση με ρεκόρ 15-4 σε 19 αγώνες, ενώ η Βιλερμπάν είναι στη 20ή θέση με 4-15 σε 19 παιχνίδια. Όσον αφορά την παράδοση μεταξύ των δύο συλλόγων, οι πρωταθλητές Ευρώπης έχουν σημειώσει 15 νίκες έναντι έξι της γαλλικής ομάδας."
+ ],
+ "bodyEn": [
+  "Olympiacos faces ASVEL in the 20th round of the season, aiming to wrap up 2026 at the top of the standings.",
+  "The officiating team assigned to the game consists of Tomislav Hordov from Croatia, Manuel Attard from France, and Matteo Lucotti from Italy.",
+  "In the EuroLeague standings, the Piraeus club holds 1st place with a 15-4 record in 19 games, while ASVEL sits in 20th position with a 4-15 record over 19 matches. In head-to-head history, the European champions hold 15 victories compared to six for the French side.",
+  "Regarding their performance in other competitions, Olympiacos leads the Basket League in 1st place with an 11-1 record in 12 games. In the Super League, they sit 2nd with 36 points in 15 matches (11 wins, 3 draws, 1 loss) and a goal difference of 31-9."
+ ],
+ "kw": [
+  "Ολυμπιακός",
+  "Βιλερμπάν",
+  "EuroLeague",
+  "διαιτητές",
+  "μπάσκετ"
+ ],
+ "lk": [
+  {
+   "n": "Ολυμπιακός",
+   "ne": "Olympiacos",
+   "h": "/prognostika/metagrafes-euroleague#t-ολυμπιακος",
+   "he": "/prognostika/metagrafes-euroleague#t-ολυμπιακος"
+  },
+  {
+   "n": "βαθμολογία της Ευρωλίγκα",
+   "ne": "EuroLeague standings",
+   "h": "/prognostika/vathmologia-euroleague",
+   "he": "/prognostika/vathmologia-euroleague"
+  }
+ ],
+ "src": [
+  {
+   "n": "Novasports",
+   "u": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15314368/olympiakos-oi-diaitites-tou-agona-me-ti-vilermpan-2/"
+  },
+  {
+   "n": "Athletiko",
+   "u": "https://www.athletiko.gr/vilermpan-olympiakos-i-ora-kai-to-kanali-metadosis-toy-agona-125307"
+  }
+ ],
+ "srcT": [
+  "Ολυμπιακός: Οι διαιτητές του αγώνα με τη Βιλερμπάν",
+  "Βιλερμπάν - Ολυμπιακός: Η ώρα και το κανάλι μετάδοσης του αγώνα"
+ ],
+ "teams": [
+  "Ολυμπιακός",
+  "Βιλερμπάν",
+  "Ολυμπιακός",
+  "Ολυμπιακός"
+ ],
+ "keys": [
+  "bk_eu",
+  "bk_gr",
+  "sl"
+ ],
+ "lg": "Ευρωλίγκα",
+ "d": 1798539240000,
+ "up": 1798549257918,
+ "pr": 2,
+ "checked": 1798549257918
+}

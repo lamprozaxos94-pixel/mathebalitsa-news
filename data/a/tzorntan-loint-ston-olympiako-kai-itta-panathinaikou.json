@@ -1,0 +1,65 @@
+{
+ "slug": "tzorntan-loint-ston-olympiako-kai-itta-panathinaikou",
+ "img": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coca-Cola_Arena_-_15_Nov_2019_.jpg/1280px-Coca-Cola_Arena_-_15_Nov_2019_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "by": "Ninoksha Maria",
+  "lic": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg",
+  "what": "Αρένα Coca-Cola"
+ },
+ "sp": "bk",
+ "tag": "tr",
+ "t": "Triple Threat Show: Ο Λόιντ, η ήττα του Παναθηναϊκού και το NBA",
+ "te": "Jordan Loyd to Olympiacos and Panathinaikos defeat",
+ "x": "Τα κύρια θέματα της εκπομπής Triple Threat Show, από τη μεταγραφή του Λόιντ στον Ολυμπιακό μέχρι την αναμέτρηση του Παναθηναϊκού με τη Φενέρμπαχτσε.",
+ "xe": "At the center of discussion were Jordan Loyd's transfer to Olympiacos, Panathinaikos' defeat to Dubai, and the Greens' match against Fenerbahçe.",
+ "body": [
+  "Στην εκπομπή «Triple Threat Show» αναλύθηκε η μετακίνηση του Τζόρνταν Λόιντ στον Ολυμπιακό, καθώς και η επικράτηση της Ντουμπάι απέναντι στον Παναθηναϊκό.",
+  "Παράλληλα, η συζήτηση περιέλαβε τον αγώνα των «πρασίνων» με τη [Φενέρμπαχτσε](/prognostika/metagrafes-euroleague#t-φενερμπαχτσε) στην Κωνσταντινούπολη, αλλά και τις επιστροφές αθλητών από το [NBA](/prognostika/nba).",
+  "Όσον αφορά την [Ευρωλίγκα](/prognostika/vathmologia-euroleague), η Φενέρμπαχτσε βρίσκεται στη 2η θέση με ρεκόρ 14-5 σε 19 αγώνες, ενώ η [Ντουμπάι](/prognostika/metagrafes-euroleague#t-ντουμπαι) ακολουθεί στην 5η θέση με 13-6 στο ίδιο πλήθος παιχνιδιών."
+ ],
+ "bodyEn": [
+  "Jordan Loyd's transfer to Olympiacos, Panathinaikos' defeat in Dubai by Dubai, and the Greens' match against Fenerbahçe in Istanbul were at the center of the discussion.",
+  "In the EuroLeague competition, Fenerbahçe is in 2nd place with 19 games and a 14-5 record, while Dubai is in 5th place with 19 games and a 13-6 record.",
+  "At the same time, returns from the NBA were also discussed."
+ ],
+ "kw": [
+  "Τζόρνταν Λόιντ",
+  "Ολυμπιακός",
+  "Παναθηναϊκός",
+  "Ντουμπάι",
+  "Φενέρμπαχτσε"
+ ],
+ "lk": [
+  {
+   "n": "Ολυμπιακός",
+   "ne": "Olympiacos",
+   "h": "/prognostika/metagrafes-euroleague",
+   "he": "/prognostika/metagrafes-euroleague"
+  }
+ ],
+ "src": [
+  {
+   "n": "Sportal",
+   "u": "https://www.sportal.gr/basket/article/triple-threat-show-o-loint-ston-olybiako-i-itta-tou-panathinaikou-sto-ntoubai-kai-oi-epistrofes-apo-to-nba"
+  }
+ ],
+ "srcT": [
+  "Triple Threat Show: Ο Λόιντ στον Ολυμπιακό, η ήττα του Παναθηναϊκού στο Ντουμπάι και οι επιστροφές από το NBA"
+ ],
+ "teams": [
+  "Ντουμπάι",
+  "Φενέρμπαχτσε",
+  "Φενέρμπαχτσε"
+ ],
+ "keys": [
+  "bk_eu",
+  "tr",
+  "bk_nbae"
+ ],
+ "lg": "Ευρωλίγκα",
+ "d": 1798544219000,
+ "up": 1798552017572,
+ "pr": 1,
+ "checked": 1798552017572
+}
