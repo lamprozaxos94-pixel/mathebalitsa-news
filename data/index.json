@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "slug": "pari-sen-zermen-symvolaia-dembele-kvaratskhelia",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Equipe_de_football_compos%C3%A9e_des_meilleurs_joueurs_fran%C3%A7ais_mobilis%C3%A9s_au_20e_corps_d%27arm%C3%A9e%2C_match_au_Parc_des_Princes_du_1er_octobre_1916_-_btv1b69524823.jpg/1280px-Equipe_de_football_compos%C3%A9e_des_meilleurs_joueurs_fran%C3%A7ais_mobilis%C3%A9s_au_20e_corps_d%27arm%C3%A9e%2C_match_au_Parc_des_Princes_du_1er_octobre_1916_-_btv1b69524823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Agence Rol",
+    "lic": "Public domain",
+    "src": "https://commons.wikimedia.org/wiki/File:Equipe_de_football_compos%C3%A9e_des_meilleurs_joueurs_fran%C3%A7ais_mobilis%C3%A9s_au_20e_corps_d%27arm%C3%A9e,_match_au_Parc_des_Princes_du_1er_octobre_1916_-_btv1b69524823.jpg",
+    "what": "Παρκ ντε Πρενς"
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Η Παρί Σεν Ζερμέν ετοιμάζει νέα συμβόλαια σε Ντεμπελέ και Κβαρατσχέλια",
+   "te": "Paris Saint-Germain prepares new contracts for Dembele and Kvaratskhelia",
+   "x": "Η Παρί Σεν Ζερμέν προγραμματίζει να προσφέρει νέα πολυετή συμβόλαια με αυξημένες αποδοχές στους Ουσμάν Ντεμπελέ και Χβίτσα Κβαρατσχέλια.",
+   "xe": "Paris Saint-Germain plans to offer new multi-year contracts with increased salaries to Ousmane Dembele and Khvicha Kvaratskhelia.",
+   "kw": [
+    "Παρί Σεν Ζερμέν",
+    "Ουσμάν Ντεμπελέ",
+    "Χβίτσα Κβαρατσχέλια",
+    "συμβόλαια"
+   ],
+   "lk": [
+    {
+     "n": "Παρί Σεν Ζερμέν",
+     "ne": "Paris Saint-Germain",
+     "h": "/prognostika/metagrafes-ligue-1#t-παρι-σεν-ζερμεν",
+     "he": "/prognostika/metagrafes-ligue-1#t-παρι-σεν-ζερμεν"
+    }
+   ],
+   "src": [
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899015/podosfairo/i-pari-thelei-na-desei-debele-kai-kvaratschelia-me-avximenes-apodoches.html"
+    },
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/podosfero/ligue-1/4532104/h-pari-sen-zermen-etimazi-nea-symvolea-se-ntebele-ke-kvaratschelia/"
+    }
+   ],
+   "srcT": [
+    "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσχέλια με αυξημένες αποδοχές",
+    "H Παρί Σεν Ζερμέν ετοιμάζει νέα συμβόλαια σε Ντεμπελέ και Κβαρατσχέλια"
+   ],
+   "teams": [
+    "Παρί Σεν Ζερμέν"
+   ],
+   "keys": [
+    "l1"
+   ],
+   "lg": "Ligue 1",
+   "d": 1798804855000,
+   "up": 1798815445539,
+   "pr": 2,
+   "checked": 1798815445539
+  },
+  {
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "sp": "bk",
    "tag": "con",
@@ -3983,80 +4038,7 @@
    "mod": 1798526299405,
    "pr": 4,
    "checked": 1798526299405
-  },
-  {
-   "slug": "olympiakos-protasi-4-ekat-gia-inoho",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dynamo_stadium_Minsk_Champions_league_BATE-Real_Madrid.JPG/1280px-Dynamo_stadium_Minsk_Champions_league_BATE-Real_Madrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Griser",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Dynamo_stadium_Minsk_Champions_league_BATE-Real_Madrid.JPG",
-    "what": ""
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Ολυμπιακός: Πρόταση 4 εκατ. ευρώ για τον Ρότζερ Ινόχο",
-   "te": "Olympiacos: 4 million euro bid for Roger Hinojo",
-   "x": "Σύμφωνα με πληροφορίες από την Ισπανία, ο [Ολυμπιακός](/prognostika/metagrafes-super-league#t-ολυμπιακος) βρίσκεται σε ανοικτή γραμμή με την Εσπανιόλ και προσφέρει 4 εκατ. ευρώ για την απόκτηση του Ρότζερ Ινόχο.",
-   "xe": "According to reports from Spain, Olympiacos is in open communication with Espanyol and is offering 4 million euros to acquire Roger Hinojo.",
-   "kw": [
-    "Ολυμπιακός",
-    "Ρότζερ Ινόχο",
-    "Εσπανιόλ",
-    "μεταγραφές",
-    "Super League"
-   ],
-   "lk": [
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiacos",
-     "h": "/prognostika/metagrafes-super-league#t-ολυμπιακος",
-     "he": "/prognostika/metagrafes-super-league#t-ολυμπιακος"
-    },
-    {
-     "n": "ΟΦΗ",
-     "ne": "OFI",
-     "h": "/prognostika/metagrafes-super-league#t-οφη",
-     "he": "/prognostika/metagrafes-super-league#t-οφη"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2598735/olympiakos-prosferei-4-ekat-eyro-gia-inoho-symfona-me-toys-ispanoys"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/ta-4-ekat-evro-gia-inocho-kai-oi-diapragmatefseis"
-    }
-   ],
-   "srcT": [
-    "Ολυμπιακός: Προσφέρει 4 εκατ. ευρώ για Ινόχο σύμφωνα με τους Ισπανούς",
-    "Τα 4 εκατ. ευρώ για Ινόχο και οι διαπραγματεύσεις"
-   ],
-   "teams": [
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "ΟΦΗ"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798489909000,
-   "up": 1798495260169,
-   "pr": 2,
-   "checked": 1798495260169
   }
  ],
- "at": 1798813620319
+ "at": 1798815445539
 }

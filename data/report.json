@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798815445539,
+   "m": "write",
+   "w": 5,
+   "s": 6,
+   "e": 6
+  },
+  {
    "at": 1798813620319,
    "m": "write",
    "w": 0,
@@ -692,57 +699,111 @@
    "w": 4,
    "s": 4,
    "e": 0
-  },
-  {
-   "at": 1798483845601,
-   "m": "write",
-   "w": 5,
-   "s": 4,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798813620319,
+  "at": 1798815445539,
   "feeds": {
    "Gazzetta": 47,
-   "to10": 20,
    "Metrosport": 50,
+   "to10": 20,
    "Athletiko": 50,
-   "Athletic.gr": 20,
    "Sportime": 50,
-   "Sportal": 20,
+   "Eurohoops": 20,
    "Eurohoops (en)": 20,
-   "BasketNews (en)": 10,
-   "Sky Sports (en)": 11,
+   "Sky Sports (en)": 10,
+   "Sportal": 20,
    "Novasports": 50,
-   "90min (en)": 90,
    "ESPN NBA (en)": 0,
+   "90min (en)": 90,
+   "Athletic.gr": 20,
    "BBC Sport (en)": 76,
    "RealGM (en)": 31,
    "Enwsi": 20,
-   "inPAOK": 20,
-   "Eurohoops": 20,
    "Ola Prasina 1908": 10,
-   "Kingsport": 20,
-   "ΕΡΤ Sports": 35
+   "ΕΡΤ Sports": 35,
+   "BasketNews (en)": 10,
+   "inPAOK": 20,
+   "Kingsport": 20
   },
-  "picked": 9,
-  "written": [],
-  "skipped": [],
-  "errors": [],
-  "foreignJoined": 0,
-  "notSerious": 133,
+  "picked": 16,
+  "written": [
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Άρης: Στις προπονήσεις ο Χαραλαμπόπουλος μετά από 2.5 μήνες, διαθέσιμος για τον Ηρακλή",
+    "src": "Eurohoops, Novasports"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ο Πορζίνγκις αποχωρεί από το NBA αφήνοντας σχεδόν 20 εκατ. δολάρια στους Γουίζαρντς (pic)",
+    "src": "Sportal, Gazzetta, BasketNews"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Του Γενάρη τα δώρα: από τον «κόμη» Εστερχάζι στον Βάργκα και ο στόπερ στη γωνία",
+    "src": "Enwsi, Gazzetta"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ολυμπιακός: Τα νέα από το ιατρικό δελτίο και η επιστροφή του Πουέρτα στο Ρέντη",
+    "src": "Novasports"
+   },
+   {
+    "slug": "pari-sen-zermen-symvolaia-dembele-kvaratskhelia",
+    "t": "Η Παρί Σεν Ζερμέν ετοιμάζει νέα συμβόλαια σε Ντεμπελέ και Κβαρατσχέλια",
+    "src": "Enwsi, to10"
+   }
+  ],
+  "skipped": [
+   {
+    "t": "Βιλερμπάν: Ενίσχυση με Μπόλντουιν!",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Παναθηναϊκός: Τελευταία προπόνηση για το 2026",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Μάλεν: Συμφώνησε για νέο συμβόλαιο με την Ρόμα",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Άρσεναλ: Δένει» το νέο μεγάλο της ταλέντο έως το 2031!",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Μπαρτσελόνα: Ανακοίνωσε Γκαλμπιάτι μέχρι το 2029!",
+    "why": "δέθηκε με το θέμα «Βρήκε τον αντί-Σέκουλιτς η Μπαρτσελόνα: Συμφωνία με Γκαλμπιάτι μέχρι το 2029» (+2 πηγές)"
+   },
+   {
+    "t": "Λουτσέσκου: «Υπέφερα όταν αποχώρησα από τον ΠΑΟΚ» κι ο θαυμασμός για Μαρίν",
+    "why": "δέθηκε με το θέμα «Ράζβαν Λουτσέσκου: «Έχω αλλάξει ως άνθρωπος μετά τον θάνατο του πατέρα μου – Υπέφερα φεύγοντας από τον ΠΑΟΚ»» (+2 πηγές)"
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please "
+  ],
+  "foreignJoined": 1,
+  "notSerious": 125,
   "foreignOnly": {
    "candidates": 5,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-lite-latest": 2
+  },
   "mode": "write",
-  "queue": 78
+  "queue": 77
  },
  "lastReview": {
-  "at": 1798812904911,
-  "pub": 2,
+  "at": 1798815445539,
+  "pub": 1,
   "upd": 0,
-  "q": 78
+  "q": 77
  }
 }

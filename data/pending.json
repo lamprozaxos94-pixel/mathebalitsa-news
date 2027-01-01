@@ -1,5 +1,5 @@
 {
- "at": 1798813620319,
+ "at": 1798815445539,
  "apprOk": true,
  "items": [
   {
@@ -36,69 +36,6 @@
     "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
    ],
    "at": 1798718476032
-  },
-  {
-   "id": "192nzm7",
-   "kind": "new",
-   "t": "Βιλερμπάν: Ενίσχυση με Μπόλντουιν!",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Athletiko",
-    "Enwsi",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15318695/vilermpan-enisxysi-me-mpolntouin/",
-    "https://www.athletiko.gr/episima-sti-vilermpan-o-patrik-mpolntoyin-125687",
-    "https://www.enwsi.gr/1898910/basket/o-patrik-boldouin-sti-vilerban.html"
-   ],
-   "at": 1798727504797
-  },
-  {
-   "id": "1dif4p5",
-   "kind": "new",
-   "t": "Παναθηναϊκός: Τελευταία προπόνηση για το 2026",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports",
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/super-league/panathinaikos-teleytaia-proponisi-gia-to-2026/",
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318527/panathinaikos-teleytaia-proponisi-gia-to-2026/"
-   ],
-   "at": 1798727504797
-  },
-  {
-   "id": "22reak",
-   "kind": "new",
-   "t": "Μάλεν: Συμφώνησε για νέο συμβόλαιο με την Ρόμα",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "Novasports",
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/serie/2599373/ntoniel-malen-symfonise-proforika-gia-neo-symbolaio-me-tin-roma",
-    "https://www.novasports.gr/sport/podosfairo/event/serie-a/article/15318615/roma-edese-ton-malen-me-neo-symvolaio-kai-ayksisi/",
-    "https://www.enwsi.gr/1898899/podosfairo/i-roma-epivravevei-ton-malen-me-neo-symvolaio-kai-megali-avxisi.html"
-   ],
-   "at": 1798727504797
-  },
-  {
-   "id": "bn2vp1",
-   "kind": "new",
-   "t": "Άρσεναλ: Δένει» το νέο μεγάλο της ταλέντο έως το 2031!",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15318604/arsenal-denei-to-neo-megalo-tis-talento-eos-to-2031/"
-   ],
-   "at": 1798727504797
   },
   {
    "id": "1frlaul",
@@ -842,11 +779,14 @@
    "slug": "",
    "src": [
     "Metrosport",
-    "Sportal"
+    "Sportal",
+    "Novasports",
+    "Gazzetta"
    ],
    "urls": [
     "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869",
-    "https://www.sportal.gr/basket/article/episima-parelthon-o-sekoulits-apo-ti-bartselona-pro-ton-pylon-o-gkalbiati"
+    "https://www.sportal.gr/basket/article/episima-parelthon-o-sekoulits-apo-ti-bartselona-pro-ton-pylon-o-gkalbiati",
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15319823/mpartselona-anakoinose-gkalmpiati-mexri-to-2029/"
    ],
    "at": 1798797692287
   },
@@ -1015,7 +955,8 @@
     "to10",
     "Sportal",
     "Metrosport",
-    "Athletiko"
+    "Athletiko",
+    "Gazzetta"
    ],
    "urls": [
     "https://www.enwsi.gr/1899028/podosfairo/razvan-loutseskou-echo-allaxei-os-anthropos-meta-ton-thanato-tou-patera-mou-ypefera-fevgodas-apo-ton-paok.html",
@@ -1124,6 +1065,66 @@
     "https://www.ertsports.gr/mpasket/gbl/aris-me-epistrofes-kai-erotimatika-i-proetoimasia-gia-to-ntermpi-me-ton-irakli/"
    ],
    "at": 1798812904911
+  },
+  {
+   "id": "1ku6zqm",
+   "kind": "new",
+   "t": "Άρης: Στις προπονήσεις ο Χαραλαμπόπουλος μετά από 2.5 μήνες, διαθέσιμος για τον Ηρακλή",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/heba-el/2058191/aris-stis-proponisis-o-charalampopoulos-meta-apo-2-5-mines-diathesimos-gia-ton-irakli/",
+    "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15319758/aris-epestrepse-o-xaralampopoulos-atomiko-gia-treis-enopsei-irakli/"
+   ],
+   "at": 1798815445539
+  },
+  {
+   "id": "12i6lm",
+   "kind": "new",
+   "t": "Ο Πορζίνγκις αποχωρεί από το NBA αφήνοντας σχεδόν 20 εκατ. δολάρια στους Γουίζαρντς (pic)",
+   "slug": "",
+   "src": [
+    "Sportal",
+    "Gazzetta",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/o-porzingkis-apochorei-apo-to-nba-afinontas-schedon-20-ekat-dolaria-stous-gouizarnts-pic",
+    "https://www.gazzetta.gr/basketball/nba/2599494/nba-harizei-peripoy-20-ekat-dolaria-stoys-goyizarnts-o-porzingkis-poios-o",
+    "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html"
+   ],
+   "at": 1798815445539
+  },
+  {
+   "id": "1kmr17h",
+   "kind": "new",
+   "t": "Του Γενάρη τα δώρα: από τον «κόμη» Εστερχάζι στον Βάργκα και ο στόπερ στη γωνία",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899054/aek/aek-podosfairo/tou-genari-ta-dora-apo-ton-komi-esterchazi-ston-vargka-kai-o-stoper-sti-gonia.html",
+    "https://www.gazzetta.gr/football/2599500/toy-genari-ta-dora-apo-ton-komi-esterhazi-ston-bargka-kai-o-stoper-sti-gonia"
+   ],
+   "at": 1798815445539
+  },
+  {
+   "id": "18l5e9c",
+   "kind": "new",
+   "t": "Ολυμπιακός: Τα νέα από το ιατρικό δελτίο και η επιστροφή του Πουέρτα στο Ρέντη",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319864/olympiakos-ta-nea-apo-to-iatriko-deltio-kai-i-epistrofi-tou-pouerta-sto-renti/"
+   ],
+   "at": 1798815445539
   }
  ]
 }
