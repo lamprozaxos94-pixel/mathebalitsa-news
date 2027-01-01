@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798819966535,
+   "m": "write",
+   "w": 7,
+   "s": 4,
+   "e": 9
+  },
+  {
    "at": 1798819271324,
    "m": "write",
    "w": 4,
@@ -692,99 +699,118 @@
    "w": 6,
    "s": 4,
    "e": 8
-  },
-  {
-   "at": 1798491677281,
-   "m": "write",
-   "w": 4,
-   "s": 8,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798819271324,
+  "at": 1798819966535,
   "feeds": {
-   "Gazzetta": 46,
-   "Athletiko": 50,
+   "Gazzetta": 47,
    "Sportal": 20,
+   "Metrosport": 50,
    "to10": 20,
-   "Novasports": 50,
+   "Athletiko": 50,
    "Athletic.gr": 20,
    "Sportime": 50,
-   "Metrosport": 50,
    "Eurohoops (en)": 20,
-   "Sky Sports (en)": 10,
-   "ESPN NBA (en)": 0,
-   "RealGM (en)": 31,
-   "90min (en)": 90,
-   "Enwsi": 20,
-   "BBC Sport (en)": 76,
    "Eurohoops": 20,
-   "BasketNews (en)": 10,
-   "Kingsport": 20,
+   "Sky Sports (en)": 8,
+   "Novasports": 50,
+   "RealGM (en)": 31,
+   "Enwsi": 20,
+   "90min (en)": 90,
+   "ESPN NBA (en)": 0,
+   "BBC Sport (en)": 76,
    "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
-   "inPAOK": 20
+   "BasketNews (en)": 10,
+   "inPAOK": 20,
+   "Kingsport": 20
   },
-  "picked": 15,
+  "picked": 12,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Δεν εγκαταλείπει το όνειρο του NBA ο Χιφί: «Είμαι καλύτερος από πολλούς παίκτες εκεί»",
-    "src": "Athletiko, Novasports"
+    "t": "EuroLeague: Οι πέντε αλλαγές προπονητών και η τεράστια αστάθεια που παρατηρείται σε σχέση με τα προηγούμενα χρόνια",
+    "src": "Gazzetta"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Το πιο τρελό ρεπορτάζ του Ρομάνο: «Με έπαιρναν επίμονα τηλέφωνο από την Μπάγερν»",
-    "src": "Enwsi, Athletiko"
+    "t": "Βογιατζάκης: «Τρεις βασικοί άξονες οδήγησαν τον ΟΦΗ στις ιστορικές επιτυχίες»",
+    "src": "Athletic.gr"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "NBA: Νέο ρεκόρ για τον ασταμάτητο Ντόντσιτς με τους Λέικερς",
-    "src": "Gazzetta, Eurohoops"
+    "t": "Ολυμπιακός: Τιμωρία στη Φορταλέζα για τον Γκουστάβο Μάνσα",
+    "src": "Sportime"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Άδεια τέλος στην ΑΕΚ: Η επιστροφή στις προπονήσεις, οι μεταγραφές και το πρόγραμμα του Ιανουαρίου που κρίνει τους στόχους",
+    "t": "Επιστρέφει η ΑΕΚ και στο βόλεϊ ανδρών!",
+    "src": "Enwsi"
+   },
+   {
+    "slug": "mpartselona-neos-proponitis-paolo-gkalmpiati-2029",
+    "t": "Μπαρτσελόνα: Νέος προπονητής ο Πάολο Γκαλμπιάτι έως το 2029",
     "src": "to10"
+   },
+   {
+    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
+    "t": "Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς (ενημέρωση)",
+    "src": "to10, Athletiko, Sportal"
+   },
+   {
+    "slug": "potsetino-gia-meinoy-mporei-na-ginei-enas-apo-tous-kalyterous",
+    "t": "Ποτσετίνο: «Ο Μέινου μπορεί να γίνει από τους καλύτερους στον κόσμο»",
+    "src": "to10, ΕΡΤ Sports"
    }
   ],
   "skipped": [
    {
-    "t": "Σαββίδης στους παίκτες του ΠΑΟΚ: «Θέλω να πολεμήσετε μαζί μου μέχρι το τέλος!»",
+    "t": "Μπέβερλι: Τον αποδέσμευσε με… αιχμές η Μπουλαζάκ – “Κανείς πάνω από τον σύλλογο”",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Μεταγραφή για την Βιλερμπάν μετά τη συντριβή από τον Ολυμπιακό (pic)",
+    "t": "Ολυμπιακός: Δώρα στην Τροχαία Πειραιά για τη νέα χρονιά",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Σαββίδης: «Το 2018 πίστεψαν στην Αθήνα ότι ο ΠΑΟΚ θα καταστραφεί και πανηγύριζαν – Θα καταστρέψω όποιον μπει στο σπίτι μου»",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
+    "why": "δέθηκε με το θέμα «NBA: Αποδεσμεύτηκε ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς» (+2 πηγές)"
    },
    {
-    "t": "Ρεάλ Μαδρίτης: Ο Τζόνι Ντέιβις στα «ραντάρ», σύμφωνα με τους Ισπανούς",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Άρης: Στο στόχαστρο ο Τόμας Σατοράνσκι – Τα δεδομένα για τον Τσέχο γκαρντ",
-    "why": "δέθηκε με το θέμα «Ο Άρης εξετάζει την περίπτωση του Τόμας Σατοράνσκι» (+1 πηγές)"
+    "t": "Επίσημο: Νέος προπονητής της Μπαρτσελόνα ο Γκαλμπιάτι (pic)",
+    "why": "ο επιμελητής διόρθωσε: Γραμματικό σφάλμα στην έναρξη της πρώτης παραγράφου («Εποχή» αντί για «Η εποχή»)."
    }
   ],
-  "errors": [],
-  "foreignJoined": 3,
-  "notSerious": 128,
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
+  ],
+  "foreignJoined": 2,
+  "notSerious": 127,
   "foreignOnly": {
    "candidates": 6,
    "kept": 0
+  },
+  "wby": {
+   "gemini-flash-latest": 1,
+   "gemini-3.5-flash": 1,
+   "gemini-flash-lite-latest": 4
   },
   "mode": "write",
   "queue": 82
  },
  "lastReview": {
-  "at": 1798815445539,
-  "pub": 1,
-  "upd": 0,
-  "q": 77
+  "at": 1798819966535,
+  "pub": 2,
+  "upd": 1,
+  "q": 82
  }
 }
