@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798839591248,
+   "m": "write",
+   "w": 0,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798839470159,
    "m": "write",
    "w": 5,
@@ -692,132 +699,42 @@
    "w": 4,
    "s": 2,
    "e": 0
-  },
-  {
-   "at": 1798556397011,
-   "m": "write",
-   "w": 4,
-   "s": 1,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798839470159,
+  "at": 1798839591248,
   "feeds": {
    "Metrosport": 50,
    "Athletiko": 50,
-   "to10": 20,
    "Sportime": 50,
+   "to10": 20,
    "Gazzetta": 49,
-   "Novasports": 50,
-   "Sportal": 20,
-   "Eurohoops (en)": 20,
-   "Sky Sports (en)": 7,
-   "Athletic.gr": 20,
-   "BasketNews (en)": 10,
-   "ESPN NBA (en)": 0,
-   "RealGM (en)": 31,
-   "Enwsi": 20,
-   "90min (en)": 90,
-   "BBC Sport (en)": 69,
-   "Ola Prasina 1908": 10,
    "Eurohoops": 20,
-   "ΕΡΤ Sports": 35,
+   "ESPN NBA (en)": 0,
+   "Eurohoops (en)": 20,
+   "90min (en)": 90,
+   "Sky Sports (en)": 7,
+   "RealGM (en)": 31,
+   "BBC Sport (en)": 69,
+   "Sportal": 20,
+   "Athletic.gr": 20,
+   "Novasports": 50,
+   "Enwsi": 20,
    "inPAOK": 20,
-   "Kingsport": 20
+   "Ola Prasina 1908": 10,
+   "BasketNews (en)": 10,
+   "Kingsport": 20,
+   "ΕΡΤ Sports": 35
   },
-  "picked": 7,
-  "written": [
-   {
-    "slug": "symfonia-panathinaikou-me-sarleroua-gia-ton-frednti-empeba",
-    "t": "Συμφωνία Παναθηναϊκού με Σαρλερουά για τον Φρέντι Εμπεμπά",
-    "src": "to10, Novasports, Metrosport, Enwsi"
-   },
-   {
-    "slug": "fenerbahce-maksvytis-rytas-apochorisi",
-    "t": "Τέλος συνεργασίας της [Φενέρμπαχτσε](/prognostika/metagrafes-euroleague#t-φενερμπαχτσε) με τον Μακσβίτις",
-    "src": "Gazzetta, Athletiko"
-   },
-   {
-    "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-    "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA» (ενημέρωση)",
-    "src": "Athletiko, Novasports, Eurohoops, Gazzetta, Enwsi, to10, Metrosport"
-   },
-   {
-    "slug": "real-madriti-konta-ston-tzoni-nteivis",
-    "t": "Τζόνι Ντέιβις: Επιβεβαίωσε τη μεταγραφή του στη Ρεάλ Μαδρίτης (ενημέρωση)",
-    "src": "ΕΡΤ Sports, Gazzetta"
-   },
-   {
-    "slug": "fenermpachtse-apochorise-synergatis-tou-giasikevitsious",
-    "t": "Τέλος συνεργασίας για συνεργάτη του Γιασικεβίτσιους στη Φενέρμπαχτσε",
-    "src": "Novasports"
-   }
-  ],
-  "skipped": [
-   {
-    "t": "Άνετη νίκη των Σπερς στη Σάρλοτ - Πρωταγωνιστές οι Γουεμπάνιαμα και Καστλ",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Χόρνετς - Σπερς 93-115: Με 31 πόντους είπε αντίο στο 2026 ο Γουεμπανιάμα",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Πρόταση του ΠΑΟΚ για Ρουί Σίλβα – Τα «θέλω» της Σπόρτινγκ Λισαβόνας!",
-    "why": "δέθηκε με το θέμα ««Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα»» (+3 πηγές)"
-   },
-   {
-    "t": "Ζάλγκιρις: Δανεικός στην Μπανταλόνα ο Ακομπούντου-Εχιόγκου",
-    "why": "δέθηκε με το θέμα «Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι» (+2 πηγές)"
-   },
-   {
-    "t": "Ολυμπιακός: «Προσπάθησε με τη Νότιγχαμ για τον Αντρέ Λουίζ»",
-    "why": "δέθηκε με το θέμα «Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής» (+2 πηγές)"
-   },
-   {
-    "t": "«Συμφώνησε με τη Σαρλερουά για τον Εμπεμπά ο Παναθηναϊκός – Το ποσό της μεταγραφής»",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιλάμβανε πληροφορίες για τη Super League που δεν σχετίζονται άμεσα με το κύριο θέμα της μεταγραφής του Εμπεμπά."
-   },
-   {
-    "t": "Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις",
-    "why": "ο επιμελητής διόρθωσε: Υπάρχουν μικρά προβλήματα στη μορφοποίηση των συνδέσμων και ενσωματώθηκε η νέα επιβεβαίωση της μεταγραφής."
-   },
-   {
-    "t": "Φενέρμπαχτσε: Αποχώρησε συνεργάτης του Γιασικεβίτσιους!",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιέχει ασύνδετη πληροφορία από τα ΔΕΔΟΜΕΝΑ ΜΑΣ (Ευρωλίγκα: Φενέρμπαχτσε 2η θέση...) που δεν αναφέρεται καθόλου στις ΠΗΓΕΣ, παραβιάζοντας τον κανόνα 1 και 4β. Επίσης, ο σύνδεσμος για τη Φενέρμπαχτσε στην 4η παράγραφο (/prognostika/vathmologia-euroleague) δεν είναι ο κατάλληλος (πρέπει να είναι σχετικός με μεταγραφές/ομάδα)."
-   }
-  ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
+  "picked": 4,
+  "written": [],
+  "skipped": [],
+  "errors": [],
   "foreignJoined": 2,
   "notSerious": 116,
   "foreignOnly": {
    "candidates": 5,
    "kept": 0
-  },
-  "wby": {
-   "gemini-flash-lite-latest": 9,
-   "gemini-3.5-flash": 1
   },
   "mode": "write",
   "queue": 80
