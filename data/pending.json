@@ -1,5 +1,5 @@
 {
- "at": 1798837417430,
+ "at": 1798837557047,
  "apprOk": true,
  "items": [
   {
@@ -1059,67 +1059,6 @@
    "at": 1798832887577
   },
   {
-   "id": "1agar0n",
-   "kind": "new",
-   "t": "«Συμφώνησε με τη Σαρλερουά για τον Εμπεμπά ο Παναθηναϊκός – Το ποσό της μεταγραφής»",
-   "slug": "",
-   "src": [
-    "to10",
-    "Novasports",
-    "Metrosport",
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.to10.gr/podosfero/superleague/4532725/symfonise-me-ti-sarleroua-gia-ton-ebeba-o-panathinaikos-to-poso-tis-metagrafis/",
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320157/o-panathinaikos-symfonise-me-sarleroua-gia-empempa-to-kostos-metagrafis/",
-    "https://www.metrosport.gr/symfonia-panathinaikoy-me-sarleroya-gia-ton-empempa-1338920"
-   ],
-   "at": 1798832887577
-  },
-  {
-   "id": "621gi",
-   "kind": "new",
-   "t": "Φενέρμπαχτσε: Παρελθόν ο Μακσβίτις, ανακοινώθηκε από τη Ρίτας",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599547/fenermpahtse-parelthon-o-maksbitis-anakoinothike-apo-ti-ritas",
-    "https://www.athletiko.gr/apochorise-apo-ti-fenermpachtse-o-maksvitis-senaria-epistrofis-sti-lithoyania-gia-tin-ritas-vilnioys-125807"
-   ],
-   "at": 1798832887577
-  },
-  {
-   "id": "1sw26kz",
-   "kind": "upd",
-   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
-   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-   "src": [
-    "to10",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.to10.gr/basket/euroleague/4532563/chifi-ime-kalyteros-apo-pollous-pektes-tou-nva-kapia-stigmi-tha-erthi-i-efkeria-mou/",
-    "https://www.metrosport.gr/ifi-eimai-kalyteros-apo-polloys-paiktes-toy-nba-1338899"
-   ],
-   "at": 1798832887577
-  },
-  {
-   "id": "upieoz",
-   "kind": "upd",
-   "t": "Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις",
-   "slug": "real-madriti-konta-ston-tzoni-nteivis",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599551/tzoni-nteibis-epibebaiose-ti-metagrafi-toy-sti-real-madritis"
-   ],
-   "at": 1798833698446
-  },
-  {
    "id": "1qsda8",
    "kind": "new",
    "t": "Ολυμπιακός: Η ουσία για τις μεταγραφές και η συνθήκη των εξτρέμ",
@@ -1220,12 +1159,10 @@
    "t": "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ",
    "slug": "",
    "src": [
-    "Novasports",
-    "BBC Sport"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320199/monomaxia-giounaitent-kai-pari-gia-17xrono-stoper/",
-    "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss"
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320199/monomaxia-giounaitent-kai-pari-gia-17xrono-stoper/"
    ],
    "at": 1798837417430
   },

@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798837557047,
+   "m": "write",
+   "w": 0,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798837417430,
    "m": "write",
    "w": 5,
@@ -692,104 +699,42 @@
    "w": 4,
    "s": 4,
    "e": 0
-  },
-  {
-   "at": 1798552017572,
-   "m": "write",
-   "w": 6,
-   "s": 9,
-   "e": 5
   }
  ],
  "last": {
-  "at": 1798837417430,
+  "at": 1798837557047,
   "feeds": {
-   "Gazzetta": 48,
-   "Athletic.gr": 20,
    "Metrosport": 50,
    "Athletiko": 50,
-   "to10": 20,
    "Sportime": 50,
-   "Sportal": 20,
-   "Novasports": 50,
-   "Eurohoops": 20,
-   "Eurohoops (en)": 20,
+   "Gazzetta": 48,
+   "Athletic.gr": 20,
    "BasketNews (en)": 10,
-   "Sky Sports (en)": 8,
+   "ESPN NBA (en)": 0,
+   "Eurohoops (en)": 20,
    "90min (en)": 90,
    "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
-   "Enwsi": 20,
+   "Eurohoops": 20,
    "BBC Sport (en)": 69,
+   "to10": 20,
+   "Sportal": 20,
+   "Novasports": 50,
+   "Sky Sports (en)": 8,
+   "Enwsi": 20,
    "inPAOK": 20,
    "Ola Prasina 1908": 10,
-   "Kingsport": 20,
-   "ΕΡΤ Sports": 35
+   "ΕΡΤ Sports": 35,
+   "Kingsport": 20
   },
-  "picked": 2,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ",
-    "src": "Novasports, BBC Sport"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Στο στόχαστρο της Γιουβέντους ο Αΐτ Νουρί",
-    "src": "Novasports"
-   },
-   {
-    "slug": "olympiakos-neos-karaiskakis-kai-troxaia-peiraia",
-    "t": "Ολυμπιακός: Νέα εποχή στο Καραϊσκάκης και δώρα στην Τροχαία",
-    "src": "Sportime, Sportal"
-   },
-   {
-    "slug": "sakil-o-nil-giokis-leikers",
-    "t": "Σακίλ Ο’Νιλ: Φήμες για Γιόκιτς στους Λέικερς με Λούκα (ενημέρωση)",
-    "src": "Gazzetta, Enwsi, Athletiko, Novasports"
-   },
-   {
-    "slug": "mvp-nba-gouempanjama-flag-antetokounmpo",
-    "t": "MVP NBA: Πρώτος ο Γουεμπανιάμα, τρίτος ο Φλαγκ, πέμπτος ο Αντετοκούνμπο",
-    "src": "ΕΡΤ Sports"
-   }
-  ],
-  "skipped": [
-   {
-    "t": "Φενέρμπαχτσε: Αποχώρησε συνεργάτης του Γιασικεβίτσιους!",
-    "why": "μη έγκυρη απάντηση"
-   },
-   {
-    "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
-    "why": "ο επιμελητής διόρθωσε: Υπάρχουν αντιγραμμένες φράσεις από την πηγή (π.χ. 'Η τοποθέτηση του Σακίλ Ο’Νιλ έρχεται να δώσει επιπλέον ένταση...', 'Με τις φετινες απολαβές του στα...'). · Ορθογραφικό λάθος ('φετινες' αντί 'φετινές')."
-   }
-  ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 3,
-  "notSerious": 116,
+  "picked": 0,
+  "written": [],
+  "skipped": [],
+  "errors": [],
+  "foreignJoined": 2,
+  "notSerious": 117,
   "foreignOnly": {
    "candidates": 5,
    "kept": 0
-  },
-  "wby": {
-   "gemini-flash-lite-latest": 7
   },
   "mode": "write",
   "queue": 87
