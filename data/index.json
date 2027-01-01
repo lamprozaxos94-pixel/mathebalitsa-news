@@ -1,6 +1,283 @@
 {
  "items": [
   {
+   "slug": "senaria-gia-nterozan-sper-h-mpaks-gianni",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/HEB_Center_at_Cedar_Park_2022.jpg/1280px-HEB_Center_at_Cedar_Park_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Larry D. Moore",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:HEB_Center_at_Cedar_Park_2022.jpg",
+    "what": "Cedar Park Center"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Σενάρια για ΝτεΡόζαν: Σπερς ή Μπακς του Γιάννη;",
+   "te": "Rumors for DeRozan: Spurs or Giannis Bucks?",
+   "x": "Ο Ντεμάρ ΝτεΡόζαν φέρεται να απασχολεί τους Σαν Αντόνιο Σπερς και τους Μαϊάμι Χιτ του Γιάννη Αντετοκούνμπο, βάσει ρεπορτάζ του Κρις Χάινς.",
+   "xe": "Demar DeRozan is being considered by teams like the San Antonio Spurs and Giannis Antetokounmpo's Miami Heat, according to Chris Haynes.",
+   "kw": [
+    "Ντεμάρ ΝτεΡόζαν",
+    "Σαν Αντόνιο Σπερς",
+    "Μαϊάμι Χιτ",
+    "Γιάννης Αντετοκούνμπο",
+    "Κρις Χάινς"
+   ],
+   "lk": [
+    {
+     "n": "NBA",
+     "ne": "NBA",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    },
+    {
+     "n": "Ντένβερ Νάγκετς",
+     "ne": "Denver Nuggets",
+     "h": "/prognostika/metagrafes-nba#t-ντενβερ-ναγκετς",
+     "he": "/prognostika/metagrafes-nba#t-ντενβερ-ναγκετς"
+    },
+    {
+     "n": "Σαν Αντόνιο Σπερς",
+     "ne": "San Antonio Spurs",
+     "h": "/prognostika/metagrafes-nba#t-σαν-αντονιο-σπερς",
+     "he": "/prognostika/metagrafes-nba#t-σαν-αντονιο-σπερς"
+    }
+   ],
+   "src": [
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319908/sympaiktis-tou-gianni-o-nterozan/"
+    }
+   ],
+   "srcT": [
+    "Συμπαίκτης του Γιάννη ο Ντερόζαν;"
+   ],
+   "teams": [
+    "Σαν Αντόνιο Σπερς",
+    "Ντένβερ Νάγκετς"
+   ],
+   "keys": [
+    "bk_nbaw",
+    "bk_nbae"
+   ],
+   "lg": "NBA",
+   "d": 1798818848000,
+   "up": 1798832887577,
+   "pr": 1,
+   "checked": 1798832887577
+  },
+  {
+   "slug": "sakil-o-nil-giokis-leikers",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1280px-Crypto.com_Arena_exterior_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Troutfarm27",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg",
+    "what": "Crypto.com Arena"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
+   "te": "Shaquille O'Neal: Jokic to the Lakers rumors",
+   "x": "Ο Σακίλ Ο' Νιλ δήλωσε πως έχει ακούσει φήμες για πιθανή μετακίνηση του Γιόκιτς στο [Λος Άντζελες](/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς).",
+   "xe": "Shaquille O'Neal sparked rumors about Jokic moving to the Lakers with Doncic.",
+   "kw": [
+    "Σακίλ Ο' Νιλ",
+    "Γιόκιτς",
+    "Λος Άντζελες Λέικερς",
+    "Ντόντσιτς",
+    "NBA"
+   ],
+   "lk": [
+    {
+     "n": "NBA",
+     "ne": "NBA",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    },
+    {
+     "n": "βαθμολογία NBA",
+     "ne": "NBA standings",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    },
+    {
+     "n": "Λος Άντζελες Λέικερς",
+     "ne": "Los Angeles Lakers",
+     "h": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς",
+     "he": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/nba/2599544/sakil-o-nil-eho-akoysei-fimes-pos-o-giokits-tha-paei-sto-los-antzeles"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899093/basket/o-sakil-o-nil-anapse-foties-akougetai-oti-o-giokits-tha-paei-stous-leikers.html"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/o-sakil-o-nil-anapse-foties-akoygetai-oti-o-giokits-tha-paei-stoys-leikers-me-ton-ntontsits-125800"
+    }
+   ],
+   "srcT": [
+    "Σακίλ Ο' Νιλ: «Έχω ακούσει φήμες πως ο Γιόκιτς θα πάει στο Λος Άντζελες...»",
+    "Ο Σακίλ Ο’Νιλ άναψε… φωτιές: «Ακούγεται ότι ο Γιόκιτς θα πάει στους Λέικερς»",
+    "Ο Σακίλ Ο'Νιλ άναψε... φωτιές: «Ακούγεται ότι ο Γιόκιτς θα πάει στους Λέικερς με τον Ντόντσιτς»"
+   ],
+   "teams": [
+    "Λος Άντζελες Λέικερς"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798829935000,
+   "up": 1798832887577,
+   "pr": 3,
+   "checked": 1798832887577
+  },
+  {
+   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chase_Center_-_July_2019_%287605%29.jpg/1280px-Chase_Center_-_July_2019_%287605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Gregory Varnum",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Chase_Center_-_July_2019_(7605).jpg",
+    "what": "Chase Center"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Τρίσταν Βούκσεβιτς: Θα μπορούσε να παίξει στην Ελλάδα;",
+   "te": "Tristan Vukcevic: Could he play in Greece?",
+   "x": "Ο Τρίσταν Βούκσεβιτς έμεινε ελεύθερος από τους Ουάσινγκτον Γουίζαρντς και το όνομα του 23χρονου ψηλού εξετάζεται ως πιθανότητα για τις ελληνικές ομάδες.",
+   "xe": "Tristan Vukcevic was released by the Washington Wizards and his case creates interest for Greek teams.",
+   "kw": [
+    "Τρίσταν Βούκσεβιτς",
+    "Ουάσινγκτον Γουίζαρντς",
+    "Γκόλντεν Στέιτ Ουόριορς",
+    "NBA",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "μεταγραφές Ουάσινγκτον Γουίζαρντς",
+     "ne": "Washington Wizards transfers",
+     "h": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς",
+     "he": "/prognostika/metagrafes-nba#t-washington-wizards"
+    },
+    {
+     "n": "βαθμολογία NBA",
+     "ne": "NBA standings",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    },
+    {
+     "n": "μεταγραφές NBA",
+     "ne": "NBA transfers",
+     "h": "/prognostika/metagrafes-nba",
+     "he": "/prognostika/metagrafes-nba"
+    }
+   ],
+   "src": [
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/mpasket/nba/apodesmeythike-apo-tous-gouizarnts-o-tristan-vouktsevits/"
+    },
+    {
+     "n": "Athletic.gr",
+     "u": "https://www.athletic.gr/basket/1072044-apodesmeuthike-apo-tous-gouizarnts-o-tristan-bouktsebits/"
+    },
+    {
+     "n": "Metrosport",
+     "u": "https://www.metrosport.gr/apodesmeythike-apo-toys-goyizarnts-o-voyksevits-1338863"
+    },
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/basket/article/tristan-vouksevits-tha-borouse-na-paixei-stin-ellada-ola-ta-dedomena"
+    }
+   ],
+   "srcT": [
+    "Τρίσταν Βούκσεβιτς: Θα μπορούσε να παίξει στην Ελλάδα; – Όλα τα δεδομένα"
+   ],
+   "teams": [
+    "Γκόλντεν Στέιτ Ουόριορς",
+    "Ουάσινγκτον Γουίζαρντς"
+   ],
+   "keys": [
+    "bk_nbaw",
+    "bk_nbae"
+   ],
+   "lg": "NBA",
+   "d": 1798826882000,
+   "up": 1798803912783,
+   "mod": 1798832887577,
+   "pr": 4,
+   "checked": 1798832887577
+  },
+  {
+   "slug": "real-madriti-konta-ston-tzoni-nteivis",
+   "img": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Palacio_de_Deportes_%28Madrid%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "Rux",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Palacio_de_Deportes_(Madrid)_04.jpg",
+    "what": "WiZink Center"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις",
+   "te": "Real Madrid: Close to acquiring Johnny Davis",
+   "x": "Η Ρεάλ Μαδρίτης βρίσκεται κοντά στην απόκτηση του 24χρονου Αμερικανού γκαρντ Τζόνι Ντέιβις, σύμφωνα με δημοσιεύματα.",
+   "xe": "Real Madrid is close to acquiring 24-year-old American guard Johnny Davis, according to reports.",
+   "kw": [
+    "Ρεάλ Μαδρίτης",
+    "Τζόνι Ντέιβις",
+    "μεταγραφές",
+    "Ευρωλίγκα",
+    "Κορφέζ"
+   ],
+   "lk": [
+    {
+     "n": "Ρεάλ Μαδρίτης",
+     "ne": "Real Madrid",
+     "h": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης",
+     "he": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης"
+    },
+    {
+     "n": "μεταγραφική λίστα",
+     "ne": "transfer list",
+     "h": "/prognostika/metagrafes-euroleague",
+     "he": "/prognostika/metagrafes-euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/mpasket/euroleague/real-madritis-konta-stin-apoktisi-tou-tzoni-nteivis/"
+    }
+   ],
+   "srcT": [
+    "Ρεάλ Μαδρίτης: Κοντά στην απόκτηση του Τζόνι Ντέιβις"
+   ],
+   "teams": [
+    "Ρεάλ Μαδρίτης",
+    "Ρεάλ Μαδρίτης"
+   ],
+   "keys": [
+    "bk_eu",
+    "ll",
+    "tr"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798826700000,
+   "up": 1798832887577,
+   "pr": 1,
+   "checked": 1798832887577
+  },
+  {
    "slug": "los-antzeles-leikers-polisi-12-5-dis-dolaria",
    "sp": "bk",
    "tag": "gen",
@@ -329,80 +606,6 @@
    "up": 1798822873163,
    "pr": 1,
    "checked": 1798822873163
-  },
-  {
-   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chase_Center_-_July_2019_%287605%29.jpg/1280px-Chase_Center_-_July_2019_%287605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Gregory Varnum",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Chase_Center_-_July_2019_(7605).jpg",
-    "what": "Chase Center"
-   },
-   "sp": "bk",
-   "tag": "gen",
-   "t": "Ελεύθερος ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
-   "te": "Tristan Vukcevic waived by Washington Wizards",
-   "x": "Ο Τρίσταν Βούκσεβιτς αποδεσμεύτηκε από τους Ουάσινγκτον Γουίζαρντς και αναζητά τον επόμενο σταθμό της καριέρας του.",
-   "xe": "Tristan Vukcevic has been waived by the Washington Wizards and is looking for the next step in his career.",
-   "kw": [
-    "Τρίσταν Βούκσεβιτς",
-    "Ουάσινγκτον Γουίζαρντς",
-    "NBA",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές Ουάσινγκτον Γουίζαρντς",
-     "ne": "Washington Wizards Transfers",
-     "h": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς",
-     "he": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς"
-    },
-    {
-     "n": "Μεταγραφές NBA",
-     "ne": "NBA Transfers",
-     "h": "/prognostika/metagrafes-nba",
-     "he": "/prognostika/metagrafes-nba"
-    },
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/mpasket/nba/apodesmeythike-apo-tous-gouizarnts-o-tristan-vouktsevits/"
-    },
-    {
-     "n": "Athletic.gr",
-     "u": "https://www.athletic.gr/basket/1072044-apodesmeuthike-apo-tous-gouizarnts-o-tristan-bouktsebits/"
-    },
-    {
-     "n": "Metrosport",
-     "u": "https://www.metrosport.gr/apodesmeythike-apo-toys-goyizarnts-o-voyksevits-1338863"
-    }
-   ],
-   "srcT": [
-    "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
-    "Αποδεσμεύθηκε από τους Γουίζαρντς ο Βούκσεβιτς"
-   ],
-   "teams": [
-    "Γκόλντεν Στέιτ Ουόριορς",
-    "Ουάσινγκτον Γουίζαρντς"
-   ],
-   "keys": [
-    "bk_nbaw",
-    "bk_nbae"
-   ],
-   "lg": "NBA",
-   "d": 1798819456000,
-   "up": 1798803912783,
-   "mod": 1798821582846,
-   "pr": 3,
-   "checked": 1798821582846
   },
   {
    "slug": "porzingis-apoxorisi-nba-wizards-20-ekat",
@@ -3836,211 +4039,7 @@
    "up": 1798567864601,
    "pr": 3,
    "checked": 1798567864601
-  },
-  {
-   "slug": "paok-omert-giourtseven-metagrafi",
-   "sp": "bk",
-   "tag": "rum",
-   "t": "ΠΑΟΚ: Κοντά σε συμφωνία με τον Ομέρ Γιούρτσεβεν",
-   "te": "PAOK: Close to an agreement with Omer Yurtseven",
-   "x": "Σημαντική ενίσχυση στη ρακέτα ετοιμάζει ο ΠΑΟΚ, καθώς σύμφωνα με πληροφορίες έχει συμφωνήσει σε όλα με τον Ομέρ Γιούρτσεβεν.",
-   "xe": "Important reinforcement in the paint for PAOK, as according to reports he has agreed on everything with Omer Yurtseven.",
-   "kw": [
-    "ΠΑΟΚ",
-    "Ομέρ Γιούρτσεβεν",
-    "μεταγραφές",
-    "μπάσκετ"
-   ],
-   "lk": [
-    {
-     "n": "ΠΑΟΚ",
-     "ne": "PAOK",
-     "h": "/prognostika/metagrafes-basket-league#t-παοκ",
-     "he": "/prognostika/metagrafes-basket-league#t-παοκ"
-    },
-    {
-     "n": "Παναθηναϊκό",
-     "ne": "Panathinaikos",
-     "h": "/prognostika/metagrafes-basket-league",
-     "he": "/prognostika/metagrafes-basket-league"
-    },
-    {
-     "n": "Ρεάλ Μαδρίτης",
-     "ne": "Real Madrid",
-     "h": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης",
-     "he": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης"
-    }
-   ],
-   "src": [
-    {
-     "n": "Athletic.gr",
-     "u": "https://www.athletic.gr/basket/1071659-paok-ntunetai-sta-aspromaura-o-giourtseben/"
-    },
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/omades/paok/paok-ntynetai-sta-aspromayra-o-giourtseven/"
-    }
-   ],
-   "srcT": [
-    "ΠΑΟΚ: Ντύνεται στα “ασπρόμαυρα” ο Γιούρτσεβεν",
-    "ΠΑΟΚ: Ντύνεται στα “ασπρόμαυρα” ο Γιούρτσεβεν"
-   ],
-   "teams": [
-    "ΠΑΟΚ",
-    "ΠΑΟΚ",
-    "Ρεάλ Μαδρίτης",
-    "Ρεάλ Μαδρίτης"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl",
-    "bk_eu"
-   ],
-   "lg": "Basket League",
-   "d": 1798560000000,
-   "up": 1798563681236,
-   "pr": 2,
-   "checked": 1798563681236
-  },
-  {
-   "slug": "tzorntan-loint-ston-olympiako-kai-itta-panathinaikou",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coca-Cola_Arena_-_15_Nov_2019_.jpg/1280px-Coca-Cola_Arena_-_15_Nov_2019_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Ninoksha Maria",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg",
-    "what": "Αρένα Coca-Cola"
-   },
-   "sp": "bk",
-   "tag": "tr",
-   "t": "Triple Threat Show: Ο Λόιντ, η ήττα του Παναθηναϊκού και το NBA",
-   "te": "Jordan Loyd to Olympiacos and Panathinaikos defeat",
-   "x": "Τα κύρια θέματα της εκπομπής Triple Threat Show, από τη μεταγραφή του Λόιντ στον Ολυμπιακό μέχρι την αναμέτρηση του Παναθηναϊκού με τη Φενέρμπαχτσε.",
-   "xe": "At the center of discussion were Jordan Loyd's transfer to Olympiacos, Panathinaikos' defeat to Dubai, and the Greens' match against Fenerbahçe.",
-   "kw": [
-    "Τζόρνταν Λόιντ",
-    "Ολυμπιακός",
-    "Παναθηναϊκός",
-    "Ντουμπάι",
-    "Φενέρμπαχτσε"
-   ],
-   "lk": [
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiacos",
-     "h": "/prognostika/metagrafes-euroleague",
-     "he": "/prognostika/metagrafes-euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/basket/article/triple-threat-show-o-loint-ston-olybiako-i-itta-tou-panathinaikou-sto-ntoubai-kai-oi-epistrofes-apo-to-nba"
-    }
-   ],
-   "srcT": [
-    "Triple Threat Show: Ο Λόιντ στον Ολυμπιακό, η ήττα του Παναθηναϊκού στο Ντουμπάι και οι επιστροφές από το NBA"
-   ],
-   "teams": [
-    "Ντουμπάι",
-    "Φενέρμπαχτσε",
-    "Φενέρμπαχτσε"
-   ],
-   "keys": [
-    "bk_eu",
-    "tr",
-    "bk_nbae"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798544219000,
-   "up": 1798552017572,
-   "pr": 1,
-   "checked": 1798552017572
-  },
-  {
-   "slug": "olympiakos-me-13-paiktes-sti-gallia-ektos-papanikolaou-loyd",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Peace_and_Friendship_stadium_%28GRE%29_2009.jpeg/1280px-Peace_and_Friendship_stadium_%28GRE%29_2009.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Jamppa4720",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Peace_and_Friendship_stadium_(GRE)_2009.jpeg",
-    "what": "Στάδιο Ειρήνης και Φιλίας"
-   },
-   "sp": "bk",
-   "tag": "inj",
-   "t": "Ολυμπιακός: Με 13 παίκτες στη Γαλλία, εκτός οι Παπανικολάου και Λόιντ",
-   "te": "Olympiacos: Travels to France with 13 players, Papanikolaou and Loyd out",
-   "x": "Με 13 μπασκετμπολίστες αναχωρεί ο Ολυμπιακός για τη Γαλλία ενόψει της αναμέτρησης της 20ής αγωνιστικής της EuroLeague απέναντι στη Βιλερμπάν.",
-   "xe": "Olympiacos travels to France with 13 players for the EuroLeague Round 20 game against ASVEL, leaving Loyd and Papanikolaou behind.",
-   "kw": [
-    "Ολυμπιακός",
-    "Βιλερμπάν",
-    "Παπανικολάου",
-    "Λόιντ",
-    "Μπαρτζώκας",
-    "EuroLeague"
-   ],
-   "lk": [
-    {
-     "n": "Βαθμολογία Ευρωλίγκα",
-     "ne": "Euroleague Standings",
-     "h": "/prognostika/vathmologia-euroleague",
-     "he": "/prognostika/vathmologia-euroleague"
-    },
-    {
-     "n": "Μεταγραφές Ολυμπιακός",
-     "ne": "Olympiacos Transfers",
-     "h": "/prognostika/metagrafes-euroleague#t-ολυμπιακος",
-     "he": "/prognostika/metagrafes-euroleague#t-ολυμπιακος"
-    },
-    {
-     "n": "Προγνωστικά Ευρωλίγκα",
-     "ne": "Euroleague Predictions",
-     "h": "/prognostika/euroleague",
-     "he": "/prognostika/euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "Eurohoops",
-     "u": "https://www.eurohoops.net/el/euroleague-el-2/2056951/olimpiakos-choris-loint-papanikolaou-i-13ada-gia-vilermpan/"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/basket/article/olybiakos-me-13-paiktes-sti-gallia-gia-ti-vilerban-ektos-papanikolaou-kai-loint"
-    },
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15314462/olympiakos-anaxorei-xoris-tous-loint-kai-papanikolaou/"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1898592/basket/choris-tous-kosta-papanikolaou-kai-tzordan-loid-sti-lion-o-olybiakos.html"
-    }
-   ],
-   "srcT": [
-    "Ολυμπιακός: Χωρίς Λόιντ & Παπανικολάου η 13άδα για Βιλερμπάν",
-    "Ολυμπιακός: Με 13 παίκτες στη Γαλλία για τη Βιλερμπάν – Εκτός Παπανικολάου και Λόιντ",
-    "Ολυμπιακός: Αναχωρεί χωρίς τους Λόιντ και Παπανικολάου",
-    "Χωρίς τους Κώστα Παπανικολάου και Τζόρνταν Λόιντ στη Λιόν ο Ολυμπιακός"
-   ],
-   "teams": [
-    "Ολυμπιακός",
-    "Βιλερμπάν",
-    "Ολυμπιακός",
-    "Ολυμπιακός"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798551057000,
-   "up": 1798552017572,
-   "pr": 4,
-   "checked": 1798552017572
   }
  ],
- "at": 1798830072549
+ "at": 1798832887577
 }
