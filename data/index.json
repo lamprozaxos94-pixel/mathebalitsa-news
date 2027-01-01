@@ -1,6 +1,374 @@
 {
  "items": [
   {
+   "slug": "fenermpachtse-apochorise-synergatis-tou-giasikevitsious",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%C3%9Clker_Sports_Arena-_Fenerbah%C3%A7e_vs._Armani_Milano.jpg/1280px-%C3%9Clker_Sports_Arena-_Fenerbah%C3%A7e_vs._Armani_Milano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "David Jones from Isle of Wight, United Kingdom",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:%C3%9Clker_Sports_Arena-_Fenerbah%C3%A7e_vs._Armani_Milano.jpg",
+    "what": "Αρένα Ούλκερ Σπορτς"
+   },
+   "sp": "bk",
+   "tag": "res",
+   "t": "Τέλος συνεργασίας για συνεργάτη του Γιασικεβίτσιους στη Φενέρμπαχτσε",
+   "te": "End of collaboration for Jasikevicius' assistant at Fenerbahce",
+   "x": "Ολοκληρώθηκε και επίσημα η συνεργασία του Κάζις Μακσβίτις με τη Φενέρμπαχτσε, καθώς ο Λιθουανός αποχωρεί από το πλευρό του Σαρούνας Γιασικεβίτσιους.",
+   "xe": "The collaboration between Kazys Maksvytis and Fenerbahce has officially ended as the Lithuanian leaves Sarunas Jasikevicius' side.",
+   "kw": [
+    "Φενέρμπαχτσε",
+    "Μακσβίτις",
+    "Γιασικεβίτσιους",
+    "μπάσκετ",
+    "Ευρωλίγκα"
+   ],
+   "lk": [
+    {
+     "n": "Φενέρμπαχτσε",
+     "ne": "Fenerbahce",
+     "h": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε",
+     "he": "Fenerbahce Transfers"
+    },
+    {
+     "n": "Φενέρμπαχτσε",
+     "ne": "Fenerbahce",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "Euroleague Standings"
+    },
+    {
+     "n": "Ευρωλίγκα",
+     "ne": "Euroleague",
+     "h": "/prognostika/euroleague",
+     "he": "Euroleague Predictions"
+    }
+   ],
+   "src": [
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320151/fenermpaxtse-apoxorise-synergatis-tou-giasikevitsious/"
+    }
+   ],
+   "srcT": [
+    "Φενέρμπαχτσε: Αποχώρησε συνεργάτης του Γιασικεβίτσιους!"
+   ],
+   "teams": [
+    "Φενέρμπαχτσε",
+    "Φενέρμπαχτσε"
+   ],
+   "keys": [
+    "bk_eu",
+    "tr"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798832107000,
+   "up": 1798839470159,
+   "pr": 1,
+   "checked": 1798839470159
+  },
+  {
+   "slug": "real-madriti-konta-ston-tzoni-nteivis",
+   "img": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Palacio_de_Deportes_%28Madrid%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "Rux",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Palacio_de_Deportes_(Madrid)_04.jpg",
+    "what": "WiZink Center"
+   },
+   "sp": "bk",
+   "tag": "tr",
+   "t": "Τζόνι Ντέιβις: Επιβεβαίωσε τη μεταγραφή του στη Ρεάλ Μαδρίτης",
+   "te": "Johnny Davis confirmed his transfer to Real Madrid",
+   "x": "Ο Τζόνι Ντέιβις επιβεβαίωσε τη μεταγραφή του στη Ρεάλ Μαδρίτης, μετά από δηλώσεις που πραγματοποίησε.",
+   "xe": "Johnny Davis confirmed his transfer to Real Madrid after making relevant statements.",
+   "kw": [
+    "Τζόνι Ντέιβις",
+    "Ρεάλ Μαδρίτης",
+    "μεταγραφή",
+    "Ευρωλίγκα"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Ρεάλ Μαδρίτης",
+     "ne": "Real Madrid Transfers",
+     "h": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης",
+     "he": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης"
+    },
+    {
+     "n": "μεταγραφική λίστα",
+     "ne": "transfer list",
+     "h": "/prognostika/metagrafes-euroleague",
+     "he": "/prognostika/metagrafes-euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/mpasket/euroleague/real-madritis-konta-stin-apoktisi-tou-tzoni-nteivis/"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/euroleague/2599551/tzoni-nteibis-epibebaiose-ti-metagrafi-toy-sti-real-madritis"
+    }
+   ],
+   "srcT": [
+    "Ρεάλ Μαδρίτης: Κοντά στην απόκτηση του Τζόνι Ντέιβις",
+    "Τζόνι Ντέιβις: Επιβεβαίωσε τη μεταγραφή του στη Ρεάλ Μαδρίτης"
+   ],
+   "teams": [
+    "Ρεάλ Μαδρίτης",
+    "Ρεάλ Μαδρίτης"
+   ],
+   "keys": [
+    "bk_eu",
+    "ll",
+    "tr"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798833293000,
+   "up": 1798832887577,
+   "mod": 1798839470159,
+   "pr": 2,
+   "checked": 1798839470159
+  },
+  {
+   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg/1280px-2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Martin2035",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg",
+    "what": ""
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
+   "te": "Nadir Hifi: 'I am better than many NBA players'",
+   "x": "Ο Ναντίρ Χιφί εξέφρασε την αυτοπεποίθησή του υποστηρίζοντας πως είναι καλύτερος από αρκετούς αθλητές του [NBA](/prognostika/nba).",
+   "xe": "Nadir Hifi expressed his confidence stating he is better than several NBA players.",
+   "kw": [
+    "Ναντίρ Χιφί",
+    "NBA",
+    "EuroLeague",
+    "Παρί",
+    "Μπαρτσελόνα"
+   ],
+   "lk": [
+    {
+     "n": "Προγνωστικά NBA",
+     "ne": "NBA Predictions",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    },
+    {
+     "n": "Προγνωστικά Ευρωλίγκα",
+     "ne": "Euroleague Predictions",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    },
+    {
+     "n": "Μεταγραφές Μπαρτσελόνα",
+     "ne": "Barcelona Transfers",
+     "h": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα",
+     "he": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα"
+    }
+   ],
+   "src": [
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/den-egkataleipei-to-oneiro-toy-nba-o-chifi-eimai-kalyteros-apo-polloys-paiktes-ekei-125792"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319889/ifi-eimai-kalyteros-apo-pollous-paiktes-tou-nba/"
+    },
+    {
+     "n": "Eurohoops",
+     "u": "https://www.eurohoops.net/el/euroleague-el-2/2058229/chifi-kali-nba-ime-kaliteros-apo-pollous-pektes-tou/"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/nba/2599537/ifi-eimai-poly-kalyteros-apo-polloys-paiktes-sto-nba"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899074/basket/thelei-nba-o-chifi-eimai-kalyteros-apo-pollous-paiktes-ekei.html"
+    },
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/basket/euroleague/4532563/chifi-ime-kalyteros-apo-pollous-pektes-tou-nva-kapia-stigmi-tha-erthi-i-efkeria-mou/"
+    },
+    {
+     "n": "Metrosport",
+     "u": "https://www.metrosport.gr/ifi-eimai-kalyteros-apo-polloys-paiktes-toy-nba-1338899"
+    }
+   ],
+   "srcT": [
+    "Χίφι: «Είμαι καλύτερος από πολλούς παίκτες του ΝΒΑ, κάποια στιγμή θα έρθει η ευκαιρία μου»",
+    "Ιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»"
+   ],
+   "teams": [
+    "Μπαρτσελόνα",
+    "Βιλερμπάν",
+    "Μπαρτσελόνα"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw",
+    "bk_eu"
+   ],
+   "lg": "NBA",
+   "d": 1798832748000,
+   "up": 1798822873163,
+   "mod": 1798839470159,
+   "pr": 7,
+   "checked": 1798839470159
+  },
+  {
+   "slug": "fenerbahce-maksvytis-rytas-apochorisi",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fenerbahce_%C3%9Clker_Arena.jpg/1280px-Fenerbahce_%C3%9Clker_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "https://www.flickr.com/photos/davidcjones/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Fenerbahce_%C3%9Clker_Arena.jpg",
+    "what": "Αρένα Ούλκερ Σπορτς"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Τέλος συνεργασίας της [Φενέρμπαχτσε](/prognostika/metagrafes-euroleague#t-φενερμπαχτσε) με τον Μακσβίτις",
+   "te": "Maksvytis leaves Fenerbahce for Rytas",
+   "x": "Παρελθόν αποτελεί από την τεχνική ηγεσία της [Φενέρμπαχτσε](/prognostika/metagrafes-euroleague#t-φενερμπαχτσε) ο Κάζις Μακσβίτις, με τον Λιθουανό προπονητή να συνεχίζει την καριέρα του στη Ρίτας.",
+   "xe": "Kazys Maksvytis leaves Fenerbahce and joins Rytas.",
+   "kw": [
+    "Φενέρμπαχτσε",
+    "Μακσβίτις",
+    "Ρίτας",
+    "μπάσκετ"
+   ],
+   "lk": [
+    {
+     "n": "Φενέρμπαχτσε",
+     "ne": "Fenerbahce",
+     "h": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε",
+     "he": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε"
+    },
+    {
+     "n": "Ευρωλίγκα",
+     "ne": "Euroleague",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/prognostika/vathmologia-euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/euroleague/2599547/fenermpahtse-parelthon-o-maksbitis-anakoinothike-apo-ti-ritas"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/apochorise-apo-ti-fenermpachtse-o-maksvitis-senaria-epistrofis-sti-lithoyania-gia-tin-ritas-vilnioys-125807"
+    }
+   ],
+   "srcT": [
+    "Φενέρμπαχτσε: Παρελθόν ο Μακσβίτις, ανακοινώθηκε από τη Ρίτας",
+    "Αποχώρησε από τη Φενέρμπαχτσε ο Μακσβίτις - Σενάρια επιστροφής στη Λιθουανία για την Ρίτας Βίλνιους"
+   ],
+   "teams": [
+    "Φενέρμπαχτσε",
+    "Φενέρμπαχτσε"
+   ],
+   "keys": [
+    "bk_eu",
+    "tr"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798831883000,
+   "up": 1798839470159,
+   "pr": 2,
+   "checked": 1798839470159
+  },
+  {
+   "slug": "symfonia-panathinaikou-me-sarleroua-gia-ton-frednti-empeba",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Apostolos_Nikolaidis_Stadium_Gate_13_Entrance.JPG/1280px-Apostolos_Nikolaidis_Stadium_Gate_13_Entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Geo8rge",
+    "lic": "Public domain",
+    "src": "https://commons.wikimedia.org/wiki/File:Apostolos_Nikolaidis_Stadium_Gate_13_Entrance.JPG",
+    "what": "Γήπεδο Απόστολος Νικολαΐδης"
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Συμφωνία Παναθηναϊκού με Σαρλερουά για τον Φρέντι Εμπεμπά",
+   "te": "Panathinaikos agrees with Charleroi for Freddy Mvemba",
+   "x": "Σύμφωνα με βελγικό δημοσίευμα, ο [Παναθηναϊκός](https://www.mathebalitsa.gr/prognostika/metagrafes-super-league#t-παναθηναικος) τα βρήκε με τη Σαρλερουά για τη μεταγραφή του Φρέντι Εμπεμπά.",
+   "xe": "According to a Belgian report, Panathinaikos has reached an agreement with Charleroi for the transfer of Freddy Mvemba.",
+   "kw": [
+    "Παναθηναϊκός",
+    "Εμπεμπά",
+    "Σαρλερουά",
+    "μεταγραφές",
+    "Super League"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Παναθηναϊκός",
+     "ne": "Panathinaikos Transfers",
+     "h": "/prognostika/metagrafes-super-league#t-παναθηναικος",
+     "he": "/prognostika/metagrafes-super-league#t-παναθηναικος"
+    },
+    {
+     "n": "Προγνωστικά Super League",
+     "ne": "Super League Predictions",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    },
+    {
+     "n": "Βαθμολογία Super League",
+     "ne": "Super League Standings",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/podosfero/superleague/4532725/symfonise-me-ti-sarleroua-gia-ton-ebeba-o-panathinaikos-to-poso-tis-metagrafis/"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320157/o-panathinaikos-symfonise-me-sarleroua-gia-empempa-to-kostos-metagrafis/"
+    },
+    {
+     "n": "Metrosport",
+     "u": "https://www.metrosport.gr/symfonia-panathinaikoy-me-sarleroya-gia-ton-empempa-1338920"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899110/podosfairo/panathinaikos-kai-sarleroua-ta-vrikan-gia-ebeba.html"
+    }
+   ],
+   "srcT": [
+    "«Συμφώνησε με τη Σαρλερουά για τον Εμπεμπά ο Παναθηναϊκός – Το ποσό της μεταγραφής»",
+    "«Ο Παναθηναϊκός συμφώνησε με Σαρλερουά για Εμπεμπά!» – Το κόστος μεταγραφής!",
+    "«Συμφωνία Παναθηναϊκού με Σαρλερουά για τον Εμπεμπά",
+    "Παναθηναϊκός και Σαρλερουά τα βρήκαν για Εμπεμπά"
+   ],
+   "teams": [
+    "Παναθηναϊκός",
+    "Παναθηναϊκός",
+    "Παναθηναϊκός"
+   ],
+   "keys": [
+    "bk_eu",
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798835700000,
+   "up": 1798839470159,
+   "pr": 4,
+   "checked": 1798839470159
+  },
+  {
    "slug": "mvp-nba-gouempanjama-flag-antetokounmpo",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/20141012_American_Airlines_Center.jpg/1280px-20141012_American_Airlines_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -385,66 +753,6 @@
    "checked": 1798832887577
   },
   {
-   "slug": "real-madriti-konta-ston-tzoni-nteivis",
-   "img": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Palacio_de_Deportes_%28Madrid%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "Rux",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Palacio_de_Deportes_(Madrid)_04.jpg",
-    "what": "WiZink Center"
-   },
-   "sp": "bk",
-   "tag": "rum",
-   "t": "Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις",
-   "te": "Real Madrid: Close to acquiring Johnny Davis",
-   "x": "Η Ρεάλ Μαδρίτης βρίσκεται κοντά στην απόκτηση του 24χρονου Αμερικανού γκαρντ Τζόνι Ντέιβις, σύμφωνα με δημοσιεύματα.",
-   "xe": "Real Madrid is close to acquiring 24-year-old American guard Johnny Davis, according to reports.",
-   "kw": [
-    "Ρεάλ Μαδρίτης",
-    "Τζόνι Ντέιβις",
-    "μεταγραφές",
-    "Ευρωλίγκα",
-    "Κορφέζ"
-   ],
-   "lk": [
-    {
-     "n": "Ρεάλ Μαδρίτης",
-     "ne": "Real Madrid",
-     "h": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης",
-     "he": "/prognostika/metagrafes-euroleague#t-ρεαλ-μαδριτης"
-    },
-    {
-     "n": "μεταγραφική λίστα",
-     "ne": "transfer list",
-     "h": "/prognostika/metagrafes-euroleague",
-     "he": "/prognostika/metagrafes-euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/mpasket/euroleague/real-madritis-konta-stin-apoktisi-tou-tzoni-nteivis/"
-    }
-   ],
-   "srcT": [
-    "Ρεάλ Μαδρίτης: Κοντά στην απόκτηση του Τζόνι Ντέιβις"
-   ],
-   "teams": [
-    "Ρεάλ Μαδρίτης",
-    "Ρεάλ Μαδρίτης"
-   ],
-   "keys": [
-    "bk_eu",
-    "ll",
-    "tr"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798826700000,
-   "up": 1798832887577,
-   "pr": 1,
-   "checked": 1798832887577
-  },
-  {
    "slug": "los-antzeles-leikers-polisi-12-5-dis-dolaria",
    "sp": "bk",
    "tag": "gen",
@@ -563,91 +871,6 @@
    "d": 1798825500000,
    "up": 1798828926450,
    "pr": 1,
-   "checked": 1798828926450
-  },
-  {
-   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg/1280px-2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Martin2035",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg",
-    "what": ""
-   },
-   "sp": "bk",
-   "tag": "gen",
-   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
-   "te": "Nadir Hifi: I am better than many NBA players",
-   "x": "Ο Ναντίρ Χιφί δηλώνει με αυτοπεποίθηση ότι είναι καλύτερος από πολλούς παίκτες του NBA, διατηρώντας ζωντανό τον στόχο του για το μέλλον.",
-   "xe": "Nadir Hifi expresses confidence that he is better than many NBA players, keeping his goal alive.",
-   "kw": [
-    "Ναντίρ Χιφί",
-    "Παρί",
-    "EuroLeague",
-    "NBA"
-   ],
-   "lk": [
-    {
-     "n": "EuroLeague",
-     "ne": "EuroLeague",
-     "h": "/prognostika/euroleague",
-     "he": "/prognostika/euroleague"
-    },
-    {
-     "n": "Μπαρτσελόνα",
-     "ne": "Barcelona",
-     "h": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα",
-     "he": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα"
-    },
-    {
-     "n": "Βαθμολογία Ευρωλίγκα",
-     "ne": "Euroleague Standings",
-     "h": "/prognostika/vathmologia-euroleague",
-     "he": "/prognostika/vathmologia-euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/den-egkataleipei-to-oneiro-toy-nba-o-chifi-eimai-kalyteros-apo-polloys-paiktes-ekei-125792"
-    },
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319889/ifi-eimai-kalyteros-apo-pollous-paiktes-tou-nba/"
-    },
-    {
-     "n": "Eurohoops",
-     "u": "https://www.eurohoops.net/el/euroleague-el-2/2058229/chifi-kali-nba-ime-kaliteros-apo-pollous-pektes-tou/"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/nba/2599537/ifi-eimai-poly-kalyteros-apo-polloys-paiktes-sto-nba"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1899074/basket/thelei-nba-o-chifi-eimai-kalyteros-apo-pollous-paiktes-ekei.html"
-    }
-   ],
-   "srcT": [
-    "Χίφι καλεί… NBA: “Είμαι καλύτερος από πολλούς παίκτες του”",
-    "Ιφί: «Είμαι πολύ καλύτερος από πολλούς παίκτες στο ΝΒΑ»",
-    "Θέλει NBA ο Χιφί: «Είμαι καλύτερος από πολλούς παίκτες εκεί»"
-   ],
-   "teams": [
-    "Μπαρτσελόνα",
-    "Βιλερμπάν",
-    "Μπαρτσελόνα"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw",
-    "bk_eu"
-   ],
-   "lg": "NBA",
-   "d": 1798826166000,
-   "up": 1798822873163,
-   "mod": 1798828926450,
-   "pr": 5,
    "checked": 1798828926450
   },
   {
@@ -3792,211 +4015,7 @@
    "mod": 1798617672927,
    "pr": 5,
    "checked": 1798617672927
-  },
-  {
-   "slug": "tzortzevits-o-paok-xtistike-gyro-apo-ton-osman",
-   "sp": "bk",
-   "tag": "res",
-   "t": "Τζόρτζεβιτς: «Ο ΠΑΟΚ χτίστηκε γύρω από τον Όσμαν»",
-   "te": "Djordjevic: PAOK was built around Osman",
-   "x": "Η Μπαχτσεσεχίρ επικράτησε με 83-72 του ΠΑΟΚ στην Πυλαία, φτάνοντας στη δεύτερη φετινή νίκη της απέναντι στην ελληνική ομάδα.",
-   "xe": "Bahcesehir defeated PAOK 83-72 in Pylaia, achieving its second win this season against the Greek team.",
-   "kw": [
-    "Τζόρτζεβιτς",
-    "ΠΑΟΚ",
-    "Μπαχτσεσεχίρ",
-    "Όσμαν",
-    "Basket League"
-   ],
-   "sc": "72-83",
-   "h": "ΠΑΟΚ",
-   "a": "Μπαχτσεσεχίρ",
-   "lk": [
-    {
-     "n": "ΠΑΟΚ",
-     "ne": "PAOK",
-     "h": "/prognostika/vathmologia-basket-league",
-     "he": "/prognostika/vathmologia-basket-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/eurocup/2598981/tzortzebits-o-paok-htistike-gyro-apo-ton-osman"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/tzortzevits-tromeri-i-atmosfaira-otan-epistrepsei-o-osman-o-paok-tha-einai-se-allo-epipedo-125443"
-    },
-    {
-     "n": "Metrosport",
-     "u": "https://www.metrosport.gr/tzortzevits-moy-aresei-poly-na-paizo-edo-otan-epistrepsei-o-osman-tha-einai-se-allo-epipedo-o-paok-1338661"
-    }
-   ],
-   "srcT": [
-    "Τζόρτζεβιτς: «Ο ΠΑΟΚ χτίστηκε γύρω από τον Όσμαν»",
-    "Τζόρτζεβιτς: «Τρομερή η ατμόσφαιρα - Οταν επιστρέψει ο Οσμάν, ο ΠΑΟΚ θα είναι σε άλλο επίπεδο»",
-    "Τζόρτζεβιτς: «Μου αρέσει πολύ να παίζω εδώ - Όταν επιστρέψει ο Όσμαν θα είναι σε άλλο επίπεδο ο ΠΑΟΚ»"
-   ],
-   "teams": [
-    "ΠΑΟΚ",
-    "ΠΑΟΚ"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Basket League",
-   "d": 1798580587000,
-   "up": 1798616262327,
-   "pr": 3,
-   "checked": 1798616262327
-  },
-  {
-   "slug": "linds-chal-kostoulas-mpraiton-totenam-premier-league",
-   "sp": "fb",
-   "tag": "res",
-   "t": "Πεντάρα η Λιντς στη Χαλ και άνοδος στην τετράδα",
-   "te": "Leeds 5-0 Hull, Kostoulas scores for Brighton",
-   "x": "Η [Λιντς](/prognostika/vathmologia-premier-league) διέλυσε με 5-0 τη Χαλ του Κωνσταντή Τζολάκη εκτός έδρας για τη 18η αγωνιστική της Premier League.",
-   "xe": "Leeds crushed Hull 5-0 away, while Kostoulas scored for Brighton in a 1-1 draw against Tottenham.",
-   "kw": [
-    "Λιντς",
-    "Χαλ",
-    "Κωστούλας",
-    "Μπράιτον",
-    "Τότεναμ",
-    "Premier League"
-   ],
-   "sc": "5-0",
-   "h": "Χαλ",
-   "a": "Λιντς",
-   "lk": [
-    {
-     "n": "Λιντς",
-     "ne": "Leeds",
-     "h": "/prognostika/vathmologia-premier-league",
-     "he": "/prognostika/vathmologia-premier-league"
-    },
-    {
-     "n": "Μπράιτον",
-     "ne": "Brighton",
-     "h": "/prognostika/vathmologia-premier-league",
-     "he": "/prognostika/vathmologia-premier-league"
-    },
-    {
-     "n": "Τότεναμ",
-     "ne": "Tottenham",
-     "h": "/prognostika/vathmologia-premier-league",
-     "he": "/prognostika/vathmologia-premier-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/chal-lints-0-5-apotomi-prosgeiosi-kai-diasyrmos-gia-tis-tigreis-125441"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/premier-league/2598980/apithanos-kostoylas-pentara-sti-hal-toy-tzolaki-i-lints"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/lints-gia-champions-league-erixe-pentara-sti-chal-tou-tzolaki-kai-patise-tetrada-isopalia-gia-totenam-kai-braiton-me-skorer-kostoula"
-    }
-   ],
-   "srcT": [
-    "Η Λιντς διέσυρε με «πεντάρα» τη Χαλ του Τζολάκη",
-    "Απίθανος Κωστούλας, πεντάρα στη Χαλ του Τζολάκη η Λιντς!",
-    "Λιντς για Champions League, έριξε πεντάρα στη Χαλ του Τζολάκη και πάτησε τετράδα – Ο Κωστούλας έσωσε την ισοπαλία για την Μπράιτον στο Λονδίνο"
-   ],
-   "teams": [
-    "Λιντς",
-    "Μπράιτον",
-    "Τότεναμ"
-   ],
-   "keys": [
-    "pl"
-   ],
-   "lg": "Premier League",
-   "d": 1798579920000,
-   "up": 1798616262327,
-   "pr": 3,
-   "checked": 1798616262327
-  },
-  {
-   "slug": "panathinaikos-olympiakos-reggiardo-newells",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Apostolos_Nikolaidis_Stadium_Gate_13_Entrance.JPG/1280px-Apostolos_Nikolaidis_Stadium_Gate_13_Entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Geo8rge",
-    "lic": "Public domain",
-    "src": "https://commons.wikimedia.org/wiki/File:Apostolos_Nikolaidis_Stadium_Gate_13_Entrance.JPG",
-    "what": "Γήπεδο Απόστολος Νικολαΐδης"
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Επαφές του Παναθηναϊκού με Νιούελς Ολντ Μπόις για Λούκα Ρεγκιάρντο",
-   "te": "Panathinaikos in talks with Newell's Old Boys for Luca Reggiardo",
-   "x": "Σε επαφές με την Νιούελς Ολντ Μπόις για την απόκτηση του Λούκα Ρεγκιάρντο βρίσκεται ο [Παναθηναϊκός](/prognostika/vathmologia-super-league), με τον [Ολυμπιακό](/prognostika/metagrafes-super-league) να βρίσκεται επίσης στο «κόλπο».",
-   "xe": "Panathinaikos is in talks with Newell's Old Boys to acquire Luca Reggiardo, with Olympiakos also in the mix.",
-   "kw": [
-    "Παναθηναϊκός",
-    "Ολυμπιακός",
-    "Λούκα Ρεγκιάρντο",
-    "Νιούελς Ολντ Μπόις",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "Παναθηναϊκός",
-     "ne": "Panathinaikos",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    },
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiakos",
-     "h": "/prognostika/metagrafes-super-league",
-     "he": "/prognostika/metagrafes-super-league"
-    },
-    {
-     "n": "μεταγραφές Super League",
-     "ne": "Super League transfers",
-     "h": "/prognostika/metagrafes-super-league",
-     "he": "/prognostika/metagrafes-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/o-panathinaikos-einai-se-epafes-me-tin-nioules-olnt-bois-gia-ton-louka-regkiarnto-sto-kolpo-o-olybiakos"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2598943/panathinaikos-xekinise-synomilies-me-ton-loyka-regkiarnto-poy-thelei"
-    }
-   ],
-   "srcT": [
-    "«Ο Παναθηναϊκός είναι σε επαφές με την Νιούλες Ολντ Μπόις για τον Λούκα Ρεγκιάρντο – Στο «κόλπο» ο Ολυμπιακός»",
-    "Παναθηναϊκός: Ξεκίνησε συνομιλίες με τον Λούκα Ρεγκιάρντο, που θέλει και ο Ολυμπιακός, λένε οι Αργεντίνοι"
-   ],
-   "teams": [
-    "Παναθηναϊκός",
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Παναθηναϊκός"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798569590000,
-   "up": 1798581011074,
-   "pr": 2,
-   "checked": 1798581011074
   }
  ],
- "at": 1798837557047
+ "at": 1798839470159
 }

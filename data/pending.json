@@ -1,5 +1,5 @@
 {
- "at": 1798837557047,
+ "at": 1798839470159,
  "apprOk": true,
  "items": [
   {
@@ -21,33 +21,6 @@
     "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
    ],
    "at": 1798718476032
-  },
-  {
-   "id": "189ivcs",
-   "kind": "new",
-   "t": "Άνετη νίκη των Σπερς στη Σάρλοτ - Πρωταγωνιστές οι Γουεμπάνιαμα και Καστλ",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319169/aneti-niki-ton-spers-sti-sarlot-protagonistes-oi-gouempaniama-kai-kastl/"
-   ],
-   "at": 1798752265731
-  },
-  {
-   "id": "mpewo6",
-   "kind": "new",
-   "t": "Χόρνετς - Σπερς 93-115: Με 31 πόντους είπε αντίο στο 2026 ο Γουεμπανιάμα",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/nba/2599436/hornets-spers-93-115-me-31-pontoys-eipe-antio-sto-2026-o-goyempaniama",
-    "https://www.gazzetta.gr/basketball/nba/live-sarlot-chornets-san-antonio-spers-perigrafi-31-12-2026"
-   ],
-   "at": 1798752265731
   },
   {
    "id": "1qpzpbb",
@@ -1091,24 +1064,15 @@
    "slug": "",
    "src": [
     "Athletiko",
-    "Gazzetta"
+    "Gazzetta",
+    "Novasports",
+    "Enwsi",
+    "to10"
    ],
    "urls": [
     "https://www.athletiko.gr/o-paok-thelei-daneiko-ton-royi-silva-125816",
-    "https://www.gazzetta.gr/football/superleague/2599557/paok-thelei-daneiko-ton-royi-silba-polisi-zita-i-sportingk"
-   ],
-   "at": 1798837270533
-  },
-  {
-   "id": "10umv61",
-   "kind": "new",
-   "t": "Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι",
-   "slug": "",
-   "src": [
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.sportal.gr/basket/article/apo-ti-zalgkiris-stin-bantalona-o-kaontiritsi"
+    "https://www.gazzetta.gr/football/superleague/2599557/paok-thelei-daneiko-ton-royi-silba-polisi-zita-i-sportingk",
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320319/protasi-tou-paok-gia-roui-silva-ta-thelo-tis-sportingk-lisavonas/"
    ],
    "at": 1798837270533
   },
@@ -1124,47 +1088,6 @@
     "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320255/panathinaikos-o-nistroup-efere-rekor-15etias-sto-oaka/"
    ],
    "at": 1798837270533
-  },
-  {
-   "id": "f68bxd",
-   "kind": "new",
-   "t": "Πώς ο νέος Νόμος για τα Εργασιακά Δικαιώματα επηρεάζει την Premier League",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899113/podosfairo/pos-o-neos-nomos-gia-ta-ergasiaka-dikaiomata-epireazei-tin-premier-league.html",
-    "https://www.athletiko.gr/pos-o-neos-nomos-gia-ta-ergasiaka-dikaiomata-epireazei-tin-premier-league-apo-tin-proti-mera-toy-2027-125809"
-   ],
-   "at": 1798837270533
-  },
-  {
-   "id": "1wu86ow",
-   "kind": "upd",
-   "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
-   "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
-   "src": [
-    "Athletic.gr"
-   ],
-   "urls": [
-    "https://www.athletic.gr/europe-football/1072062-upegrapse-sti-napoli-o-20chronos-antre-louiz/"
-   ],
-   "at": 1798837270533
-  },
-  {
-   "id": "ppkspu",
-   "kind": "new",
-   "t": "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320199/monomaxia-giounaitent-kai-pari-gia-17xrono-stoper/"
-   ],
-   "at": 1798837417430
   },
   {
    "id": "wnebsf",

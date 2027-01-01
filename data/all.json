@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "slug": "fenermpachtse-apochorise-synergatis-tou-giasikevitsious",
+   "t": "Τέλος συνεργασίας για συνεργάτη του Γιασικεβίτσιους στη Φενέρμπαχτσε",
+   "up": 1798839470159
+  },
+  {
+   "slug": "real-madriti-konta-ston-tzoni-nteivis",
+   "t": "Τζόνι Ντέιβις: Επιβεβαίωσε τη μεταγραφή του στη Ρεάλ Μαδρίτης",
+   "up": 1798832887577,
+   "mod": 1798839470159
+  },
+  {
+   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
+   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
+   "up": 1798822873163,
+   "mod": 1798839470159
+  },
+  {
+   "slug": "fenerbahce-maksvytis-rytas-apochorisi",
+   "t": "Τέλος συνεργασίας της [Φενέρμπαχτσε](/prognostika/metagrafes-euroleague#t-φενερμπαχτσε) με τον Μακσβίτις",
+   "up": 1798839470159
+  },
+  {
+   "slug": "symfonia-panathinaikou-me-sarleroua-gia-ton-frednti-empeba",
+   "t": "Συμφωνία Παναθηναϊκού με Σαρλερουά για τον Φρέντι Εμπεμπά",
+   "up": 1798839470159
+  },
+  {
    "slug": "mvp-nba-gouempanjama-flag-antetokounmpo",
    "t": "MVP NBA: Πρώτος ο Γουεμπανιάμα, τρίτος ο Φλαγκ, πέμπτος ο Αντετοκούνμπο",
    "up": 1798837417430
@@ -33,11 +60,6 @@
    "mod": 1798832887577
   },
   {
-   "slug": "real-madriti-konta-ston-tzoni-nteivis",
-   "t": "Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις",
-   "up": 1798832887577
-  },
-  {
    "slug": "los-antzeles-leikers-polisi-12-5-dis-dolaria",
    "t": "Οριστική συμφωνία για την πώληση των Λος Άντζελες Λέικερς",
    "up": 1798746127772,
@@ -48,12 +70,6 @@
    "t": "Παναθηναϊκός: Γιγαντώνεται εντός κι εκτός γηπέδου",
    "up": 1798828926450,
    "sp": "fb"
-  },
-  {
-   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
-   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
-   "up": 1798822873163,
-   "mod": 1798828926450
   },
   {
    "slug": "euroleague-i-pempti-allagi-proponiti-stin-mpartselona",
@@ -579,5 +595,5 @@
    "up": 1798290715898
   }
  ],
- "at": 1798837557047
+ "at": 1798839470159
 }
