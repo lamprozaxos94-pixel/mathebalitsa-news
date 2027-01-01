@@ -1,5 +1,5 @@
 {
- "at": 1798794458394,
+ "at": 1798797692287,
  "apprOk": true,
  "items": [
   {
@@ -29,122 +29,6 @@
     "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin"
    ],
    "at": 1798696874943
-  },
-  {
-   "id": "1618m9x",
-   "kind": "new",
-   "t": "Ιωαννίδης – Γιατί η Μπολόνια περιμένει τη Σίτι",
-   "slug": "",
-   "src": [
-    "Sportime"
-   ],
-   "urls": [
-    "https://sportime.gr/ellines-tou-eksoterikou/ioannidis-i-bolonia-perimeni-ti-siti-i-tin-parma"
-   ],
-   "at": 1798710287810
-  },
-  {
-   "id": "kit6u6",
-   "kind": "new",
-   "t": "Μεταγραφές: Κάνγκουα, Ζότα Σίλβα, Μάγερ κι Εντιαγέ στην πρώτη γραμμή",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/superleague/2597648/metagrafes-kangkoya-zota-silba-mager-ki-entiage-stin-proti-grammi"
-   ],
-   "at": 1798710287810
-  },
-  {
-   "id": "vek5sk",
-   "kind": "new",
-   "t": "Devin Booker sends message to VJ Edgecombe after dangerous foul",
-   "slug": "",
-   "src": [
-    "BasketNews",
-    "ESPN NBA"
-   ],
-   "urls": [
-    "https://basketnews.com/news-262201-devin-booker-sends-message-to-vj-edgecombe-after-dangerous-foul.html",
-    "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe"
-   ],
-   "at": 1798710287810
-  },
-  {
-   "id": "1tukn09",
-   "kind": "new",
-   "t": "Ανοιχτός για το μέλλον του ο Ρούμπεν Βάργκας – Τι ισχύει ενόψει Ιανουαρίου",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/anoichtos-gia-to-mellon-tou-o-rouben-vargkas-ti-ischyei-enopsei-ianouariou",
-    "https://www.athletiko.gr/o-roympen-vargkas-poy-echei-akoystei-gia-ton-olympiako-afise-anoichto-to-endechomeno-na-fygei-apo-ti-sevilli-125645"
-   ],
-   "at": 1798710287810
-  },
-  {
-   "id": "ed4enm",
-   "kind": "new",
-   "t": "Super League | Παναθηναϊκός φαβορί για τον τίτλο, Ολυμπιακός, ΑΕΚ και ΠΑΟΚ πάντα μέσα στη μάχη!",
-   "slug": "",
-   "src": [
-    "Athletiko",
-    "Sportal",
-    "to10"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/super-league-panathinaikos-favori-ghia-ton-titlo-olimpiakos-aek-kai-paok-panta-mesa-sti-machi-125653",
-    "https://www.sportal.gr/sportal-bet/article/super-league-panathinaikos-favori-gia-ton-titlo-olybiakos-aek-kai-paok-panta-mesa-sti-machi",
-    "https://www.to10.gr/stoixima/4531195/super-league-panathinaikos-favori-gia-ton-titlo-olybiakos-aek-ke-paok-panta-mesa-sti-machi/"
-   ],
-   "at": 1798711273554
-  },
-  {
-   "id": "sv86s3",
-   "kind": "new",
-   "t": "Συγκινεί ο αδερφός του Ντιόγκενες: «Έχασα τους δύο πιο σημαντικούς ανθρώπους στη ζωή μου»",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/brasilero-serie-a/article/15318423/sygkinei-o-aderfos-tou-ntiogkenes-exasa-tous-dyo-pio-simantikous-anthropous-sti-zoi-mou/",
-    "https://www.sportal.gr/podosfairo/article/sparaktiko-minyma-apo-ton-adelfo-tou-ntiogkenes-echasa-tous-dyo-pio-simantikous-anthropous-sti-zoi-mou"
-   ],
-   "at": 1798711273554
-  },
-  {
-   "id": "106stwu",
-   "kind": "new",
-   "t": "Ολυμπιακός: Έβαψε κόκκινο το 2026 και το αποχαιρέτησε με μπασκετική ραψωδία!",
-   "slug": "",
-   "src": [
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.sportal.gr/blogs/article/olybiakos-evapse-kokkino-to-2026-kai-to-apochairetise-me-basketiki-rapsodia"
-   ],
-   "at": 1798711273554
-  },
-  {
-   "id": "lfpp0q",
-   "kind": "new",
-   "t": "Μόντριτς: «Η Μίλαν θα είναι η πρώτη που θα μάθει αν θα παραμείνω και την επόμενη σεζόν»",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/serie/2599309/loyka-montrits-i-milan-tha-einai-i-proti-poy-tha-mathei-tha-parameino-kai",
-    "https://www.ertsports.gr/podosfairo/serie-a/montrits-tin-katallili-stigmi-tha-paro-tin-apofasi-mou-kai-i-milan-tha-einai-i-proti-pou-tha-mathei/"
-   ],
-   "at": 1798711273554
   },
   {
    "id": "1xromor",
@@ -1146,19 +1030,6 @@
    "at": 1798794070614
   },
   {
-   "id": "el1rpw",
-   "kind": "new",
-   "t": "H Mπαρτσελόνα επέλεξε τον Γκαλμπάτι: Σε τροχιά συμφωνίας οι δυο πλευρές",
-   "slug": "",
-   "src": [
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/h-mpartselona-epelexe-ton-gkalmpati-se-trochia-symfonias-oi-dyo-pleyres-125750"
-   ],
-   "at": 1798794070614
-  },
-  {
    "id": "1u4ywmq",
    "kind": "new",
    "t": "Τίμπεργουλβς - Νάγκετς 114-123: Διπλό με double - double του Γιόκιτς",
@@ -1196,6 +1067,65 @@
     "https://www.athletiko.gr/i-emfanisi-toy-antetokoynmpo-stin-itta-ton-chit-apo-toys-thanter-125731"
    ],
    "at": 1798794171563
+  },
+  {
+   "id": "m0w7tn",
+   "kind": "new",
+   "t": "Χάποελ Τελ Αβίβ: Ο Γιανάι φέρεται να απείλησε με μήνυση την ποδοσφαιρική ομάδα",
+   "slug": "",
+   "src": [
+    "to10",
+    "Novasports",
+    "Gazzetta",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.to10.gr/basket/euroleague/4532107/chapoel-tel-aviv-o-gianai-ferete-na-apilise-me-minysi-tin-podosferiki-omada/",
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15319625/minysi-sok-apo-ton-gianai-stin-podosfairiki-omada-tis-xapoel/",
+    "https://www.gazzetta.gr/basketball/euroleague/2599461/gianai-apeilise-tin-podosfairiki-omada-tis-hapoel-me-minysi"
+   ],
+   "at": 1798797692287
+  },
+  {
+   "id": "1lwym6r",
+   "kind": "new",
+   "t": "Μπάγερν Μονάχου: Η ιστορία της τέταρτης θέσης",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.novasports.gr/category/the-experts/article/15313688/mpagern-monaxou-i-istoria-tis-tetartis-thesis/",
+    "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss"
+   ],
+   "at": 1798797692287
+  },
+  {
+   "id": "q0oz57",
+   "kind": "new",
+   "t": "Βρήκε τον αντί-Σέκουλιτς η Μπαρτσελόνα: Συμφωνία με Γκαλμπιάτι μέχρι το 2029",
+   "slug": "",
+   "src": [
+    "Metrosport"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869"
+   ],
+   "at": 1798797692287
+  },
+  {
+   "id": "1596zal",
+   "kind": "new",
+   "t": "Ολυμπιακός: Το ρεκόρ του Βεζένκοφ και το 17-16 του 2026",
+   "slug": "",
+   "src": [
+    "Sportime"
+   ],
+   "urls": [
+    "https://sportime.gr/olimpiakos/olimpiakos-bagern-17-vezenkof-16-sto-pio-trelo-dekalepto-tou-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+   ],
+   "at": 1798797692287
   }
  ]
 }

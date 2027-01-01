@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798797692287,
+   "m": "write",
+   "w": 7,
+   "s": 10,
+   "e": 10
+  },
+  {
    "at": 1798794458394,
    "m": "write",
    "w": 0,
@@ -692,57 +699,143 @@
    "w": 4,
    "s": 2,
    "e": 0
-  },
-  {
-   "at": 1798461665608,
-   "m": "write",
-   "w": 9,
-   "s": 8,
-   "e": 18
   }
  ],
  "last": {
-  "at": 1798794458394,
+  "at": 1798797692287,
   "feeds": {
    "Metrosport": 50,
+   "Gazzetta": 49,
    "Athletiko": 50,
    "Sportime": 50,
-   "to10": 20,
-   "Gazzetta": 49,
-   "Sportal": 20,
-   "Eurohoops": 20,
    "Sky Sports (en)": 11,
-   "BasketNews (en)": 10,
+   "BasketNews": "ERR HTTP 403",
    "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
-   "Athletic.gr": 20,
+   "ESPN NBA (en)": 21,
+   "to10": 20,
    "90min (en)": 90,
+   "Sportal": 20,
+   "Athletic.gr": 20,
    "BBC Sport (en)": 79,
-   "Eurohoops (en)": 20,
+   "Eurohoops": 20,
+   "Enwsi": 0,
    "Novasports": 50,
-   "Ola Prasina 1908": 10,
-   "Enwsi": 20,
+   "Kingsport": "ERR HTTP 415",
+   "Eurohoops (en)": 20,
    "inPAOK": 20,
-   "ΕΡΤ Sports": 35,
-   "Kingsport": 20
+   "Ola Prasina 1908": 10,
+   "ΕΡΤ Sports": 35
   },
-  "picked": 0,
-  "written": [],
-  "skipped": [],
-  "errors": [],
+  "picked": 4,
+  "written": [
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Χάποελ Τελ Αβίβ: Ο Γιανάι φέρεται να απείλησε με μήνυση την ποδοσφαιρική ομάδα",
+    "src": "to10, Novasports, Gazzetta, Athletiko"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Μπάγερν Μονάχου: Η ιστορία της τέταρτης θέσης",
+    "src": "Novasports, BBC Sport"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Βρήκε τον αντί-Σέκουλιτς η Μπαρτσελόνα: Συμφωνία με Γκαλμπιάτι μέχρι το 2029",
+    "src": "Metrosport"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ολυμπιακός: Το ρεκόρ του Βεζένκοφ και το 17-16 του 2026",
+    "src": "Sportime"
+   },
+   {
+    "slug": "roma-garnatso-diapragmateyseis-moreto",
+    "t": "Ρόμα: Προχωρούν οι συζητήσεις για την απόκτηση του Γκαρνάτσο",
+    "src": "Gazzetta"
+   },
+   {
+    "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
+    "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
+    "src": "ΕΡΤ Sports"
+   },
+   {
+    "slug": "barcelona-galbiati-symfonia",
+    "t": "Μπαρτσελόνα: Επέλεξε τον Γκαλμπάτι – Σε τροχιά συμφωνίας",
+    "src": "Athletiko"
+   }
+  ],
+  "skipped": [
+   {
+    "t": "Ιωαννίδης – Γιατί η Μπολόνια περιμένει τη Σίτι",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Μεταγραφές: Κάνγκουα, Ζότα Σίλβα, Μάγερ κι Εντιαγέ στην πρώτη γραμμή",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Devin Booker sends message to VJ Edgecombe after dangerous foul",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Ανοιχτός για το μέλλον του ο Ρούμπεν Βάργκας – Τι ισχύει ενόψει Ιανουαρίου",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Super League | Παναθηναϊκός φαβορί για τον τίτλο, Ολυμπιακός, ΑΕΚ και ΠΑΟΚ πάντα μέσα στη μάχη!",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Συγκινεί ο αδερφός του Ντιόγκενες: «Έχασα τους δύο πιο σημαντικούς ανθρώπους στη ζωή μου»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Ολυμπιακός: Έβαψε κόκκινο το 2026 και το αποχαιρέτησε με μπασκετική ραψωδία!",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Μόντριτς: «Η Μίλαν θα είναι η πρώτη που θα μάθει αν θα παραμείνω και την επόμενη σεζόν»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Υπέγραψε στη Νάπολι ο 20χρονος Αντρέ Λουίζ",
+    "why": "ο επιμελητής διόρθωσε: Λάθος σύνταξη στη φράση 'τη [μεταγραφές Serie A]' (πρέπει να ταιριάζει γραμματικά). · Η αναφορά στην Κορίνθιανς αντικαταστάθηκε λανθασμένα με τον σύνδεσμο [Βαθμολογία Brasileirão]."
+   },
+   {
+    "t": "H Mπαρτσελόνα επέλεξε τον Γκαλμπάτι: Σε τροχιά συμφωνίας οι δυο πλευρές",
+    "why": "ο επιμελητής διόρθωσε: Αφύσικη/αγραμματική φράση στον σύνδεσμο: «βαθμολογία Ευρωλίγκα» αντί για «βαθμολογία της Ευρωλίγκας»."
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please "
+  ],
   "foreignJoined": 1,
-  "notSerious": 60,
+  "notSerious": 78,
   "foreignOnly": {
-   "candidates": 1,
+   "candidates": 0,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-latest": 2,
+   "gemini-flash-lite-latest": 3,
+   "gemini-3.5-flash": 1
+  },
   "mode": "write",
-  "queue": 83
+  "queue": 76
  },
  "lastReview": {
-  "at": 1798794171563,
-  "pub": 1,
+  "at": 1798797692287,
+  "pub": 3,
   "upd": 0,
-  "q": 83
+  "q": 76
  }
 }

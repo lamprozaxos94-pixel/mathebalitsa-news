@@ -1,6 +1,192 @@
 {
  "items": [
   {
+   "slug": "barcelona-galbiati-symfonia",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Palau_Blaugrana_03.jpg/1280px-Palau_Blaugrana_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Kuebi = Armin Kübelbeck",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Palau_Blaugrana_03.jpg",
+    "what": "Παλάου Μπλαουγκράνα"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Μπαρτσελόνα: Επέλεξε τον Γκαλμπάτι – Σε τροχιά συμφωνίας",
+   "te": "Barcelona targets Galbiati: Parties close to agreement",
+   "x": "Σε τροχιά συμφωνίας με τον Γκαλμπάτι βρίσκεται η Μπαρτσελόνα, σύμφωνα με πληροφορίες του Athletiko.",
+   "xe": "Barcelona is closing in on an agreement with Galbiati, according to reports by Athletiko.",
+   "kw": [
+    "Μπαρτσελόνα",
+    "Γκαλμπάτι",
+    "Ευρωλίγκα",
+    "προπονητής",
+    "μπάσκετ"
+   ],
+   "lk": [
+    {
+     "n": "Προγνωστικά Ευρωλίγκα",
+     "ne": "Euroleague Predictions",
+     "h": "/prognostika/euroleague",
+     "he": "/en/predictions/euroleague"
+    },
+    {
+     "n": "Βαθμολογία Ευρωλίγκα",
+     "ne": "Euroleague Standings",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/en/standings/euroleague"
+    },
+    {
+     "n": "Μεταγραφές Μπαρτσελόνα",
+     "ne": "Barcelona Transfers",
+     "h": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα",
+     "he": "/en/transfers/barcelona"
+    }
+   ],
+   "src": [
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/h-mpartselona-epelexe-ton-gkalmpati-se-trochia-symfonias-oi-dyo-pleyres-125750"
+    }
+   ],
+   "srcT": [
+    "H Mπαρτσελόνα επέλεξε τον Γκαλμπάτι: Σε τροχιά συμφωνίας οι δυο πλευρές"
+   ],
+   "teams": [
+    "Μπαρτσελόνα",
+    "Μπαρτσελόνα"
+   ],
+   "keys": [
+    "bk_eu",
+    "ll"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798793700000,
+   "up": 1798797692287,
+   "pr": 1,
+   "checked": 1798797692287
+  },
+  {
+   "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/1280px-Stadio_Maradona_Serie_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Gaetano Capaldo",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_Serie_A.jpg",
+    "what": "Στάντιο Σαν Πάολο"
+   },
+   "sp": "fb",
+   "tag": "con",
+   "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
+   "te": "Andre Luiz signed for Napoli: Cost and transfer details",
+   "x": "Ο 20χρονος Αντρέ Λουίζ υπέγραψε στη Νάπολι, με το κόστος της συμφωνίας να φτάνει περίπου στα 10 εκατομμύρια ευρώ, όπως επιβεβαίωσε ο σύλλογος.",
+   "xe": "20-year-old Andre Luiz has signed for Napoli, with the deal costing around 10 million euros, as the club confirmed.",
+   "kw": [
+    "Αντρέ Λουίζ",
+    "Νάπολι",
+    "Κορίνθιανς",
+    "μεταγραφή",
+    "Serie A"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Serie A",
+     "ne": "Serie A Transfers",
+     "h": "/prognostika/metagrafes-serie-a",
+     "he": "/prognostika/metagrafes-serie-a"
+    },
+    {
+     "n": "Βαθμολογία Brasileirao",
+     "ne": "Brasileirao Standings",
+     "h": "/prognostika/vathmologia-brasileirao",
+     "he": "/prognostika/vathmologia-brasileirao"
+    },
+    {
+     "n": "Βαθμολογία Serie A",
+     "ne": "Serie A Standings",
+     "h": "/prognostika/vathmologia-serie-a",
+     "he": "/prognostika/vathmologia-serie-a"
+    }
+   ],
+   "src": [
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/podosfairo/serie-a/ypegrapse-sti-napoli-o-20xronos-antre-louiz/"
+    }
+   ],
+   "srcT": [
+    "Υπέγραψε στη Νάπολι ο 20χρονος Αντρέ Λουίζ"
+   ],
+   "teams": [
+    "Κορίνθιανς",
+    "Νάπολι"
+   ],
+   "keys": [
+    "br",
+    "sa"
+   ],
+   "lg": "Brasileirão",
+   "d": 1798768980000,
+   "up": 1798797692287,
+   "pr": 1,
+   "checked": 1798797692287
+  },
+  {
+   "slug": "roma-garnatso-diapragmateyseis-moreto",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Stadio_Olimpico%2C_Roma.jpg/1280px-Stadio_Olimpico%2C_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Nicholas Gemini",
+    "lic": "Public domain",
+    "src": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico,_Roma.jpg",
+    "what": "Ολυμπιακό Στάδιο Ρώμης"
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Ρόμα: Προχωρούν οι συζητήσεις για την απόκτηση του Γκαρνάτσο",
+   "te": "Roma: Negotiations progressing for the signing of Garnacho",
+   "x": "Σε καλό δρόμο βρίσκονται οι επαφές της Ρόμα για την απόκτηση του Αλεχάντρο Γκαρνάτσο, με τις συζητήσεις να παρουσιάζουν πρόοδο.",
+   "xe": "Roma's pursuit to sign Alejandro Garnacho is on the right track, with talks making notable progress.",
+   "kw": [
+    "Ρόμα",
+    "Αλεχάντρο Γκαρνάτσο",
+    "Ματέο Μορέτο",
+    "Serie A"
+   ],
+   "lk": [
+    {
+     "n": "Βαθμολογία Serie A",
+     "ne": "Serie A Standings",
+     "h": "/prognostika/vathmologia-serie-a",
+     "he": "/prognostika/vathmologia-serie-a"
+    },
+    {
+     "n": "Μεταγραφές Ρόμα",
+     "ne": "Roma Transfers",
+     "h": "/prognostika/metagrafes-serie-a#t-ρομα",
+     "he": "/prognostika/metagrafes-serie-a#t-ρομα"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/serie/2599442/roma-anebazei-strofes-gia-tin-apoktisi-toy-gkarnatso-se-kalo-dromo-oi"
+    }
+   ],
+   "srcT": [
+    "Ρόμα: Ανεβάζει στροφές για την απόκτηση του Γκαρνάτσο - Σε καλό δρόμο οι διαπραγματεύσεις"
+   ],
+   "teams": [
+    "Ρόμα"
+   ],
+   "keys": [
+    "sa"
+   ],
+   "lg": "Serie A",
+   "d": 1798753278000,
+   "up": 1798797692287,
+   "pr": 1,
+   "checked": 1798797692287
+  },
+  {
    "slug": "ouasingkton-gouizardnts-eleutheroi-vouksevits-gkil",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/O2_Arena_before_Israel_v_Serbia_at_EuroBasket_%2852339256668%29.jpg/1280px-O2_Arena_before_Israel_v_Serbia_at_EuroBasket_%2852339256668%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3865,233 +4051,7 @@
    "up": 1798461665608,
    "pr": 2,
    "checked": 1798461665608
-  },
-  {
-   "slug": "loyd-kai-vraveia-euroleague-sto-pull-up",
-   "sp": "bk",
-   "tag": "rum",
-   "t": "Απολογισμός πρώτου γύρου στη EuroLeague και ανάλυση για Λόιντ στο Pull Up",
-   "te": "Loyd of Olympiacos and the first round evaluation in EuroLeague",
-   "x": "Στο 14ο επεισόδιο της εκπομπής Pull Up, ο Χρήστος Καούρης και ο Φώτης Κατσικάρης ασχολήθηκαν με το προφίλ του Τζόρνταν Λόιντ και τα κορυφαία στιγμιότυπα του πρώτου γύρου στη [EuroLeague](/prognostika/euroleague).",
-   "xe": "In the 14th episode of Pull Up, Christos Kaouris and Fotis Katsikaris discussed Olympiacos' new signing, Jordan Loyd, as well as the first round awards of the EuroLeague.",
-   "kw": [
-    "Λόιντ",
-    "Ολυμπιακός",
-    "EuroLeague",
-    "Κατσικάρης",
-    "Χεζόνια"
-   ],
-   "lk": [
-    {
-     "n": "EuroLeague",
-     "ne": "EuroLeague",
-     "h": "/prognostika/euroleague",
-     "he": "/prognostika/euroleague"
-    },
-    {
-     "n": "μεταγραφές του Ολυμπιακού",
-     "ne": "Olympiacos transfers",
-     "h": "/prognostika/metagrafes-euroleague",
-     "he": "/prognostika/metagrafes-euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "Eurohoops",
-     "u": "https://www.eurohoops.net/el/trademarks-el/2056500/loint-o-eklektos-tou-bartzoka-ta-vravia-tou-protou-girou-pull-up/"
-    }
-   ],
-   "srcT": [
-    "Λόιντ ο ΕΚΛΕΚΤΟΣ του Μπαρτζώκα & τα βραβεία του πρώτου γύρου | Pull Up"
-   ],
-   "teams": [],
-   "keys": [
-    "bk_eu"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798453153000,
-   "up": 1798461665608,
-   "pr": 1,
-   "checked": 1798461665608
-  },
-  {
-   "slug": "taibi-gia-manda-kalyteros-termatofylakas-stin-italia",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Stadio_Olimpico_-_panoramio.jpg/1280px-Stadio_Olimpico_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Nicholas Frisardi",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_-_panoramio.jpg",
-    "what": "Ολυμπιακό Στάδιο Ρώμης"
-   },
-   "sp": "fb",
-   "tag": "gen",
-   "t": "Τάιμπι για Μανδά: «Είναι ο καλύτερος τερματοφύλακας στην Ιταλία»",
-   "te": "Taibi on Mandas: \"He is the best goalkeeper in Italy\"",
-   "x": "Ο Μάσιμο Τάιμπι εξέφρασε τον θαυμασμό του για τις εμφανίσεις του Χρήστου Μανδά με τη Λάτσιο, αποκαλώντας τον κορυφαίο γκολκίπερ στην Ιταλία.",
-   "xe": "Massimo Taibi expressed his admiration for Christos Mandas' performances with Lazio, calling him the top goalkeeper in Italy.",
-   "kw": [
-    "Χρήστος Μανδάς",
-    "Μάσιμο Τάιμπι",
-    "Λάτσιο",
-    "Serie A"
-   ],
-   "lk": [
-    {
-     "n": "Λάτσιο",
-     "ne": "Lazio",
-     "h": "/prognostika/metagrafes-serie-a#t-λατσιο",
-     "he": "/prognostika/metagrafes-serie-a#t-λατσιο"
-    },
-    {
-     "n": "Serie A",
-     "ne": "Serie A",
-     "h": "/prognostika/serie-a",
-     "he": "/prognostika/serie-a"
-    },
-    {
-     "n": "Βαθμολογία Serie A",
-     "ne": "Serie A Standings",
-     "h": "/prognostika/vathmologia-serie-a",
-     "he": "/prognostika/vathmologia-serie-a"
-    }
-   ],
-   "src": [
-    {
-     "n": "inPAOK",
-     "u": "https://inpaok.com/928206/apotheosi-gia-manda-milame-gia-ton-kalytero-termatofylaka-stin-italia/"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/serie/2598614/taimpi-gia-manda-einai-o-kalyteros-termatofylakas-stin-italia"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/apotheosi-taibi-gia-manda-o-kalyteros-termatofylakas-stin-italia-pic"
-    },
-    {
-     "n": "Athletic.gr",
-     "u": "https://www.athletic.gr/europe-football/1071563-apotheosi-manda-apo-ton-taimpi-milame-gia-ton-kalutero-termatofulaka-stin/"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1898395/podosfairo/apotheose-ton-manda-o-taibi-milame-gia-ton-kalytero-termatofylaka-stin-italia.html"
-    }
-   ],
-   "srcT": [
-    "Αποθέωση για Μανδά: «Μιλάμε για τον καλύτερο τερματοφύλακα στην Ιταλία»",
-    "Τάιμπι για Μανδά: «Είναι ο καλύτερος τερματοφύλακας στην Ιταλία»",
-    "Αποθέωση Τάιμπι για Μανδά: «Ο καλύτερος τερματοφύλακας στην Ιταλία» (pic)",
-    "Αποθέωση Μανδά από τον Τάιμπι: «Μιλάμε για τον καλύτερο τερματοφύλακα στην Ιταλία»",
-    "Αποθέωσε τον Μανδά ο Τάιμπι: «Μιλάμε για τον καλύτερο τερματοφύλακα στην Ιταλία»"
-   ],
-   "teams": [
-    "Λάτσιο",
-    "Μίλαν",
-    "Αταλάντα"
-   ],
-   "keys": [
-    "sa"
-   ],
-   "lg": "Serie A",
-   "d": 1798460400000,
-   "up": 1798461665608,
-   "pr": 5,
-   "checked": 1798461665608
-  },
-  {
-   "slug": "promitheas-aek-77-76-sakota-dilosseis",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ano_Liosia_Olympic_Hall_FIBA_BCL_Athens_F4_20250511_%281%29.jpg/1280px-Ano_Liosia_Olympic_Hall_FIBA_BCL_Athens_F4_20250511_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Zafer",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Ano_Liosia_Olympic_Hall_FIBA_BCL_Athens_F4_20250511_(1).jpg",
-    "what": "Ολυμπιακό Γυμναστήριο Άνω Λιοσίων"
-   },
-   "sp": "bk",
-   "tag": "res",
-   "t": "Σάκοτα: «Χωρίς προσθήκες δεν πάμε πουθενά» μετά την ήττα της ΑΕΚ",
-   "te": "Sakota: 'We are going nowhere without additions' after AEK's defeat",
-   "x": "Ο Προμηθέας επικράτησε της ΑΕΚ με 77-76 στην Πάτρα για τη 12η αγωνιστική της Basket League, με τον Ντράγκαν Σάκοτα να ζητά μεταγραφική ενίσχυση.",
-   "xe": "Promitheas defeated AEK 77-76 in Patras for round 12 of the Basket League, with Dragan Sakota calling for roster reinforcements.",
-   "kw": [
-    "Basket League",
-    "ΑΕΚ",
-    "Προμηθέας",
-    "Ντράγκαν Σάκοτα"
-   ],
-   "sc": "77-76",
-   "h": "Προμηθέας",
-   "a": "ΑΕΚ",
-   "lk": [
-    {
-     "n": "Basket League",
-     "ne": "Basket League",
-     "h": "/prognostika/basket-league",
-     "he": "/prognostika/basket-league"
-    },
-    {
-     "n": "Μεταγραφές ΑΕΚ",
-     "ne": "AEK Transfers",
-     "h": "/prognostika/metagrafes-basket-league#t-αεκ",
-     "he": "/prognostika/metagrafes-basket-league#t-αεκ"
-    },
-    {
-     "n": "Βαθμολογία Basket League",
-     "ne": "Basket League Standings",
-     "h": "/prognostika/vathmologia-basket-league",
-     "he": "/prognostika/vathmologia-basket-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/sakota-choris-prosthikes-den-pame-poythena-125124"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/basket-league/2598538/sakota-i-antidrasi-itan-tragiki-horis-prosthikes-den-pame-poythena"
-    },
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/basket/basket-league/4526377/sakota-choris-prosthikes-den-pame-pouthena-i-antidrasi-ton-pekton-itan-tragiki/"
-    },
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/omades/aek/sakota-i-antidrasi-ton-paikton-itan-tragiki-xoris-prosthikes-den-pame-pouthena/"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1898312/aek/aek-basket/sakota-choris-prosthikes-den-pame-pouthena-simera-imastan-oloi-tragikoi-stin-aek.html"
-    },
-    {
-     "n": "Metrosport",
-     "u": "https://www.metrosport.gr/sakota-meta-tin-itta-apo-ton-promithea-choris-prosthikes-den-pame-poythena-1338458"
-    }
-   ],
-   "srcT": [
-    "Σάκοτα: «Χωρίς προσθήκες δεν πάμε πουθενά!»",
-    "Σάκοτα: «Η αντίδραση ήταν τραγική, χωρίς προσθήκες δεν πάμε πουθενά»",
-    "Σάκοτα: «Χωρίς προσθήκες δεν πάμε πουθενά, η αντίδραση των παικτών ήταν τραγική»",
-    "Σάκοτα: «Η αντίδραση των παικτών ήταν τραγική, χωρίς προσθήκες δεν πάμε πουθενά»",
-    "Σάκοτα: «Χωρίς προσθήκες δεν πάμε πουθενά – Σήμερα ήμασταν όλοι τραγικοί στην ΑΕΚ»",
-    "Σάκοτα μετά την ήττα από τον Προμηθέα: «Χωρίς προσθήκες δεν πάμε πουθενά»"
-   ],
-   "teams": [
-    "ΑΕΚ",
-    "ΑΕΚ",
-    "Προμηθέας Πατρών"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Basket League",
-   "d": 1798449600000,
-   "up": 1798435769195,
-   "mod": 1798461665608,
-   "pr": 6,
-   "checked": 1798461665608
   }
  ],
- "at": 1798794458394
+ "at": 1798797692287
 }
