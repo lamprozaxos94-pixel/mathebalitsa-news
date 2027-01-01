@@ -91,7 +91,9 @@ function pick(items, seen) {
   const local = (c) => c.some((o) => o.keys.some((k) => k === "sl" || k === "bk_gr") || o.teams.some((t) => t.k === "sl" || t.k === "bk_gr"));
   const T = (c) => c.map((o) => o.title).join(" | "), gr = (c) => new Set(c.filter((o) => o.lang !== "en" && !o.fan).map((o) => o.src)).size, en = (c) => c.some((o) => o.lang === "en");
   // 27/12β (ιδιοκτήτης: «δεν έχει έρθει τίποτα από Βαρκελώνη, Αγγλία, Ιταλία, NBA»): ξένο θέμα από ΕΝΑ ελληνικό site περνά όταν είναι σοβαρή είδηση
-  const serious = (c) => !FLUFF.test(T(c)) && (local(c) ? SERIOUS.test(T(c)) || gr(c) >= 2 : gr(c) >= 2 || (gr(c) >= 1 && en(c)) || SERIOUS.test(T(c)));
+  // 1/1: μόνο ποδόσφαιρο/μπάσκετ — άλλα αθλήματα των ίδιων συλλόγων (βόλεϊ, πόλο, χάντμπολ…) δεν προτείνονται καν (ο κειμενογράφος τα αρνείται)
+  const OTHER = /βόλε[ϊι]|(?:^|[^α-ωά-ώ])πόλο(?![α-ωά-ώ])|χάντμπολ|χαντμπολ|φούτσαλ|futsal|volley|handball|water ?polo|τένις|ποδηλασ|στίβο|κολύμβ|μπέιζμπολ|χόκεϊ/i;
+  const serious = (c) => !OTHER.test(T(c)) && !FLUFF.test(T(c)) && (local(c) ? SERIOUS.test(T(c)) || gr(c) >= 2 : gr(c) >= 2 || (gr(c) >= 1 && en(c)) || SERIOUS.test(T(c)));
   const keep = C.filter(serious); REP.notSerious = C.length - keep.length; C.length = 0; C.push(...keep);
   const score = (c) => c.length * 3 + (c.some((o) => o.keys.includes("sl") || o.keys.includes("bk_gr") || o.teams.some((t) => t.k === "sl" || t.k === "bk_gr" || t.k === "bk_eu")) ? 4 : 0) - (c.every((o) => o.fan) ? 3 : 0) - (NOW - c[0].d) / 36e5 * 0.3;
   // 27/12 (ιδιοκτήτης): και ΜΕΓΑΛΑ ξένα θέματα (κυρίως NBA) από γνωστές διεθνείς πηγές, όχι ό,τι ανεβαίνει:
@@ -119,6 +121,7 @@ const RULES = `Είσαι συντάκτης της αθλητικής εφημ�
 1. Ίδια πληροφορία με τις πηγές: ΚΑΘΕ στοιχείο τους μπαίνει (σκορ, σκόρερ, πόντοι, ποσά, ημερομηνίες, ποιος είπε τι). ΤΙΠΟΤΑ δεν αλλάζει, ΤΙΠΟΤΑ δεν προστίθεται από δική σου γνώση. Αν κάτι δεν το λένε οι πηγές, ΔΕΝ το γράφεις.
 2. Δικά μας λόγια: ΟΧΙ αντιγραφή φράσεων. Αν η πηγή είναι ξένη, το γράφεις σε φυσικά ελληνικά (όχι κατά λέξη μετάφραση). Ονόματα παικτών/ομάδων στα ελληνικά όπως τα γράφει ο ελληνικός Τύπος.
 3. Δηλώσεις: μόνο όσα λένε οι πηγές, σε «εισαγωγικά» με το όνομα, σύντομα.
+3γ. Ονόματα διοργανώσεων/ομάδων στη σωστή πτώση, και μέσα σε σύνδεσμο: «της [Ευρωλίγκας](…)», «της Σούπερ Λίγκας» — ποτέ «της Ευρωλίγκα».
 3β. Νούμερα ΠΑΝΤΑ με ψηφία (π.χ. «5 νίκες», «μέσο όρο 3,7», «2 εκατ. ευρώ») — ΠΟΤΕ με λέξεις («πέντε», «τρία κόμμα επτά»). (ιδιοκτήτης 29/12)
 4. Φήμη/ενδιαφέρον/σενάριο = tag "rum" και το γράφεις καθαρά ως φήμη («σύμφωνα με το …»). Ποτέ σαν τετελεσμένο.
 5. Δικό μας επιπλέον κείμενο: ΜΟΝΟ από τα «ΔΕΔΟΜΕΝΑ ΜΑΣ» που σου δίνω (θέση, ρεκόρ, βαθμοί). Αν δεν υπάρχουν, δεν γράφεις τέτοιο κομμάτι.
@@ -354,6 +357,9 @@ if ((MODE === "review" || (MODE === "write" && Q.items.some((x) => x.ap === "ok"
     let slug = old ? old.slug : A.slug.slice(0, 90).replace(/-+$/, ""); if (!old && fs.existsSync(`data/a/${slug}.json`)) slug += "-" + String(NOW).slice(-5);
     const srcAll = [...(old ? old.src : []), ...S.map((o) => ({ n: o.src, u: o.url }))].filter((v, i, a) => a.findIndex((x) => x.u === v.u) === i);
     const inT = (t) => (A.t + " " + (A.kw || []).join(" ")).includes(t);
+    // 1/1 (email «πηγές από άλλο άθλημα»): αν ΟΛΕΣ οι πηγές λένε στη διεύθυνσή τους το άθλημα, αυτό νικάει την ετικέτα του κειμενογράφου
+    { const us = srcAll.map((x) => String(x.u || "").toLowerCase()), FB = /\/(football|podosfairo|soccer|superleague|premier-league)\b/, BK = /\/(basket|basketball|mpasket|nba|euroleague)\b/;
+      if (us.length && us.every((u) => FB.test(u) && !BK.test(u))) A.sp = "fb"; else if (us.length && us.every((u) => BK.test(u) && !FB.test(u))) A.sp = "bk"; }
     let img = old ? old.img || null : await pickImage((q.teams || []).filter(inT), A.sp === "bk" ? "bk" : "fb", slug);
     const art = { slug, ...(img ? { img } : {}), sp: A.sp === "bk" ? "bk" : "fb", tag: A.tag || "gen", t: A.t, te: A.te, x: A.x, xe: A.xe, body: A.body, bodyEn: A.bodyEn, kw: (A.kw || []).slice(0, 6),
       ...(A.sc ? { sc: A.sc, h: A.h, a: A.a } : {}), lk: (A.lk || []).filter((l) => allowed.some((x) => x.h === l.h)).slice(0, 3), src: srcAll, srcT: [...(q.srcT || [])].slice(-8), teams: q.teams || [], keys, lg: keys[0] && LG[keys[0]] ? LG[keys[0]][0].replace(/ (Ανατολή|Δύση)$/, "").replace("NBA", "NBA") : (A.sp === "bk" ? "Basket League" : ""),
