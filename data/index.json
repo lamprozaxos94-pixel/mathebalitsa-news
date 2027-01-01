@@ -1,6 +1,149 @@
 {
  "items": [
   {
+   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chase_Center_-_July_2019_%287605%29.jpg/1280px-Chase_Center_-_July_2019_%287605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Gregory Varnum",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Chase_Center_-_July_2019_(7605).jpg",
+    "what": "Chase Center"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Ελεύθερος ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
+   "te": "Tristan Vukcevic waived by Washington Wizards",
+   "x": "Ο Τρίσταν Βούκσεβιτς αποδεσμεύτηκε από τους Ουάσινγκτον Γουίζαρντς και αναζητά τον επόμενο σταθμό της καριέρας του.",
+   "xe": "Tristan Vukcevic has been waived by the Washington Wizards and is looking for the next step in his career.",
+   "kw": [
+    "Τρίσταν Βούκσεβιτς",
+    "Ουάσινγκτον Γουίζαρντς",
+    "NBA",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Ουάσινγκτον Γουίζαρντς",
+     "ne": "Washington Wizards Transfers",
+     "h": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς",
+     "he": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς"
+    },
+    {
+     "n": "Μεταγραφές NBA",
+     "ne": "NBA Transfers",
+     "h": "/prognostika/metagrafes-nba",
+     "he": "/prognostika/metagrafes-nba"
+    },
+    {
+     "n": "Βαθμολογία NBA",
+     "ne": "NBA Standings",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    }
+   ],
+   "src": [
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/mpasket/nba/apodesmeythike-apo-tous-gouizarnts-o-tristan-vouktsevits/"
+    },
+    {
+     "n": "Athletic.gr",
+     "u": "https://www.athletic.gr/basket/1072044-apodesmeuthike-apo-tous-gouizarnts-o-tristan-bouktsebits/"
+    },
+    {
+     "n": "Metrosport",
+     "u": "https://www.metrosport.gr/apodesmeythike-apo-toys-goyizarnts-o-voyksevits-1338863"
+    }
+   ],
+   "srcT": [
+    "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
+    "Αποδεσμεύθηκε από τους Γουίζαρντς ο Βούκσεβιτς"
+   ],
+   "teams": [
+    "Γκόλντεν Στέιτ Ουόριορς",
+    "Ουάσινγκτον Γουίζαρντς"
+   ],
+   "keys": [
+    "bk_nbaw",
+    "bk_nbae"
+   ],
+   "lg": "NBA",
+   "d": 1798819456000,
+   "up": 1798803912783,
+   "mod": 1798821582846,
+   "pr": 3,
+   "checked": 1798821582846
+  },
+  {
+   "slug": "porzingis-apoxorisi-nba-wizards-20-ekat",
+   "img": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fd/EuroBasket_2017_sign_outside_Abdi_%C4%B0pek%C3%A7i_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "LavaBaron",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:EuroBasket_2017_sign_outside_Abdi_%C4%B0pek%C3%A7i_Arena.jpg",
+    "what": ""
+   },
+   "sp": "bk",
+   "tag": "tr",
+   "t": "Ο Πορζίνγκις χαρίζει 20 εκατ. δολάρια στους Γουίζαρντς και αποχωρεί",
+   "te": "Porzingis leaves nearly $20 million to the Wizards and retires from NBA",
+   "x": "Ο Κρίσταπς Πορζίνγκις αποφάσισε να παραιτηθεί από σχεδόν 20 εκατ. δολάρια για να εξαγοραστεί το συμβόλαιό του από τους Ουάσινγκτον Γουίζαρντς και να ολοκληρώσει την καριέρα του.",
+   "xe": "Kristaps Porzingis will forfeit nearly his entire $20 million salary to complete a buyout with the Washington Wizards and step away from the NBA.",
+   "kw": [
+    "Κρίσταπς Πορζίνγκις",
+    "Ουάσινγκτον Γουίζαρντς",
+    "Γκόλντεν Στέιτ Ουόριορς",
+    "NBA"
+   ],
+   "lk": [
+    {
+     "n": "Προγνωστικά NBA",
+     "ne": "NBA Predictions",
+     "h": "/prognostika/nba",
+     "he": "/en/predictions/nba"
+    },
+    {
+     "n": "Βαθμολογία NBA",
+     "ne": "NBA Standings",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/en/predictions/nba-standings"
+    },
+    {
+     "n": "Μεταγραφές Ουάσινγκτον Γουίζαρντς",
+     "ne": "Washington Wizards Transfers",
+     "h": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς",
+     "he": "/en/predictions/nba-transfers#t-washington-wizards"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/basket/article/o-porzingkis-apochorei-apo-to-nba-afinontas-schedon-20-ekat-dolaria-stous-gouizarnts-pic"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/nba/2599494/nba-harizei-peripoy-20-ekat-dolaria-stoys-goyizarnts-o-porzingkis-poios-o"
+    }
+   ],
+   "srcT": [
+    "Ο Πορζίνγκις αποχωρεί από το NBA αφήνοντας σχεδόν 20 εκατ. δολάρια στους Γουίζαρντς (pic)",
+    "NBA: «Χαρίζει» περίπου 20 εκατ. δολάρια στους Γουίζαρντς ο Πορζίνγκις - Ποιος ο λόγος"
+   ],
+   "teams": [
+    "Ουάσινγκτον Γουίζαρντς",
+    "Γκόλντεν Στέιτ Ουόριορς"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798812780000,
+   "up": 1798821582846,
+   "pr": 2,
+   "checked": 1798821582846
+  },
+  {
    "slug": "potsetino-gia-meinoy-mporei-na-ginei-enas-apo-tous-kalyterous",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Outside_Old_Trafford_%283%29_%287712950584%29.jpg/1280px-Outside_Old_Trafford_%283%29_%287712950584%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -428,71 +571,6 @@
    "up": 1798807953952,
    "pr": 1,
    "checked": 1798807953952
-  },
-  {
-   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chase_Center_-_July_2019_%287605%29.jpg/1280px-Chase_Center_-_July_2019_%287605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Gregory Varnum",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Chase_Center_-_July_2019_(7605).jpg",
-    "what": "Chase Center"
-   },
-   "sp": "bk",
-   "tag": "tr",
-   "t": "NBA: Αποδεσμεύτηκε ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
-   "te": "NBA: Tristan Vukcevic released by Washington Wizards",
-   "x": "Οι Ουάσινγκτον Γουίζαρντς αποφάσισαν να αφήσουν ελεύθερο τον Τρίσταν Βούκσεβιτς, καθώς και τον Άντονι Γκιλ, προκειμένου να ελευθερωθούν θέσεις στο ρόστερ για την ολοκλήρωση της ανταλλαγής του Άντονι Ντέιβις.",
-   "xe": "The Washington Wizards have decided to waive Tristan Vukcevic and Anthony Gill to clear roster spots and complete the Anthony Davis trade.",
-   "kw": [
-    "Τρίσταν Βούκσεβιτς",
-    "Ουάσινγκτον Γουίζαρντς",
-    "NBA",
-    "Άντονι Ντέιβις",
-    "Γκόλντεν Στέιτ Ουόριορς"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές Ουάσινγκτον Γουίζαρντς",
-     "ne": "Washington Wizards Transfers",
-     "h": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς",
-     "he": "/prognostika/metagrafes-nba#t-ουασινγκτον-γουιζαρντς"
-    },
-    {
-     "n": "Μεταγραφές NBA",
-     "ne": "NBA Transfers",
-     "h": "/prognostika/metagrafes-nba",
-     "he": "/prognostika/metagrafes-nba"
-    },
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/mpasket/nba/apodesmeythike-apo-tous-gouizarnts-o-tristan-vouktsevits/"
-    }
-   ],
-   "srcT": [
-    "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς"
-   ],
-   "teams": [
-    "Γκόλντεν Στέιτ Ουόριορς",
-    "Ουάσινγκτον Γουίζαρντς"
-   ],
-   "keys": [
-    "bk_nbaw",
-    "bk_nbae"
-   ],
-   "lg": "NBA",
-   "d": 1798796100000,
-   "up": 1798803912783,
-   "pr": 1,
-   "checked": 1798803912783
   },
   {
    "slug": "barcelona-galbiati-symfonia",
@@ -3957,69 +4035,7 @@
    "up": 1798549257918,
    "pr": 2,
    "checked": 1798549257918
-  },
-  {
-   "slug": "nuggets-timberwolves-101-113-gobert",
-   "sp": "bk",
-   "tag": "res",
-   "t": "Νάγκετς - Τίμπεργουλβς 101-113: Νίκη της Μινεσότα με Γκομπέρ",
-   "te": "Nuggets - Timberwolves 101-113: Minnesota wins with Gobert",
-   "x": "Οι Μινεσότα Τίμπεργουλβς επικράτησαν εκτός έδρας των Ντένβερ Νάγκετς με 101-113, έχοντας ως πρωταγωνιστή τον Ρούντι Γκομπέρ.",
-   "xe": "Minnesota Timberwolves won away against Denver Nuggets 101-113, with Rudy Gobert starring in the match.",
-   "kw": [
-    "Νάγκετς",
-    "Τίμπεργουλβς",
-    "Γκομπέρ",
-    "NBA",
-    "Σανς",
-    "Μπούκερ"
-   ],
-   "sc": "101-113",
-   "h": "Ντένβερ Νάγκετς",
-   "a": "Μινεσότα Τίμπεργουλβς",
-   "lk": [
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    },
-    {
-     "n": "Μεταγραφές Ντένβερ Νάγκετς",
-     "ne": "Denver Nuggets Transfers",
-     "h": "/prognostika/metagrafes-nba#t-ντενβερ-ναγκετς",
-     "he": "/prognostika/metagrafes-nba#t-ντενβερ-ναγκετς"
-    },
-    {
-     "n": "Μεταγραφές Μινεσότα Τίμπεργουλβς",
-     "ne": "Minnesota Timberwolves Transfers",
-     "h": "/prognostika/metagrafes-nba#t-μινεσοτα-τιμπεργουλβς",
-     "he": "/prognostika/metagrafes-nba#t-μινεσοτα-τιμπεργουλβς"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/nba/2598791/nagkets-timpergoylbs-101-113-apodrasi-me-tromero-gkomper"
-    }
-   ],
-   "srcT": [
-    "Νάγκετς - Τίμπεργουλβς 101-113: «Απόδραση» με τρομερό Γκομπέρ"
-   ],
-   "teams": [
-    "Ντένβερ Νάγκετς",
-    "Μινεσότα Τίμπεργουλβς",
-    "Γκόλντεν Στέιτ Ουόριορς"
-   ],
-   "keys": [
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798529565000,
-   "up": 1798545686721,
-   "pr": 1,
-   "checked": 1798545686721
   }
  ],
- "at": 1798820735685
+ "at": 1798821582846
 }

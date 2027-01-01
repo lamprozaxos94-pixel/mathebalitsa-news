@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798821582846,
+   "m": "write",
+   "w": 6,
+   "s": 3,
+   "e": 8
+  },
+  {
    "at": 1798820735685,
    "m": "write",
    "w": 0,
@@ -692,57 +699,107 @@
    "w": 4,
    "s": 1,
    "e": 0
-  },
-  {
-   "at": 1798506378291,
-   "m": "write",
-   "w": 4,
-   "s": 3,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798820735685,
+  "at": 1798821582846,
   "feeds": {
+   "Gazzetta": 48,
    "Metrosport": 50,
-   "Athletiko": 50,
    "to10": 20,
-   "Gazzetta": 47,
-   "Athletic.gr": 20,
+   "Athletiko": 50,
    "Sportime": 50,
-   "Sky Sports (en)": 8,
-   "Eurohoops (en)": 20,
-   "BasketNews (en)": 10,
-   "Sportal": 20,
-   "RealGM (en)": 31,
-   "90min (en)": 90,
-   "ESPN NBA (en)": 21,
-   "BBC Sport (en)": 76,
    "Novasports": 50,
+   "Sportal": 20,
+   "Athletic.gr": 20,
+   "BasketNews (en)": 10,
+   "Sky Sports (en)": 8,
+   "RealGM (en)": 31,
+   "ESPN NBA (en)": 0,
    "Eurohoops": 20,
-   "Enwsi": 0,
-   "Kingsport": "ERR HTTP 415",
+   "Enwsi": 20,
+   "90min (en)": 90,
+   "BBC Sport (en)": 76,
+   "Eurohoops (en)": 20,
+   "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
    "inPAOK": 20,
-   "ΕΡΤ Sports": 35
+   "Kingsport": 20
   },
-  "picked": 8,
-  "written": [],
-  "skipped": [],
-  "errors": [],
+  "picked": 12,
+  "written": [
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Επίσημα ο Γκαλμπιάτι στην Μπαρτσελόνα",
+    "src": "Athletic.gr, ΕΡΤ Sports"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "ΠΑΟΚ: Ανταγωνισμός από το εξωτερικό για Χόρχε Πόμπο",
+    "src": "Sportime, Novasports"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Αργεί η επιστροφή του Φαν Ντάικ",
+    "src": "Novasports, Sky Sports"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ταπεινός ο Ιφί: «Ξέρω ότι είμαι καλύτερος από πολλούς παίκτες του NBA»",
+    "src": "Sportal, ΕΡΤ Sports"
+   },
+   {
+    "slug": "porzingis-apoxorisi-nba-wizards-20-ekat",
+    "t": "Ο Πορζίνγκις χαρίζει 20 εκατ. δολάρια στους Γουίζαρντς και αποχωρεί",
+    "src": "Sportal, Gazzetta"
+   },
+   {
+    "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
+    "t": "Ελεύθερος ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς (ενημέρωση)",
+    "src": "ΕΡΤ Sports, Athletic.gr, Metrosport"
+   }
+  ],
+  "skipped": [
+   {
+    "t": "Μπαρτσελόνα: Τέλος ο Σέκουλιτς, Πάολο Γκαλμπιάτι ο αντικαταστάτης του",
+    "why": "δέθηκε με το θέμα «Βρήκε τον αντί-Σέκουλιτς η Μπαρτσελόνα: Συμφωνία με Γκαλμπιάτι μέχρι το 2029» (+2 πηγές)"
+   },
+   {
+    "t": "EuroCup: Έως πότε μπορούν να κάνουν μεταγραφές ο Άρης και ο ΠΑΟΚ",
+    "why": "δέθηκε με το θέμα «Πότε «κλείνουν» οι μεταγραφές του EuroCup: Μέχρι πότε μπορούν να προσθέσουν παίκτη ΠΑΟΚ και Αρης» (+1 πηγές)"
+   },
+   {
+    "t": "Επιστρέφει η ΑΕΚ και στο βόλεϊ ανδρών!",
+    "why": "ευαίσθητο/εκτός θέματος"
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
+  ],
   "foreignJoined": 1,
   "notSerious": 121,
   "foreignOnly": {
-   "candidates": 8,
+   "candidates": 6,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 4
+  },
   "mode": "write",
-  "queue": 82
+  "queue": 84
  },
  "lastReview": {
-  "at": 1798819966535,
-  "pub": 2,
+  "at": 1798821582846,
+  "pub": 1,
   "upd": 1,
-  "q": 82
+  "q": 84
  }
 }

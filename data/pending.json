@@ -1,5 +1,5 @@
 {
- "at": 1798820735685,
+ "at": 1798821582846,
  "apprOk": true,
  "items": [
   {
@@ -687,7 +687,9 @@
    "src": [
     "Metrosport",
     "Sportal",
-    "Novasports"
+    "Novasports",
+    "Eurohoops",
+    "Athletiko"
    ],
    "urls": [
     "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869",
@@ -802,11 +804,13 @@
    "slug": "",
    "src": [
     "Athletiko",
-    "Metrosport"
+    "Metrosport",
+    "Gazzetta"
    ],
    "urls": [
     "https://www.athletiko.gr/pote-kleinoyn-oi-metagrafes-toy-eurocup-mechri-pote-mporoyn-na-prosthesoyn-paikti-paok-kai-aris-125752",
-    "https://www.metrosport.gr/i-komviki-imerominia-mechri-tote-mporoyn-paok-aris-na-dilosoyn-paiktes-sto-eurocup-1338878"
+    "https://www.metrosport.gr/i-komviki-imerominia-mechri-tote-mporoyn-paok-aris-na-dilosoyn-paiktes-sto-eurocup-1338878",
+    "https://www.gazzetta.gr/basketball/eurocup/2599529/eurocup-eos-pote-mporoyn-na-kanoyn-metagrafes-o-aris-kai-o-paok"
    ],
    "at": 1798804870750
   },
@@ -1141,32 +1145,64 @@
    "at": 1798819966535
   },
   {
-   "id": "1150fdd",
-   "kind": "upd",
-   "t": "NBA: Αποδεσμεύτηκε ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
-   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-   "src": [
-    "Athletic.gr",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.athletic.gr/basket/1072044-apodesmeuthike-apo-tous-gouizarnts-o-tristan-bouktsebits/",
-    "https://www.metrosport.gr/apodesmeythike-apo-toys-goyizarnts-o-voyksevits-1338863"
-   ],
-   "at": 1798819966535
-  },
-  {
-   "id": "uzy659",
+   "id": "1maskc1",
    "kind": "new",
-   "t": "Επιστρέφει η ΑΕΚ και στο βόλεϊ ανδρών!",
+   "t": "Επίσημα ο Γκαλμπιάτι στην Μπαρτσελόνα",
    "slug": "",
    "src": [
-    "Enwsi"
+    "Athletic.gr",
+    "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://www.enwsi.gr/1899067/aek/volley/epistrefei-i-aek-kai-sto-volei-andron.html"
+    "https://www.athletic.gr/basket/1072047-episima-o-gkalmpiati-stin-mpartselona/",
+    "https://www.ertsports.gr/mpasket/episima-o-gkalmpiati-stin-mpartselona/"
    ],
-   "at": 1798819966535
+   "at": 1798821582846
+  },
+  {
+   "id": "lz16g5",
+   "kind": "new",
+   "t": "ΠΑΟΚ: Ανταγωνισμός από το εξωτερικό για Χόρχε Πόμπο",
+   "slug": "",
+   "src": [
+    "Sportime",
+    "Novasports"
+   ],
+   "urls": [
+    "https://sportime.gr/podosfairo/paok-antagonismos-apo-to-exoteriko-gia-chorche-pompo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319911/panathinaikos-kai-paok-gia-pompo/"
+   ],
+   "at": 1798821582846
+  },
+  {
+   "id": "eukewr",
+   "kind": "new",
+   "t": "Αργεί η επιστροφή του Φαν Ντάικ",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Sky Sports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319844/argei-i-epistrofi-tou-fan-ntaik/",
+    "https://www.skysports.com/football/news/12040/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football"
+   ],
+   "at": 1798821582846
+  },
+  {
+   "id": "1xx4xbp",
+   "kind": "new",
+   "t": "Ταπεινός ο Ιφί: «Ξέρω ότι είμαι καλύτερος από πολλούς παίκτες του NBA»",
+   "slug": "",
+   "src": [
+    "Sportal",
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/tapeinos-o-ifi-xero-oti-eimai-kalyteros-apo-pollous-paiktes-tou-nba",
+    "https://www.ertsports.gr/mpasket/ifi-ksero-oti-eimai-pragmatika-kalyteros-apo-pollous-paiktes-tou-nba/"
+   ],
+   "at": 1798821582846
   }
  ]
 }

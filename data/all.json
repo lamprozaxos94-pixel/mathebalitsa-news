@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
+   "t": "Ελεύθερος ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
+   "up": 1798803912783,
+   "mod": 1798821582846
+  },
+  {
+   "slug": "porzingis-apoxorisi-nba-wizards-20-ekat",
+   "t": "Ο Πορζίνγκις χαρίζει 20 εκατ. δολάρια στους Γουίζαρντς και αποχωρεί",
+   "up": 1798821582846
+  },
+  {
    "slug": "potsetino-gia-meinoy-mporei-na-ginei-enas-apo-tous-kalyterous",
    "t": "Ποτσετίνο: «Ο Μέινου μπορεί να γίνει από τους καλύτερους στον κόσμο»",
    "up": 1798819966535
@@ -35,11 +46,6 @@
    "slug": "iraklis-allages-proponiton-monemvasiotis-mendez",
    "t": "Ηρακλής: Οι συνεχείς αλλαγές προπονητών επί Μονεμβασιώτη και ο ερχομός Μέντες",
    "up": 1798807953952
-  },
-  {
-   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-   "t": "NBA: Αποδεσμεύτηκε ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς",
-   "up": 1798803912783
   },
   {
    "slug": "barcelona-galbiati-symfonia",
@@ -519,5 +525,5 @@
    "up": 1798290715898
   }
  ],
- "at": 1798820735685
+ "at": 1798821582846
 }
