@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "slug": "iraklis-allages-proponiton-monemvasiotis-mendez",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Veria_stadium_during_an_international_match.jpg/1280px-Veria_stadium_during_an_international_match.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "PanosBonJovi",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Veria_stadium_during_an_international_match.jpg",
+    "what": ""
+   },
+   "sp": "fb",
+   "tag": "gen",
+   "t": "Ηρακλής: Οι συνεχείς αλλαγές προπονητών επί Μονεμβασιώτη και ο ερχομός Μέντες",
+   "te": "Iraklis: The constant coaching changes under Monemvasiotis and Mendez's arrival",
+   "x": "Ο Σεμπάστιαν Μέντες αναλαμβάνει την τεχνική ηγεσία του Ηρακλή, αποτελώντας τον επόμενο κρίκο στη μακρά αλυσίδα προπονητών υπό τη διοίκηση του Παναγιώτη Μονεμβασιώτη.",
+   "xe": "Sebastian Mendez takes over as head coach of Iraklis, becoming the latest in a long line of managers under Panagiotis Monemvasiotis.",
+   "kw": [
+    "Ηρακλής",
+    "Μονεμβασιώτης",
+    "Σεμπάστιαν Μέντες",
+    "Ματσάρι",
+    "Super League"
+   ],
+   "lk": [
+    {
+     "n": "Super League",
+     "ne": "Super League",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    },
+    {
+     "n": "Βαθμολογία Super League",
+     "ne": "Super League Standings",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    },
+    {
+     "n": "Μεταγραφές Super League",
+     "ne": "Super League Transfers",
+     "h": "/prognostika/metagrafes-super-league",
+     "he": "/prognostika/metagrafes-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/blogs/article/iraklis-o-kalyteros-proponitis-einai-o-proedros-tou"
+    }
+   ],
+   "srcT": [
+    "Ηρακλής: Ο καλύτερος προπονητής είναι ο πρόεδρός του!"
+   ],
+   "teams": [
+    "Ηρακλής",
+    "Ηρακλής"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Basket League",
+   "d": 1798799460000,
+   "up": 1798807953952,
+   "pr": 1,
+   "checked": 1798807953952
+  },
+  {
    "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chase_Center_-_July_2019_%287605%29.jpg/1280px-Chase_Center_-_July_2019_%287605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3997,63 +4062,7 @@
    "up": 1798476586604,
    "pr": 4,
    "checked": 1798476586604
-  },
-  {
-   "slug": "korberan-se-proxorimenes-syzitiseis-me-i-ipsouits",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portman_Road_02.jpg/1280px-Portman_Road_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "James Cracknell",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Portman_Road_02.jpg",
-    "what": "Πόρτμαν Ρόουντ"
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Σε προχωρημένες συζητήσεις με την Ίπσουιτς ο Κάρλος Κορμπεράν",
-   "te": "Carlos Corberan in advanced talks with Ipswich",
-   "x": "Σε προχωρημένες επαφές με τον Κάρλος Κορμπεράν βρίσκεται η Ίπσουιτς για την τεχνική της ηγεσία.",
-   "xe": "Carlos Corberan is in advanced talks to take over as manager of Ipswich.",
-   "kw": [
-    "Κάρλος Κορμπεράν",
-    "Ίπσουιτς",
-    "Premier League",
-    "Γκάρι Ο’Νιλ"
-   ],
-   "lk": [
-    {
-     "n": "Ίπσουιτς",
-     "ne": "Ipswich",
-     "h": "/prognostika/metagrafes-premier-league#t-ιπσουιτς",
-     "he": "/transfers"
-    },
-    {
-     "n": "βαθμολογία Premier League",
-     "ne": "Premier League standings",
-     "h": "/prognostika/vathmologia-premier-league",
-     "he": "/standings"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/o-korberan-etoimazetai-na-kathisei-se-pagko-omadas-premier-league"
-    }
-   ],
-   "srcT": [
-    "Ο Κορμπεράν ετοιμάζεται να καθίσει σε πάγκο ομάδας Premier League"
-   ],
-   "teams": [
-    "Ίπσουιτς"
-   ],
-   "keys": [
-    "pl"
-   ],
-   "lg": "Premier League",
-   "d": 1798468476000,
-   "up": 1798476586604,
-   "pr": 1,
-   "checked": 1798476586604
   }
  ],
- "at": 1798804870750
+ "at": 1798807953952
 }

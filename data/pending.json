@@ -1,5 +1,5 @@
 {
- "at": 1798804870750,
+ "at": 1798807953952,
  "apprOk": true,
  "items": [
   {
@@ -9,14 +9,11 @@
    "slug": "anthony-davis-warriors-wizards-trade",
    "src": [
     "to10",
-    "Sportal",
-    "Gazzetta",
-    "BasketNews"
+    "Sportal"
    ],
    "urls": [
     "https://www.to10.gr/basket/nba/4531015/nba-me-megales-nikes-gia-seltiks-ke-gouoriors-ke-thriler-sti-giouta/",
-    "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin",
-    "https://www.gazzetta.gr/basketball/nba/2599481/oyoriors-aposyroyn-ti-fanela-me-no23-toy-ntreimont-gkrin"
+    "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin"
    ],
    "at": 1798696874943
   },
@@ -37,75 +34,6 @@
     "https://www.athletiko.gr/to-depth-chart-toy-paok-meta-tin-apoktisi-toy-omer-gioyrtseven-125197",
     "https://www.ertsports.gr/mpasket/ston-paok-o-omer-giourtseven/",
     "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
-   ],
-   "at": 1798718476032
-  },
-  {
-   "id": "d129id",
-   "kind": "new",
-   "t": "Παυλίδης: «Πόρτα» σε Μάντσεστερ Γιουνάιτεντ και Τότεναμ (pic)",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "inPAOK",
-    "Novasports",
-    "Metrosport",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/pavlidis-porta-se-mantsester-giounaitent-kai-totenam",
-    "https://inpaok.com/928528/porta-pavlidi-se-giounaitent-kai-totenam/",
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15318571/aperripse-mantsester-giounaitent-kai-totenam-o-paylidis/"
-   ],
-   "at": 1798718476032
-  },
-  {
-   "id": "h9nu9i",
-   "kind": "new",
-   "t": "Ο Ηρακλής κλείνει το 2026 με μεταγραφή: Ανακοίνωσε την απόκτηση του Σεμπάστιαν Τόμας",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "Gazzetta",
-    "Metrosport",
-    "Novasports",
-    "Athletic.gr",
-    "Eurohoops"
-   ],
-   "urls": [
-    "https://www.sportal.gr/basket/article/enischythike-me-ton-sebastian-tomas-o-iraklis",
-    "https://www.gazzetta.gr/basketball/basket-league/2599329/iraklis-anakoinose-ton-sempastian-tomas",
-    "https://www.metrosport.gr/iraklis-kyanoleykos-o-sempastian-tomas-1338805"
-   ],
-   "at": 1798718476032
-  },
-  {
-   "id": "1n7evob",
-   "kind": "new",
-   "t": "ΕΟΚ: «Ακόμη ένα έτος με πολλές ιδιαίτερες στιγμές για το ελληνικό μπάσκετ»",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15318550/eok-akomi-ena-etos-me-polles-idiaiteres-stigmes-gia-to-elliniko-mpasket/",
-    "https://www.gazzetta.gr/basketball/basket-league/2599326/eok-2026-apotelese-akomi-ena-etos-me-polles-idiaiteres-stigmes-gia"
-   ],
-   "at": 1798718476032
-  },
-  {
-   "id": "15nanbw",
-   "kind": "new",
-   "t": "Τι θα κάνεις ΠΑΟΚ το 2027;",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/2599311/ti-tha-kaneis-paok-2027",
-    "https://www.athletiko.gr/to-2027-einai-i-chronia-ton-ergon-gia-ton-paok-125504"
    ],
    "at": 1798718476032
   },
@@ -1036,10 +964,14 @@
    "t": "Βρήκε τον αντί-Σέκουλιτς η Μπαρτσελόνα: Συμφωνία με Γκαλμπιάτι μέχρι το 2029",
    "slug": "",
    "src": [
-    "Metrosport"
+    "Metrosport",
+    "Gazzetta",
+    "Sportal"
    ],
    "urls": [
-    "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869"
+    "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869",
+    "https://www.gazzetta.gr/basketball/euroleague/2599485/mpartselona-episima-parelthon-o-sekoylits",
+    "https://www.sportal.gr/basket/article/episima-parelthon-o-sekoulits-apo-ti-bartselona-pro-ton-pylon-o-gkalbiati"
    ],
    "at": 1798797692287
   },
@@ -1145,19 +1077,6 @@
    "at": 1798803912783
   },
   {
-   "id": "zeubvr",
-   "kind": "new",
-   "t": "Ηρακλής: Ο καλύτερος προπονητής είναι ο πρόεδρός του!",
-   "slug": "",
-   "src": [
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.sportal.gr/blogs/article/iraklis-o-kalyteros-proponitis-einai-o-proedros-tou"
-   ],
-   "at": 1798803912783
-  },
-  {
    "id": "2ag44q",
    "kind": "new",
    "t": "«Στο στόχαστρο ομάδων από το MLS και την Πολωνία ο Στρούγγης»",
@@ -1171,30 +1090,17 @@
    "at": 1798804870750
   },
   {
-   "id": "bhiff5",
-   "kind": "new",
-   "t": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσχέλια με αυξημένες αποδοχές",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "to10"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899015/podosfairo/i-pari-thelei-na-desei-debele-kai-kvaratschelia-me-avximenes-apodoches.html",
-    "https://www.to10.gr/podosfero/ligue-1/4532104/h-pari-sen-zermen-etimazi-nea-symvolea-se-ntebele-ke-kvaratschelia/"
-   ],
-   "at": 1798804870750
-  },
-  {
    "id": "er9698",
    "kind": "new",
    "t": "Πότε «κλείνουν» οι μεταγραφές του EuroCup: Μέχρι πότε μπορούν να προσθέσουν παίκτη ΠΑΟΚ και Αρης",
    "slug": "",
    "src": [
-    "Athletiko"
+    "Athletiko",
+    "Metrosport"
    ],
    "urls": [
-    "https://www.athletiko.gr/pote-kleinoyn-oi-metagrafes-toy-eurocup-mechri-pote-mporoyn-na-prosthesoyn-paikti-paok-kai-aris-125752"
+    "https://www.athletiko.gr/pote-kleinoyn-oi-metagrafes-toy-eurocup-mechri-pote-mporoyn-na-prosthesoyn-paikti-paok-kai-aris-125752",
+    "https://www.metrosport.gr/i-komviki-imerominia-mechri-tote-mporoyn-paok-aris-na-dilosoyn-paiktes-sto-eurocup-1338878"
    ],
    "at": 1798804870750
   },
@@ -1210,6 +1116,66 @@
     "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319708/mystirio-me-ton-vaz-sti-xal-ti-eipe-o-proponitis-tou-tzolaki/"
    ],
    "at": 1798804870750
+  },
+  {
+   "id": "1k7cf79",
+   "kind": "new",
+   "t": "Ο «εξωγήινος» Γουεμπανιαμά έσπασε ρεκόρ των Σπερς που κρατούσε για μισό αιώνα",
+   "slug": "",
+   "src": [
+    "Athletiko",
+    "Eurohoops",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/o-exogiinos-goyempaniama-espase-rekor-ton-spers-poy-kratoyse-gia-miso-aiona-125771",
+    "https://www.eurohoops.net/en/nba-news/2058118/nba-roundup-wemby-jokic-and-luka-end-the-year-with-wins-giannis-and-the-heat-lose-again/",
+    "https://basketnews.com/news-262237-spurs-heat-emerge-as-potential-landing-spots-for-six-time-nba-all-star.html"
+   ],
+   "at": 1798807953952
+  },
+  {
+   "id": "56fm05",
+   "kind": "new",
+   "t": "Οι Γουόριορς θα κρεμάσουν τη φανέλα του Γκριν στην οροφή του Chase Center",
+   "slug": "",
+   "src": [
+    "to10",
+    "BasketNews",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.to10.gr/basket/nba/4532071/i-gouoriors-tha-kremasoun-ti-fanela-tou-gkrin-stin-orofi-tou-chase-center/",
+    "https://basketnews.com/news-262235-kristaps-porzingis-to-sacrifice-nearly-20-million-in-wizards-buyout.html",
+    "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+   ],
+   "at": 1798807953952
+  },
+  {
+   "id": "s3e9pf",
+   "kind": "new",
+   "t": "The Athletic: Οι κορυφαίες καλοκαιρινές μεταγραφές της Premier League – Πού βρίσκονται Τζολάκης και Τζόλης",
+   "slug": "",
+   "src": [
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.sportal.gr/podosfairo/article/the-athletic-oi-koryfaies-kalokairines-metagrafes-tis-premier-league-pou-vriskontai-tzolakis-kai-tzolis"
+   ],
+   "at": 1798807953952
+  },
+  {
+   "id": "47ezas",
+   "kind": "new",
+   "t": "Πέλικανς - Λέικερς 111-116: Νίκη με... μαγεία Ντόντσιτς",
+   "slug": "",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/nba/2599450/pelikans-leikers-111-116-niki-me-mageia-ntontsits"
+   ],
+   "at": 1798807953952
   }
  ]
 }
