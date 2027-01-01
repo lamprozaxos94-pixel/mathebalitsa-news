@@ -1,6 +1,195 @@
 {
  "items": [
   {
+   "slug": "mvp-nba-gouempanjama-flag-antetokounmpo",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/20141012_American_Airlines_Center.jpg/1280px-20141012_American_Airlines_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "https://www.flickr.com/people/perolofforsberg/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:20141012_American_Airlines_Center.jpg",
+    "what": "American Airlines Center"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "MVP NBA: Πρώτος ο Γουεμπανιάμα, τρίτος ο Φλαγκ, πέμπτος ο Αντετοκούνμπο",
+   "te": "NBA MVP: Wembanyama first, Flag third, Antetokounmpo fifth",
+   "x": "Στη νέα κατάταξη για το MVP του NBA, ο Βίκτορ Γουεμπανιάμα κρατά την πρώτη θέση, ο Κούπερ Φλαγκ ανέβηκε στην τρίτη και ο Γιάννης Αντετοκούνμπο έπεσε στην πέμπτη.",
+   "xe": "In the new NBA MVP ladder, Victor Wembanyama remains first, Cooper Flagg rose to third and Giannis Antetokounmpo dropped to fifth.",
+   "kw": [
+    "MVP NBA",
+    "Γουεμπανιάμα",
+    "Φλαγκ",
+    "Αντετοκούνμπο",
+    "Ντάλας Μάβερικς"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Ντάλας Μάβερικς",
+     "ne": "Dallas Mavericks Transfers",
+     "h": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς",
+     "he": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς"
+    }
+   ],
+   "src": [
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/mpasket/nba/mvp-nba-paramenei-protos-o-gouempaniama-anevike-tritos-o-flagk-epese-pemptos-o-antetokounmpo/"
+    }
+   ],
+   "srcT": [
+    "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο"
+   ],
+   "teams": [
+    "Ντάλας Μάβερικς"
+   ],
+   "keys": [
+    "bk_nbaw",
+    "bk_nbae"
+   ],
+   "lg": "NBA",
+   "d": 1798831680000,
+   "up": 1798837417430,
+   "pr": 1,
+   "checked": 1798837417430
+  },
+  {
+   "slug": "sakil-o-nil-giokis-leikers",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1280px-Crypto.com_Arena_exterior_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Troutfarm27",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg",
+    "what": "Crypto.com Arena"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Σακίλ Ο’Νιλ: Φήμες για Γιόκιτς στους Λέικερς με Λούκα",
+   "te": "Shaq: Rumors of Jokic joining Lakers with Luka",
+   "x": "Νέες δηλώσεις έκανε ο Σακίλ Ο’Νιλ σχετικά με τις φήμες που θέλουν τον Νίκολα Γιόκιτς να μετακινείται στους Λος Άντζελες Λέικερς μαζί με τον Λούκα Ντόντσιτς.",
+   "xe": "Shaq made new statements about rumors linking Nikola Jokic to the Los Angeles Lakers with Luka Doncic.",
+   "kw": [
+    "Σακίλ Ο’Νιλ",
+    "Γιόκιτς",
+    "Λος Άντζελες Λέικερς",
+    "NBA",
+    "Λούκα"
+   ],
+   "lk": [
+    {
+     "n": "NBA",
+     "ne": "NBA",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    },
+    {
+     "n": "Μεταγραφές NBA",
+     "ne": "NBA Transfers",
+     "h": "/prognostika/metagrafes-nba",
+     "he": "/prognostika/metagrafes-nba"
+    },
+    {
+     "n": "Βαθμολογία NBA",
+     "ne": "NBA Standings",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/nba/2599544/sakil-o-nil-eho-akoysei-fimes-pos-o-giokits-tha-paei-sto-los-antzeles"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899093/basket/o-sakil-o-nil-anapse-foties-akougetai-oti-o-giokits-tha-paei-stous-leikers.html"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/o-sakil-o-nil-anapse-foties-akoygetai-oti-o-giokits-tha-paei-stoys-leikers-me-ton-ntontsits-125800"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/"
+    }
+   ],
+   "srcT": [
+    "Σακίλ Ο’Νιλ: «Ακούω φήμες για Γιόκιτς στους Λέικερς με τον Λούκα – Θα είναι τρομακτικό»"
+   ],
+   "teams": [
+    "Λος Άντζελες Λέικερς"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798833551000,
+   "up": 1798832887577,
+   "mod": 1798837417430,
+   "pr": 4,
+   "checked": 1798837417430
+  },
+  {
+   "slug": "olympiakos-neos-karaiskakis-kai-troxaia-peiraia",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/AEK_fans_during_the_last_league_winning_match_in_Agia_Sophia_Stadium.jpg/1280px-AEK_fans_during_the_last_league_winning_match_in_Agia_Sophia_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Demian vi",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:AEK_fans_during_the_last_league_winning_match_in_Agia_Sophia_Stadium.jpg",
+    "what": ""
+   },
+   "sp": "fb",
+   "tag": "gen",
+   "t": "Ολυμπιακός: Νέα εποχή στο Καραϊσκάκης και δώρα στην Τροχαία",
+   "te": "Olympiacos: New era at Karaiskakis and gifts to Traffic Police",
+   "x": "Ο Βαγγέλης Μαρινάκης προανήγγειλε τη νέα εποχή του «Γεώργιος Καραϊσκάκης» από το καλοκαίρι του 2027, ενώ ο [Ολυμπιακός](/prognostika/super-league) βρέθηκε στο πλευρό της Τροχαίας Πειραιά.",
+   "xe": "Vangelis Marinakis announced the new era of Georgios Karaiskakis Stadium from the summer of 2027, while Olympiacos stood by the Piraeus Traffic Police.",
+   "kw": [
+    "Ολυμπιακός",
+    "Βαγγέλης Μαρινάκης",
+    "Γεώργιος Καραϊσκάκης",
+    "Τροχαία Πειραιά",
+    "Βασίλης Βασιλειάδης"
+   ],
+   "lk": [
+    {
+     "n": "Ολυμπιακός",
+     "ne": "Olympiacos",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportime",
+     "u": "https://sportime.gr/podosfairo/olimpiakos-o-vangelis-marinakis-proanangelli-to-neo-georgios-karaiskakis"
+    },
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/podosfairo/article/sto-plevro-tis-trochaias-peiraia-o-olybiakos-ki-o-vangelis-marinakis"
+    }
+   ],
+   "srcT": [
+    "Ολυμπιακός: Ο Βαγγέλης Μαρινάκης προαναγγέλλει το νέο «Γεώργιος Καραϊσκάκης»",
+    "Στο πλευρό της Τροχαίας Πειραιά ο Ολυμπιακός κι ο Βαγγέλης Μαρινάκης"
+   ],
+   "teams": [
+    "Ολυμπιακός",
+    "Ολυμπιακός",
+    "Ολυμπιακός"
+   ],
+   "keys": [
+    "bk_eu",
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798746179000,
+   "up": 1798837417430,
+   "pr": 2,
+   "checked": 1798837417430
+  },
+  {
    "slug": "mvp-nba-sto-no-3-o-flag-epese-sto-no-5-o-giannis",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/US_Navy_110416-N-YM440-079_The_U.S._Navy_blues_band%2C_Freedom%2C_performs_before_a_Dallas-Mavericks_playoff_game_at_American_Airlines_Center.jpg/1280px-US_Navy_110416-N-YM440-079_The_U.S._Navy_blues_band%2C_Freedom%2C_performs_before_a_Dallas-Mavericks_playoff_game_at_American_Airlines_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -115,80 +304,6 @@
    "d": 1798818848000,
    "up": 1798832887577,
    "pr": 1,
-   "checked": 1798832887577
-  },
-  {
-   "slug": "sakil-o-nil-giokis-leikers",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1280px-Crypto.com_Arena_exterior_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Troutfarm27",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg",
-    "what": "Crypto.com Arena"
-   },
-   "sp": "bk",
-   "tag": "rum",
-   "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
-   "te": "Shaquille O'Neal: Jokic to the Lakers rumors",
-   "x": "Ο Σακίλ Ο' Νιλ δήλωσε πως έχει ακούσει φήμες για πιθανή μετακίνηση του Γιόκιτς στο [Λος Άντζελες](/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς).",
-   "xe": "Shaquille O'Neal sparked rumors about Jokic moving to the Lakers with Doncic.",
-   "kw": [
-    "Σακίλ Ο' Νιλ",
-    "Γιόκιτς",
-    "Λος Άντζελες Λέικερς",
-    "Ντόντσιτς",
-    "NBA"
-   ],
-   "lk": [
-    {
-     "n": "NBA",
-     "ne": "NBA",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    },
-    {
-     "n": "βαθμολογία NBA",
-     "ne": "NBA standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    },
-    {
-     "n": "Λος Άντζελες Λέικερς",
-     "ne": "Los Angeles Lakers",
-     "h": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς",
-     "he": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/nba/2599544/sakil-o-nil-eho-akoysei-fimes-pos-o-giokits-tha-paei-sto-los-antzeles"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1899093/basket/o-sakil-o-nil-anapse-foties-akougetai-oti-o-giokits-tha-paei-stous-leikers.html"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/o-sakil-o-nil-anapse-foties-akoygetai-oti-o-giokits-tha-paei-stoys-leikers-me-ton-ntontsits-125800"
-    }
-   ],
-   "srcT": [
-    "Σακίλ Ο' Νιλ: «Έχω ακούσει φήμες πως ο Γιόκιτς θα πάει στο Λος Άντζελες...»",
-    "Ο Σακίλ Ο’Νιλ άναψε… φωτιές: «Ακούγεται ότι ο Γιόκιτς θα πάει στους Λέικερς»",
-    "Ο Σακίλ Ο'Νιλ άναψε... φωτιές: «Ακούγεται ότι ο Γιόκιτς θα πάει στους Λέικερς με τον Ντόντσιτς»"
-   ],
-   "teams": [
-    "Λος Άντζελες Λέικερς"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798829935000,
-   "up": 1798832887577,
-   "pr": 3,
    "checked": 1798832887577
   },
   {
@@ -3881,148 +3996,7 @@
    "up": 1798581011074,
    "pr": 2,
    "checked": 1798581011074
-  },
-  {
-   "slug": "omer-giourtseven-kleinei-ston-paok",
-   "img": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/ab/PaokSports.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "Sergiogr",
-    "lic": "Public domain",
-    "src": "https://commons.wikimedia.org/wiki/File:PaokSports.JPG",
-    "what": "Κλειστό γήπεδο του ΠΑΟΚ"
-   },
-   "sp": "bk",
-   "tag": "res",
-   "t": "Υπέγραψε για 2,5 χρόνια στον ΠΑΟΚ ο Ομέρ Γιουρτσέβεν",
-   "te": "Omer Yurtseven signed with PAOK for 2.5 years",
-   "x": "Ο Ομέρ Γιουρτσέβεν υπέγραψε συμβόλαιο διάρκειας 2,5 ετών με τον [ΠΑΟΚ](/prognostika/metagrafes-basket-league#t-παοκ).",
-   "xe": "Omer Yurtseven has signed a 2.5-year contract with PAOK.",
-   "kw": [
-    "Ομέρ Γιουρτσέβεν",
-    "ΠΑΟΚ",
-    "μεταγραφές",
-    "Basket League"
-   ],
-   "lk": [
-    {
-     "n": "ΠΑΟΚ",
-     "ne": "PAOK",
-     "h": "/prognostika/metagrafes-basket-league#t-παοκ",
-     "he": "/prognostika/metagrafes-basket-league#t-παοκ"
-    },
-    {
-     "n": "Basket League",
-     "ne": "Basket League",
-     "h": "/prognostika/basket-league",
-     "he": "/prognostika/basket-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/basket/article/ekleise-ton-giourtseven-o-paok-ypegrapse-o-tourkos-senter"
-    },
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/basket/eurocup/4528594/o-giourtseven-ypegrapse-gia-25-chronia-ston-paok/"
-    }
-   ],
-   "srcT": [
-    "Έκλεισε τον Γιουρτσέβεν ο ΠΑΟΚ – Υπέγραψε ο Τούρκος σέντερ",
-    "Ο Γιούρτσεβεν υπέγραψε για 2,5 χρόνια στον ΠΑΟΚ"
-   ],
-   "teams": [
-    "Ρεάλ Μαδρίτης",
-    "ΠΑΟΚ",
-    "Ρεάλ Μαδρίτης",
-    "ΠΑΟΚ"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "ll"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798555157000,
-   "up": 1798560078551,
-   "mod": 1798581011074,
-   "pr": 2,
-   "checked": 1798581011074
-  },
-  {
-   "slug": "tsimikas-sti-fiorentina-senario",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Firenze%2C_stadio_artemio_franchi%2C_campo_da_gioco%2C_01.jpg/1280px-Firenze%2C_stadio_artemio_franchi%2C_campo_da_gioco%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Sailko",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Firenze,_stadio_artemio_franchi,_campo_da_gioco,_01.jpg",
-    "what": "Στάδιο Αρτέμιο Φράνκι"
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Στο στόχαστρο της Φιορεντίνα ο Κώστας Τσιμίκας",
-   "te": "Kostas Tsimikas targeted by Fiorentina",
-   "x": "Σύμφωνα με δημοσιεύματα, η Φιορεντίνα εξετάζει την περίπτωση του Κώστα Τσιμίκα της Λίβερπουλ ενόψει της μεταγραφικής περιόδου του Ιανουαρίου.",
-   "xe": "According to reports, Fiorentina is examining the case of Kostas Tsimikas from Liverpool ahead of the January transfer window.",
-   "kw": [
-    "Τσιμίκας",
-    "Φιορεντίνα",
-    "Λίβερπουλ",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "Λίβερπουλ",
-     "ne": "Liverpool",
-     "h": "/prognostika/metagrafes-premier-league#t-λιβερπουλ",
-     "he": "/prognostika/metagrafes-premier-league#t-λιβερπουλ"
-    },
-    {
-     "n": "Φιορεντίνα",
-     "ne": "Fiorentina",
-     "h": "/prognostika/metagrafes-serie-a#t-φιορεντινα",
-     "he": "/prognostika/metagrafes-serie-a#t-φιορεντινα"
-    },
-    {
-     "n": "βαθμολογία Serie A",
-     "ne": "Serie A standings",
-     "h": "/prognostika/vathmologia-serie-a",
-     "he": "/prognostika/vathmologia-serie-a"
-    }
-   ],
-   "src": [
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15314842/liverpoul-sto-stoxastro-tis-fiorentina-o-kostas-tsimikas/"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/serie/2598911/tsimikas-sto-stohastro-tis-fiorentina-gia-ton-genari"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/sto-stochastro-tis-fiorentina-o-tsimikas-125399"
-    }
-   ],
-   "srcT": [
-    "Λίβερπουλ: Στο «στόχαστρο» της Φιορεντίνα ο Κώστας Τσιμίκας",
-    "Τσιμίκας: Στο «στόχαστρο» της Φιορεντίνα για τον Γενάρη",
-    "«Στο στόχαστρο της Φιορεντίνα ο Τσιμίκας»"
-   ],
-   "teams": [
-    "Λίβερπουλ",
-    "Φιορεντίνα"
-   ],
-   "keys": [
-    "pl",
-    "sa"
-   ],
-   "lg": "Premier League",
-   "d": 1798562036000,
-   "up": 1798576534000,
-   "pr": 3,
-   "checked": 1798576534000
   }
  ],
- "at": 1798837270533
+ "at": 1798837417430
 }

@@ -1,5 +1,5 @@
 {
- "at": 1798837270533,
+ "at": 1798837417430,
  "apprOk": true,
  "items": [
   {
@@ -946,9 +946,7 @@
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
     "Novasports",
-    "ΕΡΤ Sports",
-    "Sportal",
-    "BasketNews"
+    "ΕΡΤ Sports"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
@@ -1122,19 +1120,6 @@
    "at": 1798833698446
   },
   {
-   "id": "70yiep",
-   "kind": "new",
-   "t": "Φενέρμπαχτσε: Αποχώρησε συνεργάτης του Γιασικεβίτσιους!",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320151/fenermpaxtse-apoxorise-synergatis-tou-giasikevitsious/"
-   ],
-   "at": 1798833698446
-  },
-  {
    "id": "1qsda8",
    "kind": "new",
    "t": "Ολυμπιακός: Η ουσία για τις μεταγραφές και η συνθήκη των εξτρέμ",
@@ -1144,32 +1129,6 @@
    ],
    "urls": [
     "https://www.gazzetta.gr/football/superleague/2598918/olympiakos-i-oysia-gia-tis-metagrafes-kai-i-synthiki-ton-extrem"
-   ],
-   "at": 1798833698446
-  },
-  {
-   "id": "ozzp1o",
-   "kind": "upd",
-   "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
-   "slug": "sakil-o-nil-giokis-leikers",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/"
-   ],
-   "at": 1798833698446
-  },
-  {
-   "id": "1d4ozpa",
-   "kind": "new",
-   "t": "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/mpasket/nba/mvp-nba-paramenei-protos-o-gouempaniama-anevike-tritos-o-flagk-epese-pemptos-o-antetokounmpo/"
    ],
    "at": 1798833698446
   },
@@ -1207,12 +1166,10 @@
    "t": "Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι",
    "slug": "",
    "src": [
-    "Sportal",
-    "BasketNews"
+    "Sportal"
    ],
    "urls": [
-    "https://www.sportal.gr/basket/article/apo-ti-zalgkiris-stin-bantalona-o-kaontiritsi",
-    "https://basketnews.com/news-262254-kaodirichi-akobundu-ehiogu-leaves-zalgiris-on-loan.html"
+    "https://www.sportal.gr/basket/article/apo-ti-zalgkiris-stin-bantalona-o-kaontiritsi"
    ],
    "at": 1798837270533
   },
@@ -1256,6 +1213,34 @@
     "https://www.athletic.gr/europe-football/1072062-upegrapse-sti-napoli-o-20chronos-antre-louiz/"
    ],
    "at": 1798837270533
+  },
+  {
+   "id": "ppkspu",
+   "kind": "new",
+   "t": "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320199/monomaxia-giounaitent-kai-pari-gia-17xrono-stoper/",
+    "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss"
+   ],
+   "at": 1798837417430
+  },
+  {
+   "id": "wnebsf",
+   "kind": "new",
+   "t": "Στο στόχαστρο της Γιουβέντους ο Αΐτ Νουρί",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320078/sto-stoxastro-tis-giouventous-o-ait-nouri/"
+   ],
+   "at": 1798837417430
   }
  ]
 }

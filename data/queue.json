@@ -379,67 +379,6 @@
    "pt": 3
   },
   {
-   "id": "rrvzrq",
-   "slug": "",
-   "t": "Ολυμπιακός: Ο Βαγγέλης Μαρινάκης προαναγγέλλει το νέο «Γεώργιος Καραϊσκάκης»",
-   "teams": [
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Ολυμπιακός"
-   ],
-   "tk": [
-    {
-     "k": "bk_eu",
-     "team": "Ολυμπιακός",
-     "n": "ολυμπιακοσ"
-    },
-    {
-     "k": "bk_gr",
-     "team": "Ολυμπιακός",
-     "n": "ολυμπιακοσ"
-    },
-    {
-     "k": "sl",
-     "team": "Ολυμπιακός",
-     "n": "ολυμπιακοσ"
-    }
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "srcT": [
-    "Ολυμπιακός: Ο Βαγγέλης Μαρινάκης προαναγγέλλει το νέο «Γεώργιος Καραϊσκάκης»",
-    "Στο πλευρό της Τροχαίας Πειραιά ο Ολυμπιακός κι ο Βαγγέλης Μαρινάκης"
-   ],
-   "_s": [
-    {
-     "src": "Sportime",
-     "lang": "el",
-     "fan": false,
-     "title": "Ολυμπιακός: Ο Βαγγέλης Μαρινάκης προαναγγέλλει το νέο «Γεώργιος Καραϊσκάκης»",
-     "url": "https://sportime.gr/podosfairo/olimpiakos-o-vangelis-marinakis-proanangelli-to-neo-georgios-karaiskakis",
-     "d": 1798746179000,
-     "text": "Ο Βαγγέλης Μαρινάκης προαναγγέλλει τη νέα εποχή του «Γεώργιος Καραϊσκάκης» από το καλοκαίρι του 2027 και θέτει στόχο νέους τίτλους στα σπορ."
-    },
-    {
-     "src": "Sportal",
-     "lang": "el",
-     "fan": false,
-     "title": "Στο πλευρό της Τροχαίας Πειραιά ο Ολυμπιακός κι ο Βαγγέλης Μαρινάκης",
-     "url": "https://www.sportal.gr/podosfairo/article/sto-plevro-tis-trochaias-peiraia-o-olybiakos-ki-o-vangelis-marinakis",
-     "d": 1798741838000,
-     "text": "Στο πλευρό της τροχαίας Πειραιά βρίσκεται ο Ολυμπιακός και ο Πρόεδρος του συλλόγου, κ. Βαγγέλης Μαρινάκης , καθώς το πρωί της Πέμπτης (31/12) προσφέρθηκαν δώρα προς τους τροχονόμους στο εθιμικό στρογγυλό βάθρο του Πειραιά, στη διασταύρωση Ηρώων Πολυτεχνείου & Βασ. Γεωργίου. Ο πρόεδρος και Διευθύνων Σύμβουλος του Σταδίου «Γ. Καραϊσκάκης», κ. Βασίλης Βασιλειάδης πρόσφερε δώρα στην τροχονόμο που βρισκόταν εντός του βάθρου, τα οποία προορίζονται για ολόκληρη την τροχαία Πειραιά. Ο κ. Βασιλειάδης ανέφερε: « Από τον Ολυμπιακό θα θέλαμε να ευχαριστήσουμε την τροχαία Πειραιά και γενικότερα την Ελληνική Αστυνομία για τη βοήθεια που μας προσφέρουν σε όλους τους αγώνες που διεξάγονται στο Στάδιο «Γ. Καραϊσκάκης», της Εθνικής Ελλάδος και του Ολυμπιακού. Καλή Χρονιά». Από την πλευρά του ο Β’ Υπαρχηγός της Ελληνικής Αστυνομίας, κ. Ιωάννης Σκούρας δήλωσε: «Χρόνια πολλά στον όμορφο Πειραιά μας, καλή χρονιά να έχουμε οι συνάδελφοι και οι συναδέλφισσες του Πειραιά. Να ξέρετε ότι είναι δίπλα σας για να σας προστατεύουν και να σας βοηθούν στις εύκολες και στις δύσκολες κυρίως στιγμές». Το άρθρο Στο πλευρό της Τροχαίας Πειραιά ο Ολυμπιακός κι ο Βαγγέλης Μαρινάκης εμφανίστηκε πρώτα στο Sportal.gr ."
-    }
-   ],
-   "at": 1798750868026,
-   "more": 1,
-   "pt": 3,
-   "ap": "ok",
-   "tries": 2
-  },
-  {
    "id": "u3cpon",
    "slug": "",
    "t": "Σακραμέντο Κινγκς - Μπρούκλιν Νετς Live 01-01-2027 | NBA",
@@ -3409,9 +3348,7 @@
     "Ντρέιμοντ Γκριν – ΛεΜπρόν Τζέιμς: Το παρασκήνιο της πίεσης στους Σίξερς και η στάση των Ουίζαρντς",
     "Το «αντίο» του Στιβ Κερ στον Ντρέιμοντ Γκριν",
     "Κάρι σε Ντρέιμοντ Γκριν: «Το Νο. 23 των Ουόριορς θα είναι αθάνατο»",
-    "Το συγκινητικό “αντίο” του Κάρι στον Ντρέιμοντ Γκριν",
-    "Το συγκινητικό αντίο του Κάρι στον Γκριν: «Όλα άλλαξαν όταν ήρθες, αδελφέ μου»",
-    "Anthony Davis willing to cover multiple roles for Golden State: 'Anything to win games'"
+    "Το συγκινητικό “αντίο” του Κάρι στον Ντρέιμοντ Γκριν"
    ],
    "src": [
     {
@@ -3463,24 +3400,6 @@
      "url": "https://www.ertsports.gr/mpasket/nba/to-sygkinitiko-antio-tou-kari-ston-ntreimont-gkrin/",
      "d": 1798836600000,
      "text": "Η απόφαση των «πολεμιστών» να παραχωρήσουν τον 36χρονο φόργουορντ, στο πλαίσιο της συμφωνίας για την απόκτηση του Άντονι Ντέιβις, σηματοδοτεί το τέλος μιας σπουδαίας συνεργασίας. Ο Γκριν ετοιμάζεται πλέον να φορέσει τη φανέλα των Ουάσινγκτον Γουίζαρντς, αφήνοντας πίσω του μια μακρά και επιτυχημένη διαδρομή στο Γκόλντεν Στέιτ. Ο επί χρόνια συμπαίκτης και φίλος του δεν θα μπορούσε να μην αναφερθεί στην αποχώρησή του. Ο Κάρι επέλεξε τα μέσα κοινωνικής δικτύωσης για να στείλει το δικό του μήνυμα, θυμίζοντας την πρώτη τους συνάντηση το 2012 και τη διαδρομή που ακολούθησε. «15 χρόνια. Όλα άλλαξαν το 2012, όταν εμφανίστηκες στη ζωή μου, αδερφέ μου. Σε ευχαριστώ! Η φανέλα με το Νο. 23 των Γουόριορς θα μείνει για πάντα αθάνατη» , έγραψε χαρακτηριστικά ο ηγέτης του Γκόλντεν Στέιτ. Κάρι και Γκριν αποτέλεσαν δύο από τους βασικότερους πυλώνες της δυναστείας των Γουόριορς, πανηγυρίζοντας μαζί τέσσερις τίτλους NBA. Η μεταξύ τους συνεργασία άφησε ανεξίτηλο αποτύπωμα στην ιστορία του οργανισμού, με τον αποχωρισμό τους να σηματοδοτεί το τέλος μιας ολόκληρης εποχής για την ομάδα της Καλιφόρνιας. The post Το συγκινητικό “αντίο” του Κάρι στον Ντρέιμοντ Γκριν appeared first on www.ertsports.gr ."
-    },
-    {
-     "src": "Sportal",
-     "lang": "el",
-     "fan": false,
-     "title": "Το συγκινητικό αντίο του Κάρι στον Γκριν: «Όλα άλλαξαν όταν ήρθες, αδελφέ μου»",
-     "url": "https://www.sportal.gr/basket/article/to-sygkinitiko-antio-tou-kari-ston-gkrin-ola-allaxan-otan-irthes-adelfe-mou",
-     "d": 1798834500000,
-     "text": "Μια ολόκληρη εποχή έφτασε στο τέλος της για τους Γκόλντεν Στέιτ Γουόριορς, καθώς ο Ντρέιμοντ Γκριν θα συνεχίσει την καριέρα του στους Ουάσινγκτον Γουίζαρντς μέσω ανταλλαγής. Λίγες ώρες μετά την εξέλιξη αυτή, ο Στεφ Κάρι αποχαιρέτησε μέσω των social media τον επί χρόνια συμπαίκτη του, με τον οποίο πανηγύρισε τέσσερα πρωταθλήματα στο NBA και αποτέλεσε αναπόσπαστο κομμάτι της δυναστείας των «πολεμιστών». Ο αστέρας των Γουόριορς στάθηκε στη σημασία που είχε η άφιξη του Γκριν στο Γκόλντεν Στέιτ το 2012, εκφράζοντας την ευγνωμοσύνη του για όλα όσα έζησαν μαζί. «15 χρόνια. Όλα άλλαξαν το 2012 όταν ήρθες, αδελφέ μου. Σε ευχαριστώ. Ο αριθμός 23 των Γουόριορς θα είναι αθάνατος για πάντα» , έγραψε χαρακτηριστικά ο Κάρι. 15 years. Everything changed in 2012 when you showed up my brother. Thank you! Warriors #23 immortal forever https://t.co/pqAxTRiTKB &mdash; Stephen Curry (@StephenCurry30) January 1, 2027 Το άρθρο Το συγκινητικό αντίο του Κάρι στον Γκριν: «Όλα άλλαξαν όταν ήρθες, αδελφέ μου» εμφανίστηκε πρώτα στο Sportal.gr ."
-    },
-    {
-     "src": "BasketNews",
-     "lang": "en",
-     "fan": false,
-     "title": "Anthony Davis willing to cover multiple roles for Golden State: 'Anything to win games'",
-     "url": "https://basketnews.com/news-262258-anthony-davis-willing-to-cover-multiple-roles-for-golden-state-anything-to-win-games.html",
-     "d": 1798836660000,
-     "text": "Anthony Davis is eager to get his Golden State Warriors career underway after completing his move from the Washington Wizards in a blockbuster trade. The veteran big man has already made it clear that he is ready to join his new teammates and adapt to whatever the organization needs from him. Davis revealed that the Warriors gave him a little extra time to handle personal matters before reporting to the team, but he was determined to arrive as quickly as possible. &ldquo;They allowed me a couple more days to kind of, get everything situated. Like , No, I&rsquo;ll be there tomorrow, I&rsquo;ll be there first thing. So, the excitement is at an all-time high.&rdquo; His enthusiasm comes as Golden State prepares to integrate one of the league's most versatile big men into its rotation. No problem with small-ball center role One of the biggest questions surrounding Davis' arrival is how the Warriors intend to use him alongside their existing personnel. Golden State has traditionally relied on versatile lineups featuring multiple shooters, movement and spacing, meaning Davis could occasionally be asked to operate as the team's center. While the former NBA champion has a preferred position, he is not concerned about where he plays as long as it benefits the team. \"Obviously I have a preference, but I want to win championships and basketball games. When you got a team full of guys who can shoot the basketball and move without the basketball, that might be the best play. I'm definitely open to it. The most important thing is, does it help us win basketball games.\" Warriors hope Davis can raise their ceiling Davis' willingness to embrace different responsibilities could prove particularly valuable for Golden State. His defensive presence, rebounding and offensive versatility offer the Warriors another dimension as they pursue a deeper postseason run. If he quickly develops chemistry with Stephen Curry and the rest of the roster, the addition could significantly change the team's championship outlook."
     }
    ],
    "at": 1798826473444,
@@ -4155,7 +4074,9 @@
    ],
    "at": 1798833698446,
    "more": 1,
-   "pt": 3
+   "pt": 3,
+   "ap": "ok",
+   "tries": 1
   },
   {
    "id": "1qsda8",
@@ -4200,85 +4121,6 @@
      "url": "https://www.gazzetta.gr/football/superleague/2598918/olympiakos-i-oysia-gia-tis-metagrafes-kai-i-synthiki-ton-extrem",
      "d": 1798830653000,
      "text": "Ο Δημήτρης Τομαράς γράφει στο blog του στο Gazzetta για τη μία και μόνο διάσταση που χρειάζεται να απασχολεί τον Ολυμπιακό ως προς τα μεταγραφικά του."
-    }
-   ],
-   "at": 1798833698446,
-   "more": 1,
-   "pt": 3
-  },
-  {
-   "id": "ozzp1o",
-   "slug": "sakil-o-nil-giokis-leikers",
-   "upd": 1,
-   "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
-   "teams": [
-    "Λος Άντζελες Λέικερς"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "srcT": [
-    "Σακίλ Ο’Νιλ: «Ακούω φήμες για Γιόκιτς στους Λέικερς με τον Λούκα – Θα είναι τρομακτικό»"
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/nba/2599544/sakil-o-nil-eho-akoysei-fimes-pos-o-giokits-tha-paei-sto-los-antzeles"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1899093/basket/o-sakil-o-nil-anapse-foties-akougetai-oti-o-giokits-tha-paei-stous-leikers.html"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/o-sakil-o-nil-anapse-foties-akoygetai-oti-o-giokits-tha-paei-stoys-leikers-me-ton-ntontsits-125800"
-    }
-   ],
-   "_s": [
-    {
-     "src": "Novasports",
-     "lang": "el",
-     "fan": false,
-     "title": "Σακίλ Ο’Νιλ: «Ακούω φήμες για Γιόκιτς στους Λέικερς με τον Λούκα – Θα είναι τρομακτικό»",
-     "url": "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/",
-     "d": 1798833551000,
-     "text": "Η τοποθέτηση του Σακίλ Ο’Νιλ έρχεται να δώσει επιπλέον ένταση σε ένα ήδη «καυτό» μέτωπο του NBA : το κατά πόσο οι Ντένβερ Νάγκετς μπορούν να κρατήσουν απόλυτα ικανοποιημένο τον Νίκολα Γιόκιτς σε επίπεδο διεκδίκησης τίτλου. Με τις φετινές απολαβές του στα 59.033.114 δολάρια , την player option στα 62.841.702 και την προοπτική ενός πενταετούς deal 359,5 εκατ. δολαρίων , ο Σέρβος σταρ βρίσκεται μπροστά σε μια κομβική απόφαση. Ακόμη κι αν τέτοιου είδους σενάρια συχνά λειτουργούν ως «θόρυβος» της αγοράς, η προοπτική ενός διδύμου Γιόκιτς – Ντόντσιτς στους Λέικερς προκαλεί άμεσα αγωνιστικούς πονοκεφάλους στη Δύση — κάτι που ο Σακίλ συνόψισε με μία φράση: «Έχω ακούσει φήμες πως ο Γιόκιτς θα πάει στο Λος Άντζελες με τον Λούκα. Αυτό θα είναι τρομακτικό» . Shaq: “I’ve heard rumors of Jokic joining Luka in LA. That’d be scary.” (h/t @NBA__Courtside) https://t.co/rGxUho9si3 &mdash; Legion Hoops (@LegionHoops) January 1, 2027"
-    }
-   ],
-   "at": 1798833698446,
-   "more": 1
-  },
-  {
-   "id": "1d4ozpa",
-   "slug": "",
-   "t": "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο",
-   "teams": [
-    "Ντάλας Μάβερικς"
-   ],
-   "tk": [
-    {
-     "k": "bk_nbaw",
-     "team": "Ντάλας Μάβερικς",
-     "n": "νταλασ μαβερικσ"
-    }
-   ],
-   "keys": [
-    "bk_nbaw",
-    "bk_nbae"
-   ],
-   "srcT": [
-    "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο"
-   ],
-   "_s": [
-    {
-     "src": "ΕΡΤ Sports",
-     "lang": "el",
-     "fan": false,
-     "title": "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο",
-     "url": "https://www.ertsports.gr/mpasket/nba/mvp-nba-paramenei-protos-o-gouempaniama-anevike-tritos-o-flagk-epese-pemptos-o-antetokounmpo/",
-     "d": 1798831680000,
-     "text": "Ο Κούπερ Φλαγκ αποτελεί το πρόσωπο της νέας κατάταξης, καθώς ο ανερχόμενος άσος των Ντάλας Μάβερικς αναρριχήθηκε από την πέμπτη στην τρίτη θέση. Οι εμφανίσεις του το τελευταίο διάστημα επιβεβαιώνουν την εξαιρετική του παρουσία, μετρώντας κατά μέσο όρο 28 πόντους, 7 ριμπάουντ και 8,2 ασίστ. Οι αριθμοί του αποτυπώνουν την επιδραστικότητά του στο παιχνίδι των Μάβερικς και τη δυναμική που έχει αποκτήσει στη δεύτερη χρονιά του στην κορυφαία λίγκα του πλανήτη. Στον αντίποδα, ο Γιάννης Αντετοκούνμπο έχασε δύο θέσεις, πέφτοντας από την τρίτη στην πέμπτη, καθώς ο Τζέισον Τέιτουμ ανέβηκε στην τέταρτη θέση. Ο «Greek Freak» συνεχίζει να καταγράφει σπουδαίες επιδόσεις, με 26,7 πόντους, 12,2 ριμπάουντ και 5,1 ασίστ ανά παιχνίδι. Στην πρώτη θέση της σχετικής λίστας παραμένει ο Βίκτορ Γουεμπανιάμα, ενώ ο Λούκα Ντόντσιτς διατηρεί τη δεύτερη θέση, χωρίς να επηρεάζονται οι ισορροπίες στην κορυφή. Την πρώτη δεκάδα ολοκληρώνουν οι Αλπερέν Σενγκούν στην έκτη θέση, Σέι Γκίλτζιους-Αλεξάντερ στην έβδομη, Νίκολα Γιόκιτς στην όγδοη, Τζαμάλ Μάρεϊ στην ένατη και Καρλ-Άντονι Τάουνς στη δέκατη. Ξεχωριστή σημασία έχει η είσοδος του Μάρεϊ στο Top 10 για πρώτη φορά στη φετινή σεζόν. The post MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο appeared first on www.ertsports.gr ."
     }
    ],
    "at": 1798833698446,
@@ -4389,8 +4231,7 @@
     "bk_eu"
    ],
    "srcT": [
-    "Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι",
-    "Kaodirichi Akobundu-Ehiogu leaves Zalgiris on loan"
+    "Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι"
    ],
    "_s": [
     {
@@ -4401,15 +4242,6 @@
      "url": "https://www.sportal.gr/basket/article/apo-ti-zalgkiris-stin-bantalona-o-kaontiritsi",
      "d": 1798834776000,
      "text": "Αλλαγή μπασκετικής στέγης με την έλευση του 2027 για τον Καοντιρίτσι Ακομπούντου-Εχιόγκου , καθώς η Ζάλγκιρις ανακοίνωσε την παραχώρησή του στην Μπανταλόνα ως δανεικού μέχρι το φινάλε της σεζόν. Ο 26χρονος σέντερ δεν είχε καταφέρει να βρει σημαντικό χρόνο συμμετοχής στο rotation της λιθουανικής ομάδας και πλέον μετακομίζει στην Ισπανία, όπου θα έχει την ευκαιρία να διεκδικήσει μεγαλύτερο ρόλο. Στη φετινή EuroLeague ο Ακομπούντου-Εχιόγκου κατέγραψε μόλις τέσσερις συμμετοχές με τη φανέλα της Ζάλγκιρις, έχοντας κατά μέσο όρο 1,5 πόντους, 1,5 ριμπάουντ, 0,5 μπλοκ και 2 μονάδες στο σύστημα αξιολόγησης. Το άρθρο Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι εμφανίστηκε πρώτα στο Sportal.gr ."
-    },
-    {
-     "src": "BasketNews",
-     "lang": "en",
-     "fan": false,
-     "title": "Kaodirichi Akobundu-Ehiogu leaves Zalgiris on loan",
-     "url": "https://basketnews.com/news-262254-kaodirichi-akobundu-ehiogu-leaves-zalgiris-on-loan.html",
-     "d": 1798830001000,
-     "text": "Zalgiris Kaunas center Kaodirichi Akobundu-Ehiogu is going out on loan to Joventut Badalona, the Lithuanian team announced. \"Kao is being loaned to Badalona. At this stage of the season, we cannot provide him with the playing time and rhythm he needs,\" Zalgiris sporting director Gediminas Navickas said. \"It also happens that Badalona is looking for a player in that exact position.\" Akobundu-Ehiogu's limited role with Zalgiris The 27-year-old, 208 cm tall Nigerian national team big man appeared in four EuroLeague games this season, averaging 1.5 points, 1.5 rebounds, and 2 PIR in nearly six minutes per game. The athletic center put up more impressive numbers in the Lithuanian Basketball League (LKL), sponsored by Betsson. Across nine appearances, he averaged 3.7 points, 2.4 rebounds, 1.6 blocks, and 6.4 EFF in 12.5 minutes per game. He led the entire league in blocks per game. Navickas also highlighted Akobundu-Ehiogu's exceptional work ethic and commented on the club's search for a potential new signing. \"As we've mentioned before, we are actively continuing our search for a big man. Naturally, at this point in the season, the players we are interested in are already under contract, but we continue to monitor the market and remain active in it,\" Navickas added. Zalgiris-Joventut connection Back in October, Sports and entertainment infrastructure group Confluence Valley, led by former EuroLeague CEO and Zalgiris Kaunas co-owner Paulius Motiejunas, officially reached an agreement to acquire a controlling stake in Joventut. The deal was officially announced by the club, with Confluence Valley taking over the majority shareholding previously controlled by investment group Scranton Enterprises. Motiejunas is both the head of Confluence Valley and one of its shareholders. The company's other owners are Tesonet shareholders Tomas Okmanas, Eimantas Sabaliauskas, and Jonas Karklys, who participate through companies they control."
     }
    ],
    "at": 1798837270533,
@@ -4538,7 +4370,101 @@
    ],
    "at": 1798837270533,
    "more": 1
+  },
+  {
+   "id": "ppkspu",
+   "slug": "",
+   "t": "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ",
+   "teams": [
+    "Παρί Σεν Ζερμέν",
+    "Μάντσεστερ Γιουνάιτεντ"
+   ],
+   "tk": [
+    {
+     "k": "l1",
+     "team": "Παρί Σεν Ζερμέν",
+     "n": "παρι σεν ζερμεν"
+    },
+    {
+     "k": "pl",
+     "team": "Μάντσεστερ Γιουνάιτεντ",
+     "n": "μαντσεστερ γιουναιτεντ"
+    }
+   ],
+   "keys": [
+    "l1",
+    "pl"
+   ],
+   "srcT": [
+    "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ",
+    "Man Utd's Quansah interest dismissed - Saturday's gossip"
+   ],
+   "_s": [
+    {
+     "src": "Novasports",
+     "lang": "el",
+     "fan": false,
+     "title": "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ",
+     "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320199/monomaxia-giounaitent-kai-pari-gia-17xrono-stoper/",
+     "d": 1798833986000,
+     "text": "Αν και δεν έχει κάνει ακόμη το ντεμπούτο του με την πρώτη ομάδα της Παρί FC, ο Μοχάμεντ Σίλα έχει ήδη καταφέρει να κεντρίσει το ενδιαφέρον δύο εκ των κορυφαίων ευρωπαϊκών συλλόγων. Σύμφωνα με δημοσίευμα της γαλλικής «L’ Equipe», η Μάντσεστερ Γιουνάιτεντ έχει προχωρήσει τις διαπραγματεύσεις για την απόκτηση του 17χρονου κεντρικού αμυντικού, ωστόσο οι «κόκκινοι διάβολοι» έχουν να αντιμετωπίσουν τον ισχυρό ανταγωνισμό της Παρί Σεν Ζερμέν. Ο ταλαντούχος στόπερ ξεχώρισε με τις εμφανίσεις του στο πρόσφατο Παγκόσμιο Κύπελλο Κ17, καθώς βρέθηκε στο βασικό σχήμα της Εθνικής Γαλλίας και στις έξι αναμετρήσεις της στη διοργάνωση. Από την πλευρά τους, οι άνθρωποι της Παρί FC καταβάλλουν προσπάθειες προκειμένου να «δέσουν» το μεγάλο τους ταλέντο με το πρώτο του επαγγελματικό συμβόλαιο και να το διατηρήσουν στο δυναμικό τους."
+    },
+    {
+     "src": "BBC Sport",
+     "lang": "en",
+     "fan": false,
+     "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+     "d": 1798834678000,
+     "text": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull."
+    }
+   ],
+   "at": 1798837417430,
+   "more": 1,
+   "pt": 3
+  },
+  {
+   "id": "wnebsf",
+   "slug": "",
+   "t": "Στο στόχαστρο της Γιουβέντους ο Αΐτ Νουρί",
+   "teams": [
+    "Μάντσεστερ Σίτι",
+    "Γιουβέντους"
+   ],
+   "tk": [
+    {
+     "k": "pl",
+     "team": "Μάντσεστερ Σίτι",
+     "n": "μαντσεστερ σιτι"
+    },
+    {
+     "k": "sa",
+     "team": "Γιουβέντους",
+     "n": "γιουβεντουσ"
+    }
+   ],
+   "keys": [
+    "pl",
+    "sa"
+   ],
+   "srcT": [
+    "Στο στόχαστρο της Γιουβέντους ο Αΐτ Νουρί"
+   ],
+   "_s": [
+    {
+     "src": "Novasports",
+     "lang": "el",
+     "fan": false,
+     "title": "Στο στόχαστρο της Γιουβέντους ο Αΐτ Νουρί",
+     "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320078/sto-stoxastro-tis-giouventous-o-ait-nouri/",
+     "d": 1798827934000,
+     "text": "Λύση στο αγωνιστικό αδιέξοδο που αντιμετωπίζει στη Μάντσεστερ Σίτι ενδέχεται να βρει στην Ιταλία ο Ραγιάν Αΐτ Νουρί. Σύμφωνα με δημοσίευμα της «Gazzetta dello Sport», ο Αλγερινός διεθνής βρίσκεται στη μεταγραφική λίστα της Γιουβέντους, η οποία αναζητεί ενίσχυση στο αριστερό άκρο της αμυντικής της γραμμής και εξετάζει το ενδεχόμενο απόκτησής του με τη μορφή δανεισμού. Ο 25χρονος ακραίος αμυντικός έχει περιορισμένο ρόλο στους «πολίτες» την εφετινή σεζόν, καθώς μετρά μόλις πέντε συμμετοχές σε όλες τις διοργανώσεις, ενώ δεν έχει αγωνιστεί ούτε λεπτό στην Premier League."
+    }
+   ],
+   "at": 1798837417430,
+   "more": 1,
+   "pt": 3
   }
  ],
- "at": 1798837270533
+ "at": 1798837417430
 }
