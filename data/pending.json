@@ -1,5 +1,5 @@
 {
- "at": 1798803912783,
+ "at": 1798804870750,
  "apprOk": true,
  "items": [
   {
@@ -10,14 +10,13 @@
    "src": [
     "to10",
     "Sportal",
-    "Athletiko",
-    "Eurohoops",
+    "Gazzetta",
     "BasketNews"
    ],
    "urls": [
     "https://www.to10.gr/basket/nba/4531015/nba-me-megales-nikes-gia-seltiks-ke-gouoriors-ke-thriler-sti-giouta/",
     "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin",
-    "https://www.athletiko.gr/o-porzingkis-paraiteitai-apo-to-symvolaio-toy-stoys-goyizarnts-kai-toys-charizei-20-ekatommyria-dolaria-125763"
+    "https://www.gazzetta.gr/basketball/nba/2599481/oyoriors-aposyroyn-ti-fanela-me-no23-toy-ntreimont-gkrin"
    ],
    "at": 1798696874943
   },
@@ -1157,6 +1156,60 @@
     "https://www.sportal.gr/blogs/article/iraklis-o-kalyteros-proponitis-einai-o-proedros-tou"
    ],
    "at": 1798803912783
+  },
+  {
+   "id": "2ag44q",
+   "kind": "new",
+   "t": "«Στο στόχαστρο ομάδων από το MLS και την Πολωνία ο Στρούγγης»",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/sto-stochastro-omadon-apo-to-mls-kai-tin-polonia-o-stroyggis-125768"
+   ],
+   "at": 1798804870750
+  },
+  {
+   "id": "bhiff5",
+   "kind": "new",
+   "t": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσχέλια με αυξημένες αποδοχές",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "to10"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899015/podosfairo/i-pari-thelei-na-desei-debele-kai-kvaratschelia-me-avximenes-apodoches.html",
+    "https://www.to10.gr/podosfero/ligue-1/4532104/h-pari-sen-zermen-etimazi-nea-symvolea-se-ntebele-ke-kvaratschelia/"
+   ],
+   "at": 1798804870750
+  },
+  {
+   "id": "er9698",
+   "kind": "new",
+   "t": "Πότε «κλείνουν» οι μεταγραφές του EuroCup: Μέχρι πότε μπορούν να προσθέσουν παίκτη ΠΑΟΚ και Αρης",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/pote-kleinoyn-oi-metagrafes-toy-eurocup-mechri-pote-mporoyn-na-prosthesoyn-paikti-paok-kai-aris-125752"
+   ],
+   "at": 1798804870750
+  },
+  {
+   "id": "4gqz2b",
+   "kind": "new",
+   "t": "Μυστήριο με τον Βαζ στη Χαλ - Τι είπε ο προπονητής του Τζολάκη",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319708/mystirio-me-ton-vaz-sti-xal-ti-eipe-o-proponitis-tou-tzolaki/"
+   ],
+   "at": 1798804870750
   }
  ]
 }
