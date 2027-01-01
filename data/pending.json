@@ -1,5 +1,5 @@
 {
- "at": 1798812904911,
+ "at": 1798813620319,
  "apprOk": true,
  "items": [
   {
@@ -1073,12 +1073,10 @@
    "t": "Επίσημο: Εποχή Γκαλμπιάτι στον πάγκο της Μπαρτσελόνα",
    "slug": "",
    "src": [
-    "Sportal",
-    "Eurohoops"
+    "Sportal"
    ],
    "urls": [
-    "https://www.sportal.gr/basket/article/episimo-epochi-gkalbiati-ston-pagko-tis-bartselona",
-    "https://www.eurohoops.net/en/euroleague/2058186/paolo-galbiati-has-been-officially-announced-as-barcas-head-coach/"
+    "https://www.sportal.gr/basket/article/episimo-epochi-gkalbiati-ston-pagko-tis-bartselona"
    ],
    "at": 1798812904911
   },
@@ -1089,13 +1087,11 @@
    "slug": "",
    "src": [
     "inPAOK",
-    "Athletiko",
-    "BBC Sport"
+    "Athletiko"
    ],
    "urls": [
     "https://inpaok.com/928603/podariko-sto-2027-me-triplo-goal-goal-kai-enischymeno-paroli-sto-5-70-sti-superbet/",
-    "https://www.athletiko.gr/podariko-sto-2027-me-triplo-goal-goal-kai-enischymeno-paroli-sto-5-70-sti-superbet-125776",
-    "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+    "https://www.athletiko.gr/podariko-sto-2027-me-triplo-goal-goal-kai-enischymeno-paroli-sto-5-70-sti-superbet-125776"
    ],
    "at": 1798812904911
   },

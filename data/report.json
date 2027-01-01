@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798813620319,
+   "m": "write",
+   "w": 0,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798812904911,
    "m": "write",
    "w": 6,
@@ -692,126 +699,42 @@
    "w": 5,
    "s": 4,
    "e": 4
-  },
-  {
-   "at": 1798480878862,
-   "m": "write",
-   "w": 4,
-   "s": 7,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798812904911,
+  "at": 1798813620319,
   "feeds": {
    "Gazzetta": 47,
+   "to10": 20,
    "Metrosport": 50,
    "Athletiko": 50,
-   "Sportal": 20,
-   "to10": 20,
-   "Novasports": 50,
    "Athletic.gr": 20,
    "Sportime": 50,
+   "Sportal": 20,
    "Eurohoops (en)": 20,
+   "BasketNews (en)": 10,
    "Sky Sports (en)": 11,
-   "RealGM (en)": 31,
+   "Novasports": 50,
    "90min (en)": 90,
    "ESPN NBA (en)": 0,
+   "BBC Sport (en)": 76,
+   "RealGM (en)": 31,
    "Enwsi": 20,
-   "BBC Sport (en)": 77,
-   "ΕΡΤ Sports": 35,
-   "Eurohoops": 20,
-   "BasketNews (en)": 10,
-   "Ola Prasina 1908": 10,
    "inPAOK": 20,
-   "Kingsport": 20
+   "Eurohoops": 20,
+   "Ola Prasina 1908": 10,
+   "Kingsport": 20,
+   "ΕΡΤ Sports": 35
   },
-  "picked": 11,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Επίσημο: Εποχή Γκαλμπιάτι στον πάγκο της Μπαρτσελόνα",
-    "src": "Sportal, Eurohoops"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ποδαρικό στο 2027 με τριπλό Goal/Goal και Ενισχυμένο Παρολί στο 5.70 στη Superbet!",
-    "src": "inPAOK, Athletiko, BBC Sport"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Μαρινάκης: «Πιο ισχυρή από ποτέ η δέσμευση για μία ανταγωνιστική Νότιγχαμ σε Αγγλία και Ευρώπη» (pic)",
-    "src": "Sportal, Athletiko, Gazzetta"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Άρης: Με επιστροφές και ερωτηματικά η προετοιμασία για το ντέρμπι με τον Ηρακλή",
-    "src": "ΕΡΤ Sports"
-   },
-   {
-    "slug": "o-viktor-gouempaniama-espase-istoriko-rekor-ton-spers-apo-to-1980",
-    "t": "Ο Βίκτορ Γουεμπανιάμα έσπασε ιστορικό ρεκόρ των Σπερς από το 1980",
-    "src": "Athletiko, to10"
-   },
-   {
-    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
-    "t": "Οι Γουόριορς αποσύρουν τη φανέλα του Γκριν",
-    "src": "to10"
-   }
-  ],
-  "skipped": [
-   {
-    "t": "ΠΑΟΚ: Επιστροφή στις προπονήσεις με ευχάριστα νέα για τον Αλέσιο Λίσι",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Mike Brown ejected for the first time as the Knicks coach: “I’ve never been ignored like that”",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Ολυμπιακός: «Το 2026 ήταν θρυλικό, τα καλύτερα έρχονται»",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Παίκτης του ΠΑΟΚ μέχρι το 2029 ο Γιούρτσεβεν",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσχέλια με αυξημένες αποδοχές",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο ανακατεύει άσχετο γεγονός (τη βαθμολογία και τα στατιστικά της Ligue 1) που δεν αναφέρεται καθόλου στις πηγές, και προσθέτει δικά μας σχόλια για μεταγραφές."
-   },
-   {
-    "t": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσχέλια με αυξημένες αποδοχές",
-    "why": "λείπει τίτλος/εισαγωγή/κείμενο"
-   },
-   {
-    "t": "Οι Γουόριορς θα κρεμάσουν τη φανέλα του Γκριν στην οροφή του Chase Center",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιλαμβάνει δεδομένα για τη βαθμολογία του NBA (11η θέση, 17-17) τα οποία δεν περιλαμβάνονται στις πηγές του άρθρου (πηγή to10), αλλά μόνο στα ΔΕΔΟΜΕΝΑ ΜΑΣ, κάτι που αποτελεί ανάμειξη άσχετου γεγονότος/δεδομένου με το κύριο θέμα της απόσυρσης της φανέλας."
-   }
-  ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 2,
-  "notSerious": 134,
+  "picked": 9,
+  "written": [],
+  "skipped": [],
+  "errors": [],
+  "foreignJoined": 0,
+  "notSerious": 133,
   "foreignOnly": {
-   "candidates": 4,
+   "candidates": 5,
    "kept": 0
-  },
-  "wby": {
-   "gemini-3.5-flash": 2,
-   "gemini-flash-lite-latest": 4
   },
   "mode": "write",
   "queue": 78
