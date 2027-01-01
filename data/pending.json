@@ -1,5 +1,5 @@
 {
- "at": 1798807953952,
+ "at": 1798808788796,
  "apprOk": true,
  "items": [
   {
@@ -36,67 +36,6 @@
     "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
    ],
    "at": 1798718476032
-  },
-  {
-   "id": "j70eu7",
-   "kind": "new",
-   "t": "Πλήγμα στη Ρεάλ με Κουρτουά: Εκτός για τρεις εβδομάδες μετά τον τραυματισμό στην προπόνηση",
-   "slug": "",
-   "src": [
-    "Athletiko",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/pligma-sti-real-me-koyrtoya-ektos-gia-treis-evdomades-meta-ton-traymatismo-stin-proponisi-125674",
-    "https://www.gazzetta.gr/football/la-liga/2599320/timpo-koyrtoya-apohorise-ypobastazomenos-apo-tin-proponisi-tis-real"
-   ],
-   "at": 1798722077938
-  },
-  {
-   "id": "145hziz",
-   "kind": "new",
-   "t": "To Eurocup για τη μεταγραφή Γιούρτσεβεν! (pic)",
-   "slug": "",
-   "src": [
-    "inPAOK"
-   ],
-   "urls": [
-    "https://inpaok.com/928529/to-eurocup-gia-ti-metagrafi-giourtseven-pic/"
-   ],
-   "at": 1798722077938
-  },
-  {
-   "id": "1allxn7",
-   "kind": "new",
-   "t": "Premier League: «Δεν υπήρχε πέναλτι στον Μαγκουάιρ στο Άρσεναλ-Μάντσεστερ Γιουνάιτεντ»",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "Athletiko",
-    "Sportal",
-    "inPAOK"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/premier-league/2599361/premier-league-den-ypirhe-penalti-ston-magkoyair-sto-arsenal",
-    "https://www.athletiko.gr/nea-paradochi-diaititikoy-lathoys-stin-premier-league-kanena-penalti-ston-magkoyair-sto-arsenal-gioynaitent-125668",
-    "https://www.sportal.gr/podosfairo/article/premier-league-dikaiosi-gia-tin-arsenal-den-eprepe-na-dothei-to-penalti-sti-giounaitent"
-   ],
-   "at": 1798722077938
-  },
-  {
-   "id": "1tfk7ep",
-   "kind": "new",
-   "t": "ΠΑΟΚ: Πέντε επιστροφές στην τελευταία προπόνηση!",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318577/paok-pente-epistrofes-stin-teleytaia-proponisi/",
-    "https://www.athletiko.gr/me-pente-epistrofes-i-teleytaia-proponisi-toy-paok-gia-to-2026-125676"
-   ],
-   "at": 1798722077938
   },
   {
    "id": "yk1txg",
@@ -849,7 +788,8 @@
    "src": [
     "Sportal",
     "Athletiko",
-    "Novasports"
+    "Novasports",
+    "Athletic.gr"
    ],
    "urls": [
     "https://www.sportal.gr/podosfairo/article/mme-tourkias-o-entiage-einai-eftychismenos-ston-paok-kai-thelei-na-parameinei",
@@ -965,12 +905,10 @@
    "slug": "",
    "src": [
     "Metrosport",
-    "Gazzetta",
     "Sportal"
    ],
    "urls": [
     "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869",
-    "https://www.gazzetta.gr/basketball/euroleague/2599485/mpartselona-episima-parelthon-o-sekoylits",
     "https://www.sportal.gr/basket/article/episima-parelthon-o-sekoulits-apo-ti-bartselona-pro-ton-pylon-o-gkalbiati"
    ],
    "at": 1798797692287
@@ -1047,21 +985,6 @@
    "at": 1798803912783
   },
   {
-   "id": "8jq7c1",
-   "kind": "new",
-   "t": "Κίνδυνος για την Μπαρτσελόνα να μείνει έναν χρόνο εκτός «Καμπ Νου» – Ζημιά 100 εκατ. ευρώ",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1898987/podosfairo/kindynos-gia-tin-bartselona-na-meinei-enan-chrono-ektos-kab-nou-zimia-100-ekat-evro.html",
-    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15319594/mpartselona-kindyneyei-na-xasei-oli-ti-nea-sezon-sto-kamp-nou-zimia-100-ekat-eyro/"
-   ],
-   "at": 1798803912783
-  },
-  {
    "id": "rnsvhe",
    "kind": "new",
    "t": "ΚΑΕ Άρης-Το «ευχαριστώ» και η υπόσχεση για το 2027: «Ό,τι πρέπει θα γίνει!»",
@@ -1124,13 +1047,11 @@
    "slug": "",
    "src": [
     "Athletiko",
-    "Eurohoops",
-    "BasketNews"
+    "to10"
    ],
    "urls": [
     "https://www.athletiko.gr/o-exogiinos-goyempaniama-espase-rekor-ton-spers-poy-kratoyse-gia-miso-aiona-125771",
-    "https://www.eurohoops.net/en/nba-news/2058118/nba-roundup-wemby-jokic-and-luka-end-the-year-with-wins-giannis-and-the-heat-lose-again/",
-    "https://basketnews.com/news-262237-spurs-heat-emerge-as-potential-landing-spots-for-six-time-nba-all-star.html"
+    "https://www.to10.gr/basket/nba/4532212/o-gouebaniama-espase-istoriko-rekor-ton-spers-pou-kratouse-apo-to-1980-pic/"
    ],
    "at": 1798807953952
   },
@@ -1140,14 +1061,10 @@
    "t": "Οι Γουόριορς θα κρεμάσουν τη φανέλα του Γκριν στην οροφή του Chase Center",
    "slug": "",
    "src": [
-    "to10",
-    "BasketNews",
-    "BBC Sport"
+    "to10"
    ],
    "urls": [
-    "https://www.to10.gr/basket/nba/4532071/i-gouoriors-tha-kremasoun-ti-fanela-tou-gkrin-stin-orofi-tou-chase-center/",
-    "https://basketnews.com/news-262235-kristaps-porzingis-to-sacrifice-nearly-20-million-in-wizards-buyout.html",
-    "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+    "https://www.to10.gr/basket/nba/4532071/i-gouoriors-tha-kremasoun-ti-fanela-tou-gkrin-stin-orofi-tou-chase-center/"
    ],
    "at": 1798807953952
   },
