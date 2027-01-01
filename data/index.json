@@ -1,6 +1,196 @@
 {
  "items": [
   {
+   "slug": "euroleague-i-pempti-allagi-proponiti-stin-mpartselona",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Palau_Blaugrana_05_%282013%29.jpg/1280px-Palau_Blaugrana_05_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Czeva",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Palau_Blaugrana_05_(2013).jpg",
+    "what": "Παλάου Μπλαουγκράνα"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "EuroLeague: Η 5η αλλαγή προπονητή στην [Βαθμολογία Ευρωλίγκα](/prognostika/vathmologia-euroleague)",
+   "te": "EuroLeague: The 5th coaching change in the standings",
+   "x": "Η απομάκρυνση του Αλεκσάντερ Σέκουλιτς από την τεχνική ηγεσία της Μπαρτσελόνα αποτελεί την 5η αλλαγή προπονητή στη φετινή διοργάνωση.",
+   "xe": "The dismissal of Aleksander Sekulic from the bench of Barcelona marks the 5th coaching change in this year's competition.",
+   "kw": [
+    "EuroLeague",
+    "Μπαρτσελόνα",
+    "Αλεκσάντερ Σέκουλιτς",
+    "προπονητής",
+    "Ευρωλίγκα"
+   ],
+   "lk": [
+    {
+     "n": "Βαθμολογία Ευρωλίγκα",
+     "ne": "Euroleague Standings",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/prognostika/vathmologia-euroleague"
+    },
+    {
+     "n": "EuroLeague",
+     "ne": "EuroLeague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    },
+    {
+     "n": "Ευρωλίγκα",
+     "ne": "EuroLeague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/euroleague/2599524/euroleague-oi-pente-allages-proponiton-kai-i-terastia-astatheia-poy"
+    }
+   ],
+   "srcT": [
+    "EuroLeague: Οι πέντε αλλαγές προπονητών και η τεράστια αστάθεια που παρατηρείται σε σχέση με τα προηγούμενα χρόνια"
+   ],
+   "teams": [
+    "Μπαρτσελόνα",
+    "Μπαρτσελόνα"
+   ],
+   "keys": [
+    "bk_eu",
+    "ll"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798819558000,
+   "up": 1798822873163,
+   "pr": 1,
+   "checked": 1798822873163
+  },
+  {
+   "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg/1280px-AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Demian vi",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg",
+    "what": "Γήπεδο «Αγιά Σοφιά»"
+   },
+   "sp": "fb",
+   "tag": "gen",
+   "t": "ΑΕΚ: Επιστροφή στα Σπάτα, μεταγραφές και απαιτητικός Ιανουάριος",
+   "te": "AEK: Return to Spata, transfers and demanding January",
+   "x": "Οι ποδοσφαιριστές της ΑΕΚ επιστρέφουν στις προπονήσεις στα Σπάτα, καθώς ακολουθεί το απαιτητικό πρόγραμμα του Ιανουαρίου και οι [μεταγραφές σουπερ λιγκ](/prognostika/metagrafes-super-league) για το πρωτάθλημα.",
+   "xe": "AEK players are returning to training in Spata, as the demanding January schedule and league matches approach.",
+   "kw": [
+    "ΑΕΚ",
+    "Σπάτα",
+    "πρόγραμμα Ιανουαρίου",
+    "Super League",
+    "Basket League"
+   ],
+   "lk": [
+    {
+     "n": "μεταγραφές σουπερ λιγκ",
+     "ne": "Super League transfers",
+     "h": "/prognostika/metagrafes-super-league",
+     "he": "/prognostika/metagrafes-super-league"
+    },
+    {
+     "n": "βαθμολογία σουπερ λιγκ",
+     "ne": "Super League standings",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/podosfero/superleague/4532380/adia-telos-stin-aek-i-epistrofi-stis-proponisis-i-metagrafes-ke-to-programma-tou-ianouariou-pou-krini-tous-stochous/"
+    }
+   ],
+   "srcT": [
+    "Άδεια τέλος στην ΑΕΚ: Η επιστροφή στις προπονήσεις, οι μεταγραφές και το πρόγραμμα του Ιανουαρίου που κρίνει τους στόχους"
+   ],
+   "teams": [
+    "ΑΕΚ",
+    "ΑΕΚ"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Basket League",
+   "d": 1798818337000,
+   "up": 1798822873163,
+   "pr": 1,
+   "checked": 1798822873163
+  },
+  {
+   "slug": "nadint-chifi-kaliteros-apo-paiktes-nba",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg/1280px-2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Martin2035",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg",
+    "what": ""
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Ναντίρ Χιφί: «Είμαι καλύτερος από πολλούς παίκτες του NBA»",
+   "te": "Nadir Hifi: I am better than many NBA players",
+   "x": "Ο Ναντίρ Χιφί διατηρεί ζωντανό τον στόχο του NBA, δηλώνοντας με αυτοπεποίθηση ότι είναι καλύτερος από πολλούς παίκτες της αμερικανικής λίγκας.",
+   "xe": "Nadir Hifi keeps his NBA dream alive, stating with confidence that he is better than many players in the American league.",
+   "kw": [
+    "Ναντίρ Χιφί",
+    "NBA",
+    "EuroLeague",
+    "Παρί",
+    "μπάσκετ"
+   ],
+   "lk": [
+    {
+     "n": "EuroLeague",
+     "ne": "EuroLeague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    },
+    {
+     "n": "Μπαρτσελόνα",
+     "ne": "Barcelona",
+     "h": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα",
+     "he": "/prognostika/metagrafes-euroleague#t-μπαρτσελονα"
+    }
+   ],
+   "src": [
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/den-egkataleipei-to-oneiro-toy-nba-o-chifi-eimai-kalyteros-apo-polloys-paiktes-ekei-125792"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15319889/ifi-eimai-kalyteros-apo-pollous-paiktes-tou-nba/"
+    }
+   ],
+   "srcT": [
+    "Δεν εγκαταλείπει το όνειρο του NBA ο Χιφί: «Είμαι καλύτερος από πολλούς παίκτες εκεί»",
+    "Ιφί: “Είμαι καλύτερος από πολλούς παίκτες του NBA”"
+   ],
+   "teams": [
+    "Μπαρτσελόνα",
+    "Βιλερμπάν",
+    "Μπαρτσελόνα"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw",
+    "bk_eu"
+   ],
+   "lg": "NBA",
+   "d": 1798817820000,
+   "up": 1798822873163,
+   "pr": 2,
+   "checked": 1798822873163
+  },
+  {
    "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chase_Center_-_July_2019_%287605%29.jpg/1280px-Chase_Center_-_July_2019_%287605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3833,209 +4023,7 @@
    "up": 1798549257918,
    "pr": 2,
    "checked": 1798549257918
-  },
-  {
-   "slug": "olympiakos-nea-afxisi-metoxikou-kefalaiou-2027",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal.jpg/1280px-Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "TodorBozhinov",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal.jpg",
-    "what": "Στάδιο «Γεώργιος Καραϊσκάκης»"
-   },
-   "sp": "fb",
-   "tag": "gen",
-   "t": "Ολυμπιακός: Τακτική Γενική Συνέλευση και νέα αύξηση μετοχικού κεφαλαίου",
-   "te": "New share capital increase for Olympiacos",
-   "x": "Η ΠΑΕ [Ολυμπιακός](/prognostika/super-league) συγκαλεί Τακτική Γενική Συνέλευση με κύριο θέμα τη νέα αύξηση μετοχικού κεφαλαίου, την οποία αναμένεται να καλύψει ο Βαγγέλης Μαρινάκης.",
-   "xe": "Olympiacos is proceeding with a new share capital increase, with Evangelos Marinakis expected to fully cover the amount.",
-   "kw": [
-    "Ολυμπιακός",
-    "αύξηση μετοχικού κεφαλαίου",
-    "Γενική Συνέλευση",
-    "Βαγγέλης Μαρινάκης",
-    "Super League"
-   ],
-   "lk": [
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiacos",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/olybiakos-prochora-se-nea-afxisi-metochikou-kefalaiou"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/se-ayxisi-metochikoy-kefalaioy-prochora-i-pae-olympiakos-125327"
-    }
-   ],
-   "srcT": [
-    "Ολυμπιακός: Προχωρά σε νέα αύξηση μετοχικού κεφαλαίου",
-    "Σε αύξηση μετοχικού κεφαλαίου προχωρά η ΠΑΕ Ολυμπιακός"
-   ],
-   "teams": [
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Ολυμπιακός"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798537932000,
-   "up": 1798549257918,
-   "pr": 2,
-   "checked": 1798549257918
-  },
-  {
-   "slug": "celtics-cavaliers-134-120-hezonja",
-   "sp": "bk",
-   "tag": "res",
-   "t": "Σέλτικς - Καβαλίερς 134-120: Νίκη Βοστώνης, ξανά εκτός ο Χεζόνια",
-   "te": "Celtics beat Cavaliers 134-120, Hezonja out again",
-   "x": "Οι Μπόστον Σέλτικς επικράτησαν των Κλίβελαντ Καβαλίερς με 134-120, συνεχίζοντας το νικηφόρο σερί τους, σε μία αναμέτρηση όπου ο Μάριο Χεζόνια δεν αγωνίστηκε ξανά.",
-   "xe": "The Boston Celtics defeated the Cleveland Cavaliers 134-120, extending their winning streak while Mario Hezonja remained out.",
-   "kw": [
-    "Σέλτικς",
-    "Καβαλίερς",
-    "NBA",
-    "Μάριο Χεζόνια",
-    "Βοστώνη Σέλτικς"
-   ],
-   "sc": "134-120",
-   "h": "Μπόστον Σέλτικς",
-   "a": "Κλίβελαντ Καβαλίερς",
-   "lk": [
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    },
-    {
-     "n": "Μεταγραφές Βοστώνη Σέλτικς",
-     "ne": "Boston Celtics Transfers",
-     "h": "/prognostika/metagrafes-nba#t-βοστωνη-σελτικς",
-     "he": "/prognostika/metagrafes-nba#t-βοστωνη-σελτικς"
-    },
-    {
-     "n": "Μεταγραφές Κλίβελαντ Καβαλίερς",
-     "ne": "Cleveland Cavaliers Transfers",
-     "h": "/prognostika/metagrafes-nba#t-κλιβελαντ-καβαλιερς",
-     "he": "/prognostika/metagrafes-nba#t-κλιβελαντ-καβαλιερς"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/mpasket/nba/oi-seltiks-lygisan-tous-kavaliers-ksana-ektos-o-xezonia/"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/dnp-o-chezonia-stin-itta-ton-kavaliers-apo-toys-seltiks-oi-sans-lygisan-toys-goyoriors-125302"
-    }
-   ],
-   "srcT": [
-    "Oι Σέλτικς “λύγισαν” τους Καβαλίερς, ξανά εκτός ο Χεζόνια",
-    "DNP ο Χεζόνια στην ήττα των Καβαλίερς από τους Σέλτικς - Οι Σανς «λύγισαν» τους Γουόριορς"
-   ],
-   "teams": [
-    "Βοστώνη Σέλτικς",
-    "Κλίβελαντ Καβαλίερς"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798527960000,
-   "up": 1798549257918,
-   "pr": 2,
-   "checked": 1798549257918
-  },
-  {
-   "slug": "paok-marat-titov-bate-borisov-trial",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/PAOK_-_Olympiakos_1-0_%281%29.jpg/1280px-PAOK_-_Olympiakos_1-0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "George Groutas from Idalion, Cyprus",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:PAOK_-_Olympiakos_1-0_(1).jpg",
-    "what": "Γήπεδο Τούμπας"
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Ο ΠΑΟΚ δοκιμάζει τον 17χρονο Μάρατ Τίτοφ της ΜΠΑΤΕ Μπορίσοφ",
-   "te": "PAOK brings 17-year-old Marat Titov from BATE for a 10-day trial",
-   "x": "Τον Ιανουάριο θα βρεθεί στη Θεσσαλονίκη για δεκαήμερο δοκιμαστικό ο 17χρονος Λευκορώσος μέσος Μάρατ Τίτοφ, κατόπιν πρόσκλησης των «ασπρόμαυρων».",
-   "xe": "17-year-old Marat Titov of BATE Borisov is expected to participate in a ten-day trial with PAOK in Thessaloniki in January.",
-   "kw": [
-    "ΠΑΟΚ",
-    "Μάρατ Τίτοφ",
-    "ΜΠΑΤΕ Μπορίσοφ",
-    "μεταγραφές ΠΑΟΚ",
-    "δοκιμαστικά"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές ΠΑΟΚ",
-     "ne": "PAOK Transfers",
-     "h": "/prognostika/metagrafes-super-league#t-παοκ",
-     "he": "/prognostika/metagrafes-super-league#t-παοκ"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "Βαθμολογία Super League",
-     "ne": "Super League Standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "inPAOK",
-     "u": "https://inpaok.com/928290/o-paok-fernei-sti-thesaloniki-ton-titof-tis-bate-borisof/"
-    },
-    {
-     "n": "Metrosport",
-     "u": "https://www.metrosport.gr/paok-o-istorikos-ypovivasmos-tis-mpate-mporisof-fernei-dokimi-talentoy-1338583"
-    }
-   ],
-   "srcT": [
-    "O ΠΑΟΚ φέρνει στη Θεσαλονίκη τον Τίτοφ της ΜΠΑΤΕ Μπορίσοφ",
-    "ΠΑΟΚ: Ο ιστορικός υποβιβασμός της ΜΠΑΤΕ Μπορίσοφ... φέρνει δοκιμή ταλέντου!"
-   ],
-   "teams": [
-    "ΠΑΟΚ",
-    "ΠΑΟΚ"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Basket League",
-   "d": 1798538700000,
-   "up": 1798549257918,
-   "pr": 2,
-   "checked": 1798549257918
   }
  ],
- "at": 1798821953902
+ "at": 1798822873163
 }

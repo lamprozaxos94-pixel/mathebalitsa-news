@@ -1,5 +1,5 @@
 {
- "at": 1798821953902,
+ "at": 1798822873163,
  "apprOk": true,
  "items": [
   {
@@ -1159,6 +1159,60 @@
     "https://www.ertsports.gr/mpasket/ifi-ksero-oti-eimai-pragmatika-kalyteros-apo-pollous-paiktes-tou-nba/"
    ],
    "at": 1798821582846
+  },
+  {
+   "id": "o8msgf",
+   "kind": "new",
+   "t": "«Παγώνια» για Ευρώπη!",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15316749/pagonia-gia-eyropi/",
+    "https://www.eurohoops.net/en/fiba-champions-league/2058213/chimezie-metu-named-bcl-group-phase-mvp/"
+   ],
+   "at": 1798822873163
+  },
+  {
+   "id": "1b9cun1",
+   "kind": "new",
+   "t": "Παναθηναϊκός: Το «ντόμινο» που μπορεί να προκαλέσει η μεταγραφή του Εμπεμπά! – Τα χρήματα ανά θέση",
+   "slug": "",
+   "src": [
+    "Ola Prasina 1908"
+   ],
+   "urls": [
+    "https://olaprasina1908.gr/%cf%80%ce%bf%ce%b4%cf%8c%cf%83%cf%86%ce%b1%ce%b9%cf%81%ce%bf/panathinaikos-to-ntomino-pou-borei-na-prokalesei-i-metagrafi-tou-ebeba-ta-chrimata-ana-thesi/?utm_source=rss&utm_medium=rss&utm_campaign=panathinaikos-to-ntomino-pou-borei-na-prokalesei-i-metagrafi-tou-ebeba-ta-chrimata-ana-thesi"
+   ],
+   "at": 1798822873163
+  },
+  {
+   "id": "mcouso",
+   "kind": "new",
+   "t": "Υπογράφηκε το deal για την πώληση των Λέικερς!",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319946/ypografike-to-deal-gia-tin-polisi-ton-leikers/"
+   ],
+   "at": 1798822873163
+  },
+  {
+   "id": "1fk03fs",
+   "kind": "new",
+   "t": "Παναθηναϊκός: Τι αλλάζει στα μεταγραφικά από σήμερα!",
+   "slug": "",
+   "src": [
+    "Ola Prasina 1908"
+   ],
+   "urls": [
+    "https://olaprasina1908.gr/%ce%b5%ce%be%ce%ac%cf%83%cf%84%ce%b5%cf%81%ce%bf%cf%82/panathinaikos-ti-allazei-sta-metagrafika-apo-simera/?utm_source=rss&utm_medium=rss&utm_campaign=panathinaikos-ti-allazei-sta-metagrafika-apo-simera"
+   ],
+   "at": 1798822873163
   }
  ]
 }
