@@ -1,5 +1,5 @@
 {
- "at": 1798833081154,
+ "at": 1798833698446,
  "apprOk": true,
  "items": [
   {
@@ -21,47 +21,6 @@
     "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
    ],
    "at": 1798718476032
-  },
-  {
-   "id": "12430dw",
-   "kind": "new",
-   "t": "Η επιστροφή της «καταραμένης» Λιντς – Τα «παγώνια» τρελαίνουν την Premier League",
-   "slug": "",
-   "src": [
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/i-epistrofi-tis-kataramenis-lints-ta-pagonia-trelainoun-tin-premier-league"
-   ],
-   "at": 1798747271622
-  },
-  {
-   "id": "rxse17",
-   "kind": "new",
-   "t": "ΠΑΟΚ: Η τιμωρία του αθλητικού δικαστή για ΚΑΕ, Ταϊρί, Άντερσον και Δέδα",
-   "slug": "",
-   "src": [
-    "Metrosport",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/paok-i-timoria-toy-athlitikoy-dikasti-gia-kae-tairi-anterson-kai-deda-1338850",
-    "https://www.ertsports.gr/mpasket/gbl/prostimo-ston-paok-kai-stous-tairi-anterson-kai-deda-gia-to-mats-me-ton-panathinaiko/"
-   ],
-   "at": 1798747271622
-  },
-  {
-   "id": "1wzyr8z",
-   "kind": "new",
-   "t": "Κωνσταντέλιας: Επιστροφή στη Θεσσαλονίκη με… ασπρόμαυρες συναντήσεις",
-   "slug": "",
-   "src": [
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/konstantelias-epistrofi-sti-thessaloniki-me-aspromayres-synantiseis-1338833"
-   ],
-   "at": 1798747271622
   },
   {
    "id": "11pavie",
@@ -351,11 +310,14 @@
    "slug": "",
    "src": [
     "ΕΡΤ Sports",
-    "Athletiko"
+    "Athletiko",
+    "Gazzetta",
+    "to10"
    ],
    "urls": [
     "https://www.ertsports.gr/podosfairo/premier-league/premier-league-19i-agonistiki-lints-kai-everton-kanoun-podariko-sto-2027/",
-    "https://www.athletiko.gr/lints-everton-live-01-01-27-125736"
+    "https://www.athletiko.gr/lints-everton-live-01-01-27-125736",
+    "https://www.gazzetta.gr/football/premier-league/live-lints-everton-perigrafi-01-01-2027"
    ],
    "at": 1798794070614
   },
@@ -996,11 +958,13 @@
    "t": "Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς",
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
-    "Novasports"
+    "Novasports",
+    "ESPN NBA"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319936/to-antio-tou-stiv-ker-ston-ntreimont-gkrin/"
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319936/to-antio-tou-stiv-ker-ston-ntreimont-gkrin/",
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15320135/kari-se-ntreimont-gkrin-to-no-23-ton-ouoriors-tha-einai-athanato/"
    ],
    "at": 1798826473444
   },
@@ -1151,6 +1115,90 @@
     "https://www.metrosport.gr/ifi-eimai-kalyteros-apo-polloys-paiktes-toy-nba-1338899"
    ],
    "at": 1798832887577
+  },
+  {
+   "id": "upieoz",
+   "kind": "upd",
+   "t": "Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις",
+   "slug": "real-madriti-konta-ston-tzoni-nteivis",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/euroleague/2599551/tzoni-nteibis-epibebaiose-ti-metagrafi-toy-sti-real-madritis"
+   ],
+   "at": 1798833698446
+  },
+  {
+   "id": "70yiep",
+   "kind": "new",
+   "t": "Φενέρμπαχτσε: Αποχώρησε συνεργάτης του Γιασικεβίτσιους!",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320151/fenermpaxtse-apoxorise-synergatis-tou-giasikevitsious/"
+   ],
+   "at": 1798833698446
+  },
+  {
+   "id": "1qsda8",
+   "kind": "new",
+   "t": "Ολυμπιακός: Η ουσία για τις μεταγραφές και η συνθήκη των εξτρέμ",
+   "slug": "",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/football/superleague/2598918/olympiakos-i-oysia-gia-tis-metagrafes-kai-i-synthiki-ton-extrem"
+   ],
+   "at": 1798833698446
+  },
+  {
+   "id": "ozzp1o",
+   "kind": "upd",
+   "t": "Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»",
+   "slug": "sakil-o-nil-giokis-leikers",
+   "src": [
+    "Novasports",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/",
+    "https://www.eurohoops.net/en/aba/2058193/chinese-prospect-boxin-zhao-joins-nikola-jokics-former-club-in-serbia/"
+   ],
+   "at": 1798833698446
+  },
+  {
+   "id": "1d4ozpa",
+   "kind": "new",
+   "t": "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "ESPN NBA"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/mpasket/nba/mvp-nba-paramenei-protos-o-gouempaniama-anevike-tritos-o-flagk-epese-pemptos-o-antetokounmpo/",
+    "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
+   ],
+   "at": 1798833698446
+  },
+  {
+   "id": "svbscv",
+   "kind": "new",
+   "t": "Σισκάουσκας για τον χαμένο τελικό κόντρα στον Ολυμπιακό το 2012: «Άφησέ με να παίξω και ίσως να μη χρειάζονταν οι τελευταίες βολές»",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320131/siskaouskas-gia-ton-xameno-teliko-kontra-ston-olympiako-to-2012-afise-me-na-paikso-kai-isos-na-mi-xreiazontan-oi-teleytaies-voles/",
+    "https://www.eurohoops.net/en/fiba-champions-league/2058253/joventut-sign-kaodirichi-akobundu-ehiogu-on-loan-from-zalgiris/"
+   ],
+   "at": 1798833698446
   }
  ]
 }

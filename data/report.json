@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798833698446,
+   "m": "write",
+   "w": 5,
+   "s": 9,
+   "e": 9
+  },
+  {
    "at": 1798833081154,
    "m": "write",
    "w": 0,
@@ -692,57 +699,126 @@
    "w": 6,
    "s": 7,
    "e": 9
-  },
-  {
-   "at": 1798542073686,
-   "m": "write",
-   "w": 4,
-   "s": 5,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798833081154,
+  "at": 1798833698446,
   "feeds": {
-   "to10": 20,
-   "Gazzetta": 47,
    "Metrosport": 50,
    "Athletiko": 50,
+   "Athletic.gr": 20,
    "Sportime": 50,
+   "Sportal": 20,
    "Eurohoops (en)": 20,
    "Eurohoops": 20,
+   "BasketNews": "ERR HTTP 403",
    "Sky Sports (en)": 9,
-   "BasketNews (en)": 10,
-   "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
-   "BBC Sport (en)": 68,
    "90min (en)": 90,
-   "Sportal": 20,
+   "ESPN NBA (en)": 16,
+   "RealGM (en)": 31,
+   "Gazzetta": 48,
+   "to10": 20,
+   "BBC Sport (en)": 68,
    "Novasports": 50,
-   "Enwsi": 20,
-   "Athletic.gr": 20,
-   "Ola Prasina 1908": 10,
+   "Enwsi": 0,
+   "Kingsport": "ERR HTTP 415",
    "inPAOK": 20,
-   "ΕΡΤ Sports": 35,
-   "Kingsport": 20
+   "Ola Prasina 1908": 10,
+   "ΕΡΤ Sports": 35
   },
-  "picked": 4,
-  "written": [],
-  "skipped": [],
-  "errors": [],
-  "foreignJoined": 2,
-  "notSerious": 117,
+  "picked": 9,
+  "written": [
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Φενέρμπαχτσε: Αποχώρησε συνεργάτης του Γιασικεβίτσιους!",
+    "src": "Novasports"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ολυμπιακός: Η ουσία για τις μεταγραφές και η συνθήκη των εξτρέμ",
+    "src": "Gazzetta"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "MVP NBA: Παραμένει πρώτος ο Γουεμπανιάμα, ανέβηκε τρίτος ο Φλαγκ, έπεσε πέμπτος ο Αντετοκούνμπο",
+    "src": "ΕΡΤ Sports, ESPN NBA"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Σισκάουσκας για τον χαμένο τελικό κόντρα στον Ολυμπιακό το 2012: «Άφησέ με να παίξω και ίσως να μη χρειάζονταν οι τελευταίες βολές»",
+    "src": "Novasports, Eurohoops"
+   },
+   {
+    "slug": "mvp-nba-sto-no-3-o-flag-epese-sto-no-5-o-giannis",
+    "t": "MVP NBA: Στο Νο. 3 ο Φλαγκ, έπεσε στο Νο. 5 ο Γιάννης",
+    "src": "Novasports"
+   }
+  ],
+  "skipped": [
+   {
+    "t": "Η επιστροφή της «καταραμένης» Λιντς – Τα «παγώνια» τρελαίνουν την Premier League",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "ΠΑΟΚ: Η τιμωρία του αθλητικού δικαστή για ΚΑΕ, Ταϊρί, Άντερσον και Δέδα",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Κωνσταντέλιας: Επιστροφή στη Θεσσαλονίκη με… ασπρόμαυρες συναντήσεις",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Κάρι σε Ντρέιμοντ Γκριν: «Το Νο. 23 των Ουόριορς θα είναι αθάνατο»",
+    "why": "δέθηκε με το θέμα «Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς» (+2 πηγές)"
+   },
+   {
+    "t": "Τζόνι Ντέιβις: Επιβεβαίωσε τη μεταγραφή του στη Ρεάλ Μαδρίτης",
+    "why": "δέθηκε με το θέμα «Ρεάλ Μαδρίτης: Κοντά στον Τζόνι Ντέιβις» (+1 πηγές)"
+   },
+   {
+    "t": "Σακίλ Ο’Νιλ: «Ακούω φήμες για Γιόκιτς στους Λέικερς με τον Λούκα – Θα είναι τρομακτικό»",
+    "why": "δέθηκε με το θέμα «Σακίλ Ο' Νιλ: «Ακούγεται ότι ο Γιόκιτς θα πάει στο Λος Άντζελες»» (+2 πηγές)"
+   },
+   {
+    "t": "Live: Λιντς - Έβερτον",
+    "why": "δέθηκε με το θέμα «Premier League (19η Αγωνιστική): Λιντς και Έβερτον κάνουν “ποδαρικό” στο 2027» (+2 πηγές)"
+   },
+   {
+    "t": "Ολυμπιακός: Ο Βαγγέλης Μαρινάκης προαναγγέλλει το νέο «Γεώργιος Καραϊσκάκης»",
+    "why": "ο επιμελητής διόρθωσε: Το άρθρο ανακατεύει δύο διαφορετικά θέματα (την εξαγγελία για το νέο Καραϊσκάκης και την επίσκεψη στην Τροχαία Πειραιά) με άσχετα δεδομένα μπάσκετ/ποδοσφαίρου, παραβιάζοντας τον κανόνα του ενός θέματος και προσθέτοντας πληροφορίες εκτός πηγών για το συγκεκριμένο συμβάν."
+   },
+   {
+    "t": "Ολυμπιακός: Ο Βαγγέλης Μαρινάκης προαναγγέλλει το νέο «Γεώργιος Καραϊσκάκης»",
+    "why": "λιγότερες από 2 παράγραφοι"
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
+  ],
+  "foreignJoined": 4,
+  "notSerious": 109,
   "foreignOnly": {
-   "candidates": 4,
+   "candidates": 5,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-lite-latest": 4
+  },
   "mode": "write",
-  "queue": 83
+  "queue": 84
  },
  "lastReview": {
-  "at": 1798832887577,
-  "pub": 3,
-  "upd": 1,
-  "q": 83
+  "at": 1798833698446,
+  "pub": 1,
+  "upd": 0,
+  "q": 84
  }
 }
