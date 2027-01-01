@@ -1,5 +1,5 @@
 {
- "at": 1798815445539,
+ "at": 1798815675270,
  "apprOk": true,
  "items": [
   {
@@ -780,8 +780,7 @@
    "src": [
     "Metrosport",
     "Sportal",
-    "Novasports",
-    "Gazzetta"
+    "Novasports"
    ],
    "urls": [
     "https://www.metrosport.gr/vrike-ton-anti-sekoylits-i-mpartselona-symfonia-me-gkalmpiati-mechri-to-2029-1338869",
@@ -1088,13 +1087,11 @@
    "slug": "",
    "src": [
     "Sportal",
-    "Gazzetta",
-    "BasketNews"
+    "Gazzetta"
    ],
    "urls": [
     "https://www.sportal.gr/basket/article/o-porzingkis-apochorei-apo-to-nba-afinontas-schedon-20-ekat-dolaria-stous-gouizarnts-pic",
-    "https://www.gazzetta.gr/basketball/nba/2599494/nba-harizei-peripoy-20-ekat-dolaria-stoys-goyizarnts-o-porzingkis-poios-o",
-    "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html"
+    "https://www.gazzetta.gr/basketball/nba/2599494/nba-harizei-peripoy-20-ekat-dolaria-stoys-goyizarnts-o-porzingkis-poios-o"
    ],
    "at": 1798815445539
   },
@@ -1125,6 +1122,77 @@
     "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319864/olympiakos-ta-nea-apo-to-iatriko-deltio-kai-i-epistrofi-tou-pouerta-sto-renti/"
    ],
    "at": 1798815445539
+  },
+  {
+   "id": "nk4hz6",
+   "kind": "new",
+   "t": "Η ΑΕΚ των δύο προσώπων: Το «κάστρο» της Φιλαδέλφειας και το… πρόβλημα στα εκτός έδρας (ΦΩΤΟ)",
+   "slug": "",
+   "src": [
+    "Enwsi"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1898822/aek/aek-podosfairo/i-aek-ton-dyo-prosopon-to-kastro-tis-filadelfeias-kai-to-provlima-sta-ektos-edras-foto.html"
+   ],
+   "at": 1798815675270
+  },
+  {
+   "id": "3jis0n",
+   "kind": "new",
+   "t": "Επίσημο: Νέος προπονητής της Μπαρτσελόνα ο Γκαλμπιάτι (pic)",
+   "slug": "",
+   "src": [
+    "to10"
+   ],
+   "urls": [
+    "https://www.to10.gr/basket/acb/4532329/episimo-neos-proponitis-tis-bartselona-o-gkalbiati-pic/"
+   ],
+   "at": 1798815675270
+  },
+  {
+   "id": "2283hu",
+   "kind": "new",
+   "t": "Το μήνυμα του Βαγγέλη Μαρινάκη για το 2027: «Έχουμε ακόμη πολλά να πετύχουμε με τη Νότιγχαμ Φόρεστ»",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899049/podosfairo/to-minyma-tou-vangeli-marinaki-gia-to-2027-echoume-akomi-polla-na-petychoume-me-ti-notigcham-forest.html",
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319800/notigxam-forest-to-minyma-marinaki-gia-to-2027/"
+   ],
+   "at": 1798815675270
+  },
+  {
+   "id": "vbtlyr",
+   "kind": "upd",
+   "t": "Οι Γουόριορς αποσύρουν τη φανέλα του Γκριν",
+   "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
+   "src": [
+    "Athletiko",
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/stin-koryfi-toy-chase-center-to-23-toy-ntreimont-gkrin-oi-goyoriors-tha-aposyroyn-tin-fanela-toy-125784",
+    "https://www.sportal.gr/basket/article/oi-gouoriors-timoun-ton-ntreimont-gkrin-kai-stelnoun-to-no-23-stin-aioniotita-pic"
+   ],
+   "at": 1798815675270
+  },
+  {
+   "id": "1mu6w70",
+   "kind": "new",
+   "t": "Ποτσετίνο για Μέινου «Μπορεί να γίνει ένας από τους καλύτερους στον κόσμο»",
+   "slug": "",
+   "src": [
+    "to10",
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.to10.gr/podosfero/premier-league/4532227/potsetino-gia-meinou-bori-na-gini-enas-apo-tous-kalyterous-ston-kosmo/",
+    "https://www.ertsports.gr/omades/mantsester-gioynaitent/meinou-arxizoun-na-apodidoun-oi-methodoi-tou-potsetino/"
+   ],
+   "at": 1798815675270
   }
  ]
 }
