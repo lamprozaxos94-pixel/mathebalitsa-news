@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798812904911,
+   "m": "write",
+   "w": 6,
+   "s": 7,
+   "e": 12
+  },
+  {
    "at": 1798812071977,
    "m": "write",
    "w": 5,
@@ -692,111 +699,127 @@
    "w": 4,
    "s": 7,
    "e": 0
-  },
-  {
-   "at": 1798477280059,
-   "m": "write",
-   "w": 5,
-   "s": 3,
-   "e": 3
   }
  ],
  "last": {
-  "at": 1798812071977,
+  "at": 1798812904911,
   "feeds": {
    "Gazzetta": 47,
-   "Athletic.gr": 20,
    "Metrosport": 50,
-   "to10": 20,
    "Athletiko": 50,
    "Sportal": 20,
-   "Sportime": 50,
+   "to10": 20,
    "Novasports": 50,
+   "Athletic.gr": 20,
+   "Sportime": 50,
    "Eurohoops (en)": 20,
+   "Sky Sports (en)": 11,
+   "RealGM (en)": 31,
+   "90min (en)": 90,
+   "ESPN NBA (en)": 0,
+   "Enwsi": 20,
+   "BBC Sport (en)": 77,
+   "ΕΡΤ Sports": 35,
    "Eurohoops": 20,
    "BasketNews (en)": 10,
-   "Sky Sports (en)": 11,
-   "ESPN NBA (en)": 0,
-   "RealGM (en)": 31,
-   "BBC Sport (en)": 77,
-   "Enwsi": 20,
-   "90min (en)": 90,
-   "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
    "inPAOK": 20,
    "Kingsport": 20
   },
-  "picked": 12,
+  "picked": 11,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ράζβαν Λουτσέσκου: «Έχω αλλάξει ως άνθρωπος μετά τον θάνατο του πατέρα μου – Υπέφερα φεύγοντας από τον ΠΑΟΚ»",
-    "src": "Enwsi, to10, Sportal, Metrosport, Athletiko"
+    "t": "Επίσημο: Εποχή Γκαλμπιάτι στον πάγκο της Μπαρτσελόνα",
+    "src": "Sportal, Eurohoops"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Η Μπαρτσελόνα ανακοίνωσε την πρόσληψη του Πάολο Γκαλμπιάτι",
-    "src": "Athletiko, Eurohoops, BasketNews"
+    "t": "Ποδαρικό στο 2027 με τριπλό Goal/Goal και Ενισχυμένο Παρολί στο 5.70 στη Superbet!",
+    "src": "inPAOK, Athletiko, BBC Sport"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ο Άρης εξετάζει την περίπτωση του Τόμας Σατοράνσκι",
-    "src": "to10, Athletiko"
+    "t": "Μαρινάκης: «Πιο ισχυρή από ποτέ η δέσμευση για μία ανταγωνιστική Νότιγχαμ σε Αγγλία και Ευρώπη» (pic)",
+    "src": "Sportal, Athletiko, Gazzetta"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Νίκολιτς: «Δεν είμαι συνωμοσιολόγος, αλλά έχω σοβαρές υποψίες για τις διοικητικές εξελίξεις στην Παρτίζαν»",
-    "src": "ΕΡΤ Sports, Athletiko"
+    "t": "Άρης: Με επιστροφές και ερωτηματικά η προετοιμασία για το ντέρμπι με τον Ηρακλή",
+    "src": "ΕΡΤ Sports"
    },
    {
-    "slug": "mpartselona-kindynos-montzouik-100-ekat",
-    "t": "Μπαρτσελόνα: Κίνδυνος να μείνει όλη τη σεζόν στο Μονζουίκ και ζημιά 100 εκατ. ευρώ",
-    "src": "Enwsi, Novasports"
+    "slug": "o-viktor-gouempaniama-espase-istoriko-rekor-ton-spers-apo-to-1980",
+    "t": "Ο Βίκτορ Γουεμπανιάμα έσπασε ιστορικό ρεκόρ των Σπερς από το 1980",
+    "src": "Athletiko, to10"
+   },
+   {
+    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
+    "t": "Οι Γουόριορς αποσύρουν τη φανέλα του Γκριν",
+    "src": "to10"
    }
   ],
   "skipped": [
    {
-    "t": "Χρήστος Τζόλης: Η μεγάλη άνοδος στη λίστα αξιολόγησης των θερινών μεταγραφών της Premier League",
-    "why": "δέθηκε με το θέμα «The Athletic: Οι κορυφαίες καλοκαιρινές μεταγραφές της Premier League – Πού βρίσκονται Τζολάκης και Τζόλης» (+1 πηγές)"
+    "t": "ΠΑΟΚ: Επιστροφή στις προπονήσεις με ευχάριστα νέα για τον Αλέσιο Λίσι",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Κίνδυνος για την Μπαρτσελόνα να μείνει έναν χρόνο εκτός «Καμπ Νου» – Ζημιά 100 εκατ. ευρώ",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιέχει ενότητα με στατιστικά ομάδας (La Liga, Ευρωλίγκα) που είναι άσχετα με το κύριο θέμα της ανακατασκευής του γηπέδου."
+    "t": "Mike Brown ejected for the first time as the Knicks coach: “I’ve never been ignored like that”",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Ολυμπιακός: «Το 2026 ήταν θρυλικό, τα καλύτερα έρχονται»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Παίκτης του ΠΑΟΚ μέχρι το 2029 ο Γιούρτσεβεν",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσχέλια με αυξημένες αποδοχές",
+    "why": "ο επιμελητής διόρθωσε: Το άρθρο ανακατεύει άσχετο γεγονός (τη βαθμολογία και τα στατιστικά της Ligue 1) που δεν αναφέρεται καθόλου στις πηγές, και προσθέτει δικά μας σχόλια για μεταγραφές."
+   },
+   {
+    "t": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσχέλια με αυξημένες αποδοχές",
+    "why": "λείπει τίτλος/εισαγωγή/κείμενο"
+   },
+   {
+    "t": "Οι Γουόριορς θα κρεμάσουν τη φανέλα του Γκριν στην οροφή του Chase Center",
+    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιλαμβάνει δεδομένα για τη βαθμολογία του NBA (11η θέση, 17-17) τα οποία δεν περιλαμβάνονται στις πηγές του άρθρου (πηγή to10), αλλά μόνο στα ΔΕΔΟΜΕΝΑ ΜΑΣ, κάτι που αποτελεί ανάμειξη άσχετου γεγονότος/δεδομένου με το κύριο θέμα της απόσυρσης της φανέλας."
    }
   ],
   "errors": [
    "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
    "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "github openai/gpt-4.1: 200 {}",
-   "github openai/gpt-4o: 200 {}",
-   "github openai/gpt-4.1-mini: 200 {}",
-   "επιμελητής: δεν απάντησε — ξανά στον επόμενο έλεγχο"
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
   ],
   "foreignJoined": 2,
-  "notSerious": 137,
+  "notSerious": 134,
   "foreignOnly": {
    "candidates": 4,
    "kept": 0
   },
   "wby": {
-   "gemini-flash-lite-latest": 3
+   "gemini-3.5-flash": 2,
+   "gemini-flash-lite-latest": 4
   },
   "mode": "write",
-  "queue": 80
+  "queue": 78
  },
  "lastReview": {
-  "at": 1798812071977,
-  "pub": 1,
+  "at": 1798812904911,
+  "pub": 2,
   "upd": 0,
-  "q": 80
+  "q": 78
  }
 }
