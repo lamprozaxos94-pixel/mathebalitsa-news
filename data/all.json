@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "slug": "monomaxia-giounaitent-kai-pari-gia-17chrono-stoper",
+   "t": "Μονομαχία Μάντσεστερ Γιουνάιτεντ και Παρί Σεν Ζερμέν για 17χρονο στόπερ",
+   "up": 1798839726492
+  },
+  {
+   "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
+   "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
+   "up": 1798797692287,
+   "mod": 1798839726492
+  },
+  {
+   "slug": "premier-league-neos-nomos-ergasiaka-dikaiomata-2027",
+   "t": "Premier League: Πώς ο νέος νόμος για τα εργασιακά δικαιώματα επηρεάζει τις ομάδες",
+   "up": 1798839726492
+  },
+  {
+   "slug": "kaodiritsi-akompountu-exiogkou-sti-mpalntalona-zalgiris",
+   "t": "Στην Μπανταλόνα δανεικός από τη Ζάλγκιρις ο Καοντιρίτσι Ακομπούντου-Εχιόγκου",
+   "up": 1798839726492
+  },
+  {
+   "slug": "paok-thelei-daneiko-ton-roui-silva",
+   "t": "Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα, τι ζητά η Σπόρτινγκ",
+   "up": 1798839726492
+  },
+  {
    "slug": "fenermpachtse-apochorise-synergatis-tou-giasikevitsious",
    "t": "Τέλος συνεργασίας για συνεργάτη του Γιασικεβίτσιους στη Φενέρμπαχτσε",
    "up": 1798839470159
@@ -125,11 +151,6 @@
   {
    "slug": "barcelona-galbiati-symfonia",
    "t": "Μπαρτσελόνα: Επέλεξε τον Γκαλμπάτι – Σε τροχιά συμφωνίας",
-   "up": 1798797692287
-  },
-  {
-   "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
-   "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
    "up": 1798797692287
   },
   {
@@ -595,5 +616,5 @@
    "up": 1798290715898
   }
  ],
- "at": 1798839591248
+ "at": 1798839726492
 }

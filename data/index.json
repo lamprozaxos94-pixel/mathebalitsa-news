@@ -1,6 +1,350 @@
 {
  "items": [
   {
+   "slug": "monomaxia-giounaitent-kai-pari-gia-17chrono-stoper",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Parc_des_Princes_depuis_le_parcage_visiteurs_04.jpg/1280px-Parc_des_Princes_depuis_le_parcage_visiteurs_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Zakarie Faibis",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Parc_des_Princes_depuis_le_parcage_visiteurs_04.jpg",
+    "what": "Παρκ ντε Πρενς"
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Μονομαχία Μάντσεστερ Γιουνάιτεντ και Παρί Σεν Ζερμέν για 17χρονο στόπερ",
+   "te": "Manchester United and PSG battle for 17-year-old central defender",
+   "x": "Σύμφωνα με δημοσίευμα, η Μάντσεστερ Γιουνάιτεντ και η [Παρί Σεν Ζερμέν](/prognostika/metagrafes-ligue-1#t-παρι-σεν-ζερμεν) διεκδικούν τον 17χρονο κεντρικό αμυντικό, Μοχάμεντ Σίλα.",
+   "xe": "According to reports, Manchester United and PSG are competing for 17-year-old central defender Mohamed Silla.",
+   "kw": [
+    "Μοχάμεντ Σίλα",
+    "Μάντσεστερ Γιουνάιτεντ",
+    "Παρί Σεν Ζερμέν",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "Παρί Σεν Ζερμέν",
+     "ne": "Paris Saint-Germain",
+     "h": "/prognostika/metagrafes-ligue-1#t-παρι-σεν-ζερμεν",
+     "he": "/prognostika/metagrafes-ligue-1#t-παρι-σεν-ζερμεν"
+    },
+    {
+     "n": "Μάντσεστερ Γιουνάιτεντ",
+     "ne": "Manchester United",
+     "h": "/prognostika/metagrafes-premier-league#t-μαντσεστερ-γιουναιτεντ",
+     "he": "/prognostika/metagrafes-premier-league#t-μαντσεστερ-γιουναιτεντ"
+    }
+   ],
+   "src": [
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320199/monomaxia-giounaitent-kai-pari-gia-17xrono-stoper/"
+    }
+   ],
+   "srcT": [
+    "«Μονομαχία» Γιουνάιτεντ και Παρί για 17χρονο στόπερ"
+   ],
+   "teams": [
+    "Παρί Σεν Ζερμέν",
+    "Μάντσεστερ Γιουνάιτεντ"
+   ],
+   "keys": [
+    "l1",
+    "pl"
+   ],
+   "lg": "Ligue 1",
+   "d": 1798833986000,
+   "up": 1798839726492,
+   "pr": 1,
+   "checked": 1798839726492
+  },
+  {
+   "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/1280px-Stadio_Maradona_Serie_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Gaetano Capaldo",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_Serie_A.jpg",
+    "what": "Στάντιο Σαν Πάολο"
+   },
+   "sp": "fb",
+   "tag": "con",
+   "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
+   "te": "Andre Luiz signs for Napoli: Olympiacos interest",
+   "x": "Ο 20χρονος Αντρέ Λουίζ υπέγραψε στη Νάπολι, με το κόστος της συμφωνίας να φτάνει περίπου στα 10 εκατομμύρια ευρώ, όπως επιβεβαίωσε ο σύλλογος.",
+   "xe": "Andre Luiz signs for Napoli amidst interest from Olympiacos.",
+   "kw": [
+    "Αντρέ Λουίζ",
+    "Νάπολι",
+    "Ολυμπιακός",
+    "Κορίνθιανς",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "μεταγραφές Serie A",
+     "ne": "Serie A transfers",
+     "h": "/prognostika/metagrafes-serie-a",
+     "he": "/prognostika/metagrafes-serie-a"
+    },
+    {
+     "n": "Βαθμολογία Brasileirão",
+     "ne": "Brasileirao standings",
+     "h": "/prognostika/vathmologia-brasileirao",
+     "he": "/prognostika/vathmologia-brasileirao"
+    },
+    {
+     "n": "Βαθμολογία Serie A",
+     "ne": "Serie A standings",
+     "h": "/prognostika/vathmologia-serie-a",
+     "he": "/prognostika/vathmologia-serie-a"
+    }
+   ],
+   "src": [
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/podosfairo/serie-a/ypegrapse-sti-napoli-o-20xronos-antre-louiz/"
+    },
+    {
+     "n": "Athletic.gr",
+     "u": "https://www.athletic.gr/europe-football/1072062-upegrapse-sti-napoli-o-20chronos-antre-louiz/"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/football/superleague/2599560/olympiakos-prospathise-me-ti-notigham-gia-ton-antre-loyiz"
+    },
+    {
+     "n": "Sportime",
+     "u": "https://sportime.gr/podosfairo/olimpiakos-i-protasi-gia-ton-antre-louiz-ke-i-napoli"
+    }
+   ],
+   "srcT": [
+    "Υπέγραψε στη Νάπολι ο 20χρονος Αντρέ Λουίζ",
+    "Ολυμπιακός: «Προσπάθησε με τη Νότιγχαμ για τον Αντρέ Λουίζ»",
+    "Ολυμπιακός: Η πρόταση για τον Αντρέ Λουίζ και η Νάπολι"
+   ],
+   "teams": [
+    "Κορίνθιανς",
+    "Νάπολι"
+   ],
+   "keys": [
+    "br",
+    "sa"
+   ],
+   "lg": "Brasileirão",
+   "d": 1798837702000,
+   "up": 1798797692287,
+   "mod": 1798839726492,
+   "pr": 4,
+   "checked": 1798839726492
+  },
+  {
+   "slug": "premier-league-neos-nomos-ergasiaka-dikaiomata-2027",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Municipal_stadium_of_Kaminades_Karditsa.jpg/1280px-Municipal_stadium_of_Kaminades_Karditsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Znickos",
+    "lic": "CC0",
+    "src": "https://commons.wikimedia.org/wiki/File:Municipal_stadium_of_Kaminades_Karditsa.jpg",
+    "what": ""
+   },
+   "sp": "fb",
+   "tag": "gen",
+   "t": "Premier League: Πώς ο νέος νόμος για τα εργασιακά δικαιώματα επηρεάζει τις ομάδες",
+   "te": "Premier League: How the new Employment Rights Law affects clubs",
+   "x": "Από την 1η Ιανουαρίου 2027 τέθηκε σε εφαρμογή ο νέος νόμος για τα εργασιακά δικαιώματα, επηρεάζοντας άμεσα την [Premier League](/prognostika/premier-league).",
+   "xe": "As of January 1, 2027, the new Employment Rights Law came into effect, directly impacting the Premier League.",
+   "kw": [
+    "Premier League",
+    "εργασιακά δικαιώματα",
+    "νόμος",
+    "προπονητές"
+   ],
+   "lk": [
+    {
+     "n": "Premier League",
+     "ne": "Premier League",
+     "h": "/prognostika/premier-league",
+     "he": "/prognostika/premier-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899113/podosfairo/pos-o-neos-nomos-gia-ta-ergasiaka-dikaiomata-epireazei-tin-premier-league.html"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/pos-o-neos-nomos-gia-ta-ergasiaka-dikaiomata-epireazei-tin-premier-league-apo-tin-proti-mera-toy-2027-125809"
+    }
+   ],
+   "srcT": [
+    "Πώς ο νέος Νόμος για τα Εργασιακά Δικαιώματα επηρεάζει την Premier League",
+    "Πώς ο νέος Νόμος για τα Εργασιακά Δικαιώματα επηρεάζει την Premier League από την πρώτη μέρα του 2027"
+   ],
+   "teams": [],
+   "keys": [
+    "pl"
+   ],
+   "lg": "Premier League",
+   "d": 1798837253000,
+   "up": 1798839726492,
+   "pr": 2,
+   "checked": 1798839726492
+  },
+  {
+   "slug": "kaodiritsi-akompountu-exiogkou-sti-mpalntalona-zalgiris",
+   "sp": "bk",
+   "tag": "con",
+   "t": "Στην Μπανταλόνα δανεικός από τη Ζάλγκιρις ο Καοντιρίτσι Ακομπούντου-Εχιόγκου",
+   "te": "Kaodirichi Akobundu-Etchiogu loaned to Badalona from Zalgiris",
+   "x": "Στη [μεταγραφή](/prognostika/metagrafes-euroleague) του Καοντιρίτσι Ακομπούντου-Εχιόγκου στην Μπανταλόνα με τη μορφή δανεισμού μέχρι το φινάλε της σεζόν προχώρησε η Ζάλγκιρις.",
+   "xe": "Zalgiris loaned Kaodirichi Akobundu-Etchiogu to Badalona until the end of the season.",
+   "kw": [
+    "Καοντιρίτσι Ακομπούντου-Εχιόγκου",
+    "Ζάλγκιρις",
+    "Μπανταλόνα",
+    "Ευρωλίγκα",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "μεταγραφή",
+     "ne": "transfer",
+     "h": "/prognostika/metagrafes-euroleague",
+     "he": "/prognostika/metagrafes-euroleague"
+    },
+    {
+     "n": "Ζάλγκιρις",
+     "ne": "Zalgiris",
+     "h": "/prognostika/metagrafes-euroleague#t-ζαλγκιρις",
+     "he": "/prognostika/metagrafes-euroleague#t-ζαλγκιρις"
+    },
+    {
+     "n": "Ευρωλίγκα",
+     "ne": "Euroleague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/basket/article/apo-ti-zalgkiris-stin-bantalona-o-kaontiritsi"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/euroleague/2599562/zalgkiris-daneikos-stin-mpantalona-o-akompoyntoy-ehiogkoy"
+    },
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/mpasket/basketball-champions-league/apo-ti-zalgkiris-stin-mpantalona-o-akompountou-exiogkou/"
+    }
+   ],
+   "srcT": [
+    "Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι",
+    "Ζάλγκιρις: Δανεικός στην Μπανταλόνα ο Ακομπούντου-Εχιόγκου",
+    "Από τη Ζάλγκιρις στην Μπανταλόνα ο Ακομπούντου-Εχιόγκου"
+   ],
+   "teams": [
+    "Ζαλγκίρις"
+   ],
+   "keys": [
+    "bk_eu"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798838614000,
+   "up": 1798839726492,
+   "pr": 3,
+   "checked": 1798839726492
+  },
+  {
+   "slug": "paok-thelei-daneiko-ton-roui-silva",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paok_fans%2C_Toumba.JPG/1280px-Paok_fans%2C_Toumba.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Knop92",
+    "lic": "Public domain",
+    "src": "https://commons.wikimedia.org/wiki/File:Paok_fans,_Toumba.JPG",
+    "what": "Γήπεδο Τούμπας"
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα, τι ζητά η Σπόρτινγκ",
+   "te": "PAOK wants Rui Silva on loan, Sporting's demands",
+   "x": "Σύμφωνα με τα πορτογαλικά Μέσα και δημοσιεύματα της «A Bola», ο [ΠΑΟΚ](/prognostika/metagrafes-super-league#t-παοκ) εξετάζει την απόκτηση του Ρουί Σίλβα με τη μορφή δανεισμού και υποχρεωτική οψιόν αγοράς.",
+   "xe": "According to Portuguese media reports, PAOK is considering acquiring Rui Silva on loan with a mandatory purchase option.",
+   "kw": [
+    "ΠΑΟΚ",
+    "Ρουί Σίλβα",
+    "Σπόρτινγκ Λισαβόνας",
+    "δανεισμός",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "ΠΑΟΚ",
+     "ne": "PAOK",
+     "h": "/prognostika/metagrafes-super-league#t-παοκ",
+     "he": "/prognostika/metagrafes-super-league#t-παοκ"
+    },
+    {
+     "n": "Σπόρτινγκ Λισαβόνας",
+     "ne": "Sporting Lisbon",
+     "h": "/prognostika/metagrafes-primeira-liga#t-σπορτινγκ-λισαβονας",
+     "he": "/prognostika/metagrafes-primeira-liga#t-σπορτινγκ-λισαβονας"
+    },
+    {
+     "n": "Σούπερ Λίγκα",
+     "ne": "Super League",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/o-paok-thelei-daneiko-ton-royi-silva-125816"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/football/superleague/2599557/paok-thelei-daneiko-ton-royi-silba-polisi-zita-i-sportingk"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320319/protasi-tou-paok-gia-roui-silva-ta-thelo-tis-sportingk-lisavonas/"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899117/podosfairo/thelei-daneiko-ton-roui-silva-o-paok.html"
+    },
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/podosfero/superleague/4532746/paok-theli-ton-roui-silva-alla-i-sportingk-echi-diaforetikes-apetisis/"
+    }
+   ],
+   "srcT": [
+    "«Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα»",
+    "ΠΑΟΚ: «Θέλει δανεικό τον Ρούι Σίλβα, πώληση ζητά η Σπόρτινγκ»",
+    "Πρόταση του ΠΑΟΚ για Ρουί Σίλβα – Τα «θέλω» της Σπόρτινγκ Λισαβόνας!",
+    "«Θέλει δανεικό τον Ρουί Σίλβα o ΠΑΟΚ»",
+    "ΠΑΟΚ: Θέλει τον Ρουί Σίλβα, αλλά η Σπόρτινγκ έχει διαφορετικές απαιτήσεις"
+   ],
+   "teams": [
+    "ΠΑΟΚ",
+    "ΠΑΟΚ",
+    "Σπόρτινγκ Λισαβόνας"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl",
+    "br"
+   ],
+   "lg": "Basket League",
+   "d": 1798839252000,
+   "up": 1798839726492,
+   "pr": 5,
+   "checked": 1798839726492
+  },
+  {
    "slug": "fenermpachtse-apochorise-synergatis-tou-giasikevitsious",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%C3%9Clker_Sports_Arena-_Fenerbah%C3%A7e_vs._Armani_Milano.jpg/1280px-%C3%9Clker_Sports_Arena-_Fenerbah%C3%A7e_vs._Armani_Milano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1556,71 +1900,6 @@
    ],
    "lg": "Ευρωλίγκα",
    "d": 1798793700000,
-   "up": 1798797692287,
-   "pr": 1,
-   "checked": 1798797692287
-  },
-  {
-   "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/1280px-Stadio_Maradona_Serie_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Gaetano Capaldo",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_Serie_A.jpg",
-    "what": "Στάντιο Σαν Πάολο"
-   },
-   "sp": "fb",
-   "tag": "con",
-   "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
-   "te": "Andre Luiz signed for Napoli: Cost and transfer details",
-   "x": "Ο 20χρονος Αντρέ Λουίζ υπέγραψε στη Νάπολι, με το κόστος της συμφωνίας να φτάνει περίπου στα 10 εκατομμύρια ευρώ, όπως επιβεβαίωσε ο σύλλογος.",
-   "xe": "20-year-old Andre Luiz has signed for Napoli, with the deal costing around 10 million euros, as the club confirmed.",
-   "kw": [
-    "Αντρέ Λουίζ",
-    "Νάπολι",
-    "Κορίνθιανς",
-    "μεταγραφή",
-    "Serie A"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές Serie A",
-     "ne": "Serie A Transfers",
-     "h": "/prognostika/metagrafes-serie-a",
-     "he": "/prognostika/metagrafes-serie-a"
-    },
-    {
-     "n": "Βαθμολογία Brasileirao",
-     "ne": "Brasileirao Standings",
-     "h": "/prognostika/vathmologia-brasileirao",
-     "he": "/prognostika/vathmologia-brasileirao"
-    },
-    {
-     "n": "Βαθμολογία Serie A",
-     "ne": "Serie A Standings",
-     "h": "/prognostika/vathmologia-serie-a",
-     "he": "/prognostika/vathmologia-serie-a"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/podosfairo/serie-a/ypegrapse-sti-napoli-o-20xronos-antre-louiz/"
-    }
-   ],
-   "srcT": [
-    "Υπέγραψε στη Νάπολι ο 20χρονος Αντρέ Λουίζ"
-   ],
-   "teams": [
-    "Κορίνθιανς",
-    "Νάπολι"
-   ],
-   "keys": [
-    "br",
-    "sa"
-   ],
-   "lg": "Brasileirão",
-   "d": 1798768980000,
    "up": 1798797692287,
    "pr": 1,
    "checked": 1798797692287
@@ -3746,276 +4025,7 @@
    "up": 1798621275754,
    "pr": 1,
    "checked": 1798621275754
-  },
-  {
-   "slug": "charlotte-hornets-orlando-magic-live-30-12-2026",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AmwayCenter01082010.JPG/1280px-AmwayCenter01082010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "350z33",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:AmwayCenter01082010.JPG",
-    "what": "Kia Center"
-   },
-   "sp": "bk",
-   "tag": "gen",
-   "t": "Σάρλοτ Χόρνετς - Ορλάντο Μάτζικ Live 30-12-2026",
-   "te": "Charlotte Hornets - Orlando Magic Live 30-12-2026",
-   "x": "Οι Σάρλοτ Χόρνετς υποδέχονται τους Ορλάντο Μάτζικ στις 30 Δεκεμβρίου 2026 για το NBA.",
-   "xe": "The Charlotte Hornets host the Orlando Magic on December 30, 2026, for the NBA.",
-   "kw": [
-    "Σάρλοτ Χόρνετς",
-    "Ορλάντο Μάτζικ",
-    "NBA",
-    "live αγώνας"
-   ],
-   "lk": [
-    {
-     "n": "Σάρλοτ Χόρνετς",
-     "ne": "Charlotte Hornets",
-     "h": "/prognostika/metagrafes-nba#t-σαρλοτ-χορνετς",
-     "he": "/prognostika/metagrafes-nba#t-σαρλοτ-χορνετς"
-    },
-    {
-     "n": "Ορλάντο Μάτζικ",
-     "ne": "Orlando Magic",
-     "h": "/prognostika/metagrafes-nba#t-ορλαντο-ματζικ",
-     "he": "/prognostika/metagrafes-nba#t-ορλαντο-ματζικ"
-    },
-    {
-     "n": "NBA",
-     "ne": "NBA",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/nba/live-sarlot-chornets-orlanto-matzik-perigrafi-30-12-2026"
-    }
-   ],
-   "srcT": [
-    "Σάρλοτ Χόρνετς - Ορλάντο Μάτζικ Live 30-12-2026 | NBA"
-   ],
-   "teams": [
-    "Σαρλότ Χόρνετς",
-    "Ορλάντο Μάτζικ"
-   ],
-   "keys": [
-    "bk_nbae"
-   ],
-   "lg": "NBA",
-   "d": 1798588200000,
-   "up": 1798617672927,
-   "pr": 1,
-   "checked": 1798617672927
-  },
-  {
-   "slug": "wembanyama-amfivolos-spurs-grizzlies-travmama-2026",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg/1280px-2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Martin2035",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:2017_European_Women_Basketball_Championship_EuroBasket_Prague_O2_Arena_%E2%80%93_final_ceremony.jpg",
-    "what": ""
-   },
-   "sp": "bk",
-   "tag": "inj",
-   "t": "Σαν Αντόνιο Σπερς: Αμφίβολος ο Γουεμπανιάμα για το παιχνίδι με τους Μέμφις Γκριζλής",
-   "te": "San Antonio Spurs: Victor Wembanyama questionable against Memphis Grizzlies",
-   "x": "Ο Βίκτορ Γουεμπανιάμα παραμένει αμφίβολος για την εκτός έδρας αναμέτρηση των Σαν Αντόνιο Σπερς απέναντι στους Μέμφις Γκριζλής.",
-   "xe": "Victor Wembanyama remains questionable for the San Antonio Spurs' away game against the Memphis Grizzlies.",
-   "kw": [
-    "Βίκτορ Γουεμπανιάμα",
-    "Σαν Αντόνιο Σπερς",
-    "Μέμφις Γκριζλής",
-    "NBA",
-    "τραυματισμός"
-   ],
-   "lk": [
-    {
-     "n": "Προγνωστικά NBA",
-     "ne": "NBA Predictions",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    },
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "BasketNews",
-     "u": "https://basketnews.com/news-262039-victor-wembanyama-latest-ankle-injury-update-announced-by-spurs.html"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/vradia-na-xechasei-o-greek-freak-i-statistiki-toy-gianni-kontra-stoys-maveriks-125462"
-    }
-   ],
-   "srcT": [
-    "Βραδιά να... ξεχάσει ο «Greek Freak»: Η στατιστική του Γιάννη κόντρα στους Μάβερικς"
-   ],
-   "teams": [],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798612440000,
-   "up": 1798527673432,
-   "mod": 1798617672927,
-   "pr": 2,
-   "checked": 1798617672927
-  },
-  {
-   "slug": "goustavo-pouerta-notingxam-forest-olympiakos-daneikos",
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Συμφωνία για Πουέρτα με Νότιγχαμ Φόρεστ – Παραμένει στον Ολυμπιακό",
-   "te": "Nottingham Forest agreement for Puerta – Colombia midfielder stays at Olympiacos on loan",
-   "x": "Σύμφωνα με δημοσιεύματα, ο Γκουστάβο Πουέρτα αναμένεται να υπογράψει στη Νότιγχαμ Φόρεστ στις αρχές Ιανουαρίου, παραμένοντας ωστόσο στον Ολυμπιακό ως δανεικός μέχρι το τέλος της σεζόν.",
-   "xe": "According to reports, Gustavo Puerta is expected to sign for Nottingham Forest in early January while remaining at Olympiacos on loan until the end of the season.",
-   "kw": [
-    "Γκουστάβο Πουέρτα",
-    "Νότιγχαμ Φόρεστ",
-    "Ολυμπιακός",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές Νότιγχαμ Φόρεστ",
-     "ne": "Nottingham Forest Transfers",
-     "h": "/prognostika/metagrafes-premier-league#t-νοτιγχαμ-φορεστ",
-     "he": "/prognostika/metagrafes-premier-league#t-νοτιγχαμ-φορεστ"
-    },
-    {
-     "n": "Προγνωστικά Premier League",
-     "ne": "Premier League Predictions",
-     "h": "/prognostika/premier-league",
-     "he": "/prognostika/premier-league"
-    },
-    {
-     "n": "Προγνωστικά La Liga",
-     "ne": "La Liga Predictions",
-     "h": "/prognostika/la-liga",
-     "he": "/prognostika/la-liga"
-    }
-   ],
-   "src": [
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/ypografei-sti-notigcham-ton-ianoyario-o-poyerta-kai-paramenei-daneikos-ston-olympiako-125455"
-    },
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15315713/sti-notigxam-forest-o-pouerta-me-ritra-80-ekat-eyro-menei-daneikos-ston-olympiako/"
-    }
-   ],
-   "srcT": [
-    "«Υπογράφει στη Νότιγχαμ τον Ιανουάριο ο Πουέρτα και παραμένει δανεικός στον Ολυμπιακό»",
-    "«Στη Νότιγχαμ Φόρεστ ο Πουέρτα με ρήτρα 80 εκατ. ευρώ – Μένει δανεικός στον Ολυμπιακό»"
-   ],
-   "teams": [
-    "Νότιγχαμ Φόρεστ",
-    "Λεβερκούζεν",
-    "Ράσινγκ Σανταντέρ"
-   ],
-   "keys": [
-    "pl",
-    "bl",
-    "ll"
-   ],
-   "lg": "Premier League",
-   "d": 1798610040000,
-   "up": 1798617672927,
-   "pr": 2,
-   "checked": 1798617672927
-  },
-  {
-   "slug": "sebastian-mendez-neos-proponitis-ston-irakli",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/AEK_fans_during_the_last_league_winning_match_in_Agia_Sophia_Stadium.jpg/1280px-AEK_fans_during_the_last_league_winning_match_in_Agia_Sophia_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Demian vi",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:AEK_fans_during_the_last_league_winning_match_in_Agia_Sophia_Stadium.jpg",
-    "what": ""
-   },
-   "sp": "fb",
-   "tag": "gen",
-   "t": "Νέος προπονητής στον Ηρακλή ο Σεμπάστιαν Μέντες",
-   "te": "Sebastian Mendes is the new coach of Iraklis",
-   "x": "Ο Ηρακλής βρήκε τον νέο προπονητή του στο πρόσωπο του Σεμπάστιαν Μέντες, μετά τη λύση της συνεργασίας με τον Βάλτερ Ματσάρι.",
-   "xe": "Iraklis has found its new coach in Sebastian Mendes, following the end of cooperation with Walter Mazzarri.",
-   "kw": [
-    "Ηρακλής",
-    "Σεμπάστιαν Μέντες",
-    "προπονητής",
-    "Super League"
-   ],
-   "lk": [
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "βαθμολογία Super League",
-     "ne": "Super League standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/super-league/o-sempastian-mentes-neos-proponitis-ston-irakli/"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/stin-ellada-gia-ton-irakli-o-mentes-symfona-me-tous-argentinous"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2598715/sempastian-mentes-o-marantona-o-mpielsa-kai-i-diamahi-me-ton-falkao"
-    },
-    {
-     "n": "Metrosport",
-     "u": "https://www.metrosport.gr/iraklis-sempastian-mentez-o-gallego-to-dexi-cheri-toy-marantona-kai-i-thysia-gia-ti-velez-1338520"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/analamvanei-ton-irakli-o-mentes-apomenoyn-mono-ta-typika-gia-tin-anakoinosi-tis-symfonias-125436"
-    }
-   ],
-   "srcT": [
-    "Ο Σεμπάστιαν Μέντες νέος προπονητής στον Ηρακλή",
-    "Στην Ελλάδα για τον Ηρακλή ο Μέντες σύμφωνα με τους Αργεντινούς",
-    "Σεμπάστιαν Μέντες: Ο Μαραντόνα, ο Μπιέλσα και η διαμάχη με τον Φαλκάο",
-    "Ηρακλής-Σεμπαστιάν Μέντεζ: Ο «Gallego», το δεξί χέρι του Μαραντόνα και η «θυσία» για τη Βέλεζ",
-    "Αναλαμβάνει τον Ηρακλή ο Μέντες - Απομένουν μόνο τα τυπικά για την ανακοίνωση της συμφωνίας"
-   ],
-   "teams": [
-    "Ατλάντα Χοκς",
-    "Ηρακλής",
-    "Ηρακλής"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "NBA",
-   "d": 1798578060000,
-   "up": 1798483845601,
-   "mod": 1798617672927,
-   "pr": 5,
-   "checked": 1798617672927
   }
  ],
- "at": 1798839591248
+ "at": 1798839726492
 }
