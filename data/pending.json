@@ -1,5 +1,5 @@
 {
- "at": 1798797692287,
+ "at": 1798801286412,
  "apprOk": true,
  "items": [
   {
@@ -29,73 +29,6 @@
     "https://www.sportal.gr/basket/article/episimo-to-megalo-trade-sto-nba-stous-gouoriors-o-antoni-nteivis-stous-gouizarnts-o-ntreimont-gkrin"
    ],
    "at": 1798696874943
-  },
-  {
-   "id": "1xromor",
-   "kind": "new",
-   "t": "Αλλαγή στο πρόγραμμα του Superbet Κυπέλλου Ελλάδας",
-   "slug": "",
-   "src": [
-    "Athletiko",
-    "Enwsi",
-    "Athletic.gr",
-    "Sportal",
-    "Metrosport",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/allagi-oras-sto-aek-aris-gia-to-superbet-kypello-elladas-125661",
-    "https://www.enwsi.gr/1898884/aek/aek-podosfairo/allagi-oras-ston-proimiteliko-kypellou-tis-aek-me-ton-ari-sti-nea-filadelfeia.html",
-    "https://www.athletic.gr/kupello-ellados/1071920-allagi-sto-programma-ton-proimitelikon-tou-kupellou-elladas-nea-ora-sto-aek/"
-   ],
-   "at": 1798714880131
-  },
-  {
-   "id": "d1rdef",
-   "kind": "new",
-   "t": "Μπαρτσελόνα: Ιτούδης και Σφαιρόπουλος στη λίστα για τον πάγκο των «μπλαουγκράνα»",
-   "slug": "",
-   "src": [
-    "Metrosport",
-    "Novasports",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/mpartselona-itoydis-kai-sfairopoylos-sti-lista-gia-ton-pagko-ton-mplaoygkrana-1338796",
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15318472/sto-stoxastro-tis-mpartselona-oi-itoudis-kai-sfairopoulos/",
-    "https://www.athletiko.gr/itoydis-kai-sfairopoylos-sto-proskinio-gia-ton-pagko-tis-mpartselona-125650"
-   ],
-   "at": 1798714880131
-  },
-  {
-   "id": "1olicjx",
-   "kind": "new",
-   "t": "Παρελθόν από τον Αθηναϊκό η Μακόλεϊ",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague-women/article/15318467/parelthon-apo-ton-athinaiko-i-makolei/",
-    "https://www.sportal.gr/basket/article/telos-apo-ton-athinaiko-qualco-i-viktoria-makolei"
-   ],
-   "at": 1798714880131
-  },
-  {
-   "id": "bx64lz",
-   "kind": "new",
-   "t": "Σισκάουσκας: «Δεν ήθελα να φύγω από τον Παναθηναϊκό»",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports",
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/mpasket/siskaouskas-den-ithela-na-fygo-apo-ton-panathinaiko/",
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15318428/siskaouskas-den-ithela-na-fygo-apo-ton-panathinaiko-imastan-mia-grothia/"
-   ],
-   "at": 1798714880131
   },
   {
    "id": "1d8dr9e",
@@ -522,11 +455,14 @@
    "slug": "",
    "src": [
     "to10",
-    "Sportime"
+    "Sportime",
+    "Sportal",
+    "ΕΡΤ Sports"
    ],
    "urls": [
     "https://www.to10.gr/basket/euroleague/4531783/entzai-ekana-ti-sosti-epilogi-me-ton-olybiako-den-agchonese-dipla-se-fournie-ke-vezenkof-i-opadi-ine-treli/",
-    "https://sportime.gr/olimpiakos/olimpiakos-chorai-o-entzai-dipla-ston-vezenkof"
+    "https://sportime.gr/olimpiakos/olimpiakos-chorai-o-entzai-dipla-ston-vezenkof",
+    "https://www.sportal.gr/basket/article/entzai-otan-ypegrapsa-ston-olybiako-elegan-poios-einai-aftos-ypirche-endiaferon-prin-ananeoso"
    ],
    "at": 1798739357812
   },
@@ -991,11 +927,14 @@
    "slug": "",
    "src": [
     "Sportal",
-    "Athletiko"
+    "Athletiko",
+    "Novasports",
+    "Gazzetta"
    ],
    "urls": [
     "https://www.sportal.gr/podosfairo/article/mme-tourkias-o-entiage-einai-eftychismenos-ston-paok-kai-thelei-na-parameinei",
-    "https://www.athletiko.gr/toyrkoi-gia-entiage-einai-eytychismenos-ston-paok-kai-thelei-na-meinei-125746"
+    "https://www.athletiko.gr/toyrkoi-gia-entiage-einai-eytychismenos-ston-paok-kai-thelei-na-meinei-125746",
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319649/eytyxismenos-ston-paok-o-entiage-thelei-na-meinei-stin-toumpa/"
    ],
    "at": 1798794070614
   },
@@ -1092,12 +1031,10 @@
    "t": "Μπάγερν Μονάχου: Η ιστορία της τέταρτης θέσης",
    "slug": "",
    "src": [
-    "Novasports",
-    "BBC Sport"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/category/the-experts/article/15313688/mpagern-monaxou-i-istoria-tis-tetartis-thesis/",
-    "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss"
+    "https://www.novasports.gr/category/the-experts/article/15313688/mpagern-monaxou-i-istoria-tis-tetartis-thesis/"
    ],
    "at": 1798797692287
   },
@@ -1123,9 +1060,69 @@
     "Sportime"
    ],
    "urls": [
-    "https://sportime.gr/olimpiakos/olimpiakos-bagern-17-vezenkof-16-sto-pio-trelo-dekalepto-tou-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+    "https://sportime.gr/olimpiakos/olimpiakos-bagern-17-vezenkof-16-sto-pio-trelo-dekalepto-tou-2026"
    ],
    "at": 1798797692287
+  },
+  {
+   "id": "5ud4d5",
+   "kind": "new",
+   "t": "Χαμός στη Χάποελ: Οι αποδοκιμασίες που έκαναν έξαλλο τον Γιανάι και η απειλή μήνυσης (pic)",
+   "slug": "",
+   "src": [
+    "Sportal",
+    "Metrosport"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/chamos-sti-chapoel-oi-apodokimasies-pou-ekanan-exallo-ton-gianai-kai-i-apeili-minysis-pic",
+    "https://www.metrosport.gr/chamos-sto-israil-o-gianai-apeilei-me-minyseis-tin-podosfairiki-omada-tis-chapoel-tel-aviv-1338871"
+   ],
+   "at": 1798801286412
+  },
+  {
+   "id": "1dsre4a",
+   "kind": "new",
+   "t": "ΠΑΟΚ: Καλή χρονιά σε κάθε γλώσσα από τους παίκτες του Δικεφάλου",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/football/superleague/2599469/paok-kali-hronia-se-kathe-glossa-apo-toys-paiktes-toy-dikefaloy",
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319582/aek-kali-xronia-me-orama/"
+   ],
+   "at": 1798801286412
+  },
+  {
+   "id": "1p9v22v",
+   "kind": "new",
+   "t": "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/mpasket/nba/apodesmeythike-apo-tous-gouizarnts-o-tristan-vouktsevits/",
+    "https://www.eurohoops.net/en/nba-news/2058130/kristaps-porzingis-to-give-away-his-20m-in-buyout-with-wizards/"
+   ],
+   "at": 1798801286412
+  },
+  {
+   "id": "1uqewse",
+   "kind": "new",
+   "t": "ΟΦΗ: Η χρονιά των δύο τίτλων, η κόπωση και η ανάγκη ενίσχυσης για το 2027",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313526/ofi-i-xronia-ton-dyo-titlon-i-koposi-kai-i-anagki-enisxysis-gia-to-2027/",
+    "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "at": 1798801286412
   }
  ]
 }
