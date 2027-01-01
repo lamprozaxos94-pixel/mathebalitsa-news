@@ -1,5 +1,5 @@
 {
- "at": 1798829057916,
+ "at": 1798830072549,
  "apprOk": true,
  "items": [
   {
@@ -1096,13 +1096,11 @@
    "t": "Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς",
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
-    "Novasports",
-    "BasketNews"
+    "Novasports"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319936/to-antio-tou-stiv-ker-ston-ntreimont-gkrin/",
-    "https://basketnews.com/news-262253-spurs-forward-to-miss-his-first-game-in-nearly-three-years.html"
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319936/to-antio-tou-stiv-ker-ston-ntreimont-gkrin/"
    ],
    "at": 1798826473444
   },
@@ -1187,6 +1185,66 @@
     "https://www.sportal.gr/basket/article/tristan-vouksevits-tha-borouse-na-paixei-stin-ellada-ola-ta-dedomena"
    ],
    "at": 1798828926450
+  },
+  {
+   "id": "rkfrx0",
+   "kind": "new",
+   "t": "Σακίλ Ο' Νιλ: «Έχω ακούσει φήμες πως ο Γιόκιτς θα πάει στο Λος Άντζελες...»",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Enwsi",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/nba/2599544/sakil-o-nil-eho-akoysei-fimes-pos-o-giokits-tha-paei-sto-los-antzeles",
+    "https://www.enwsi.gr/1899093/basket/o-sakil-o-nil-anapse-foties-akougetai-oti-o-giokits-tha-paei-stous-leikers.html",
+    "https://www.athletiko.gr/o-sakil-o-nil-anapse-foties-akoygetai-oti-o-giokits-tha-paei-stoys-leikers-me-ton-ntontsits-125800"
+   ],
+   "at": 1798830072549
+  },
+  {
+   "id": "um0wje",
+   "kind": "new",
+   "t": "Λουτσέσκου: «Η αποχώρησή μου από τον ΠΑΟΚ με έκανε να υποφέρω»",
+   "slug": "",
+   "src": [
+    "Athletic.gr"
+   ],
+   "urls": [
+    "https://www.athletic.gr/superleague-1/1072050-loutseskou-i-apochorisi-mou-apo-ton-paok-me-ekane-na-upofero/"
+   ],
+   "at": 1798830072549
+  },
+  {
+   "id": "w6km7s",
+   "kind": "new",
+   "t": "Κούρσα MVP στο NBA: Η άνοδος του Φλαγκ, η υποχώρηση του Γιάννη και η κορυφή!",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319993/koursa-mvp-sto-nba-i-anodos-tou-flagk-i-ypoxorisi-tou-gianni-kai-i-koryfi/",
+    "https://basketnews.com/news-262242-mavericks-blunt-stance-on-kyrie-irving-trade-revealed.html"
+   ],
+   "at": 1798830072549
+  },
+  {
+   "id": "ug8bfh",
+   "kind": "new",
+   "t": "Συμπαίκτης του Γιάννη ο Ντερόζαν;",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319908/sympaiktis-tou-gianni-o-nterozan/",
+    "https://www.eurohoops.net/en/nba-news/2058239/shaquille-oneal-ive-heard-rumors-of-jokic-joining-luka-in-la/"
+   ],
+   "at": 1798830072549
   }
  ]
 }

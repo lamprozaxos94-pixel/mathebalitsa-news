@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798830072549,
+   "m": "write",
+   "w": 4,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798829057916,
    "m": "write",
    "w": 0,
@@ -692,57 +699,66 @@
    "w": 4,
    "s": 6,
    "e": 4
-  },
-  {
-   "at": 1798538474562,
-   "m": "write",
-   "w": 4,
-   "s": 2,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798829057916,
+  "at": 1798830072549,
   "feeds": {
-   "Metrosport": 50,
+   "Gazzetta": 47,
    "Athletiko": 50,
+   "Metrosport": 50,
    "Sportime": 50,
-   "Gazzetta": 48,
-   "Athletic.gr": 20,
-   "Eurohoops (en)": 20,
-   "ESPN NBA (en)": 0,
-   "Sky Sports (en)": 12,
-   "BasketNews (en)": 10,
    "to10": 20,
-   "RealGM (en)": 31,
-   "90min (en)": 90,
-   "BBC Sport (en)": 72,
    "Sportal": 20,
-   "Eurohoops": 20,
+   "Eurohoops (en)": 20,
    "Novasports": 50,
-   "inPAOK": 20,
+   "Sky Sports (en)": 11,
+   "Athletic.gr": 20,
+   "BasketNews (en)": 10,
+   "ESPN NBA (en)": 0,
+   "BBC Sport (en)": 72,
+   "90min (en)": 90,
+   "RealGM (en)": 31,
+   "Eurohoops": 20,
    "Enwsi": 20,
    "Ola Prasina 1908": 10,
-   "Kingsport": 20,
-   "ΕΡΤ Sports": 35
+   "ΕΡΤ Sports": 35,
+   "inPAOK": 20,
+   "Kingsport": 20
   },
-  "picked": 8,
-  "written": [],
-  "skipped": [
+  "picked": 7,
+  "written": [
    {
-    "t": "Το «αντίο» του Στιβ Κερ στον Ντρέιμοντ Γκριν",
-    "why": "δέθηκε με το θέμα «Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς» (+2 πηγές)"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Σακίλ Ο' Νιλ: «Έχω ακούσει φήμες πως ο Γιόκιτς θα πάει στο Λος Άντζελες...»",
+    "src": "Gazzetta, Enwsi, Athletiko"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Λουτσέσκου: «Η αποχώρησή μου από τον ΠΑΟΚ με έκανε να υποφέρω»",
+    "src": "Athletic.gr"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Κούρσα MVP στο NBA: Η άνοδος του Φλαγκ, η υποχώρηση του Γιάννη και η κορυφή!",
+    "src": "Novasports, BasketNews"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Συμπαίκτης του Γιάννη ο Ντερόζαν;",
+    "src": "Novasports, Eurohoops"
    }
   ],
+  "skipped": [],
   "errors": [],
-  "foreignJoined": 4,
-  "notSerious": 114,
+  "foreignJoined": 3,
+  "notSerious": 112,
   "foreignOnly": {
-   "candidates": 4,
+   "candidates": 3,
    "kept": 0
   },
   "mode": "write",
-  "queue": 85
+  "queue": 89
  },
  "lastReview": {
   "at": 1798828926450,
