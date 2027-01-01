@@ -3672,7 +3672,8 @@
    ],
    "at": 1798815445539,
    "more": 1,
-   "pt": 3
+   "pt": 3,
+   "ap": "ok"
   },
   {
    "id": "1kmr17h",
@@ -4180,7 +4181,7 @@
      "lang": "el",
      "fan": false,
      "title": "Ολυμπιακός: Τιμωρία στη Φορταλέζα για τον Γκουστάβο Μάνσα",
-     "url": "https://sportime.gr/podosfairo/olimpiakos-timoria-sti-fortaleza-gia-ton-gkoustavo-mansa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+     "url": "https://sportime.gr/podosfairo/olimpiakos-timoria-sti-fortaleza-gia-ton-gkoustavo-mansa",
      "d": 1798817041000,
      "text": "Η νέα απαγόρευση εγγραφής παικτών στη Φορταλέζα και η οφειλή προς τον Γκουστάβο Μάνσα από τη μεταγραφή του Βραζιλιάνου στόπερ στον Ολυμπιακό"
     }
@@ -4203,7 +4204,6 @@
     "bk_nbae"
    ],
    "srcT": [
-    "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
     "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
     "Αποδεσμεύθηκε από τους Γουίζαρντς ο Βούκσεβιτς"
    ],
@@ -4279,5 +4279,5 @@
    "pt": 3
   }
  ],
- "at": 1798819966535
+ "at": 1798820735685
 }

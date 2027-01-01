@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798820735685,
+   "m": "write",
+   "w": 0,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798819966535,
    "m": "write",
    "w": 7,
@@ -692,117 +699,42 @@
    "w": 4,
    "s": 3,
    "e": 0
-  },
-  {
-   "at": 1798495260169,
-   "m": "write",
-   "w": 6,
-   "s": 4,
-   "e": 8
   }
  ],
  "last": {
-  "at": 1798819966535,
+  "at": 1798820735685,
   "feeds": {
-   "Gazzetta": 47,
-   "Sportal": 20,
    "Metrosport": 50,
-   "to10": 20,
    "Athletiko": 50,
+   "to10": 20,
+   "Gazzetta": 47,
    "Athletic.gr": 20,
    "Sportime": 50,
-   "Eurohoops (en)": 20,
-   "Eurohoops": 20,
    "Sky Sports (en)": 8,
-   "Novasports": 50,
-   "RealGM (en)": 31,
-   "Enwsi": 20,
-   "90min (en)": 90,
-   "ESPN NBA (en)": 0,
-   "BBC Sport (en)": 76,
-   "ΕΡΤ Sports": 35,
-   "Ola Prasina 1908": 10,
+   "Eurohoops (en)": 20,
    "BasketNews (en)": 10,
+   "Sportal": 20,
+   "RealGM (en)": 31,
+   "90min (en)": 90,
+   "ESPN NBA (en)": 21,
+   "BBC Sport (en)": 76,
+   "Novasports": 50,
+   "Eurohoops": 20,
+   "Enwsi": 0,
+   "Kingsport": "ERR HTTP 415",
+   "Ola Prasina 1908": 10,
    "inPAOK": 20,
-   "Kingsport": 20
+   "ΕΡΤ Sports": 35
   },
-  "picked": 12,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "EuroLeague: Οι πέντε αλλαγές προπονητών και η τεράστια αστάθεια που παρατηρείται σε σχέση με τα προηγούμενα χρόνια",
-    "src": "Gazzetta"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Βογιατζάκης: «Τρεις βασικοί άξονες οδήγησαν τον ΟΦΗ στις ιστορικές επιτυχίες»",
-    "src": "Athletic.gr"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ολυμπιακός: Τιμωρία στη Φορταλέζα για τον Γκουστάβο Μάνσα",
-    "src": "Sportime"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Επιστρέφει η ΑΕΚ και στο βόλεϊ ανδρών!",
-    "src": "Enwsi"
-   },
-   {
-    "slug": "mpartselona-neos-proponitis-paolo-gkalmpiati-2029",
-    "t": "Μπαρτσελόνα: Νέος προπονητής ο Πάολο Γκαλμπιάτι έως το 2029",
-    "src": "to10"
-   },
-   {
-    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
-    "t": "Στην οροφή του Chase Center το 23 του Ντρέιμοντ Γκριν από τους Γουόριορς (ενημέρωση)",
-    "src": "to10, Athletiko, Sportal"
-   },
-   {
-    "slug": "potsetino-gia-meinoy-mporei-na-ginei-enas-apo-tous-kalyterous",
-    "t": "Ποτσετίνο: «Ο Μέινου μπορεί να γίνει από τους καλύτερους στον κόσμο»",
-    "src": "to10, ΕΡΤ Sports"
-   }
-  ],
-  "skipped": [
-   {
-    "t": "Μπέβερλι: Τον αποδέσμευσε με… αιχμές η Μπουλαζάκ – “Κανείς πάνω από τον σύλλογο”",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Ολυμπιακός: Δώρα στην Τροχαία Πειραιά για τη νέα χρονιά",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Αποδεσμεύθηκε από τους Γουίζαρντς ο Τρίσταν Βούκτσεβιτς",
-    "why": "δέθηκε με το θέμα «NBA: Αποδεσμεύτηκε ο Τρίσταν Βούκσεβιτς από τους Ουάσινγκτον Γουίζαρντς» (+2 πηγές)"
-   },
-   {
-    "t": "Επίσημο: Νέος προπονητής της Μπαρτσελόνα ο Γκαλμπιάτι (pic)",
-    "why": "ο επιμελητής διόρθωσε: Γραμματικό σφάλμα στην έναρξη της πρώτης παραγράφου («Εποχή» αντί για «Η εποχή»)."
-   }
-  ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: The operation was aborted due to timeout",
-   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 2,
-  "notSerious": 127,
+  "picked": 8,
+  "written": [],
+  "skipped": [],
+  "errors": [],
+  "foreignJoined": 1,
+  "notSerious": 121,
   "foreignOnly": {
-   "candidates": 6,
+   "candidates": 8,
    "kept": 0
-  },
-  "wby": {
-   "gemini-flash-latest": 1,
-   "gemini-3.5-flash": 1,
-   "gemini-flash-lite-latest": 4
   },
   "mode": "write",
   "queue": 82
