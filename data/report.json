@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798883556087,
+   "m": "write",
+   "w": 9,
+   "s": 6,
+   "e": 7
+  },
+  {
    "at": 1798881710405,
    "m": "write",
    "w": 0,
@@ -692,57 +699,133 @@
    "w": 5,
    "s": 6,
    "e": 8
-  },
-  {
-   "at": 1798574482513,
-   "m": "write",
-   "w": 4,
-   "s": 8,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798881710405,
+  "at": 1798883556087,
   "feeds": {
    "Gazzetta": 48,
    "Metrosport": 50,
    "Athletiko": 50,
-   "Sportal": 20,
-   "Athletic.gr": 20,
-   "to10": 20,
    "Sportime": 50,
-   "Eurohoops (en)": 20,
    "Eurohoops": 20,
-   "Novasports": 50,
+   "to10": 20,
    "Sky Sports (en)": 7,
-   "BasketNews (en)": 10,
-   "ESPN NBA (en)": 0,
-   "90min (en)": 90,
+   "Sportal": 20,
+   "Novasports": 50,
    "RealGM (en)": 31,
+   "ESPN NBA (en)": 0,
+   "Athletic.gr": 20,
+   "90min (en)": 90,
    "BBC Sport (en)": 66,
+   "Eurohoops (en)": 20,
    "Enwsi": 20,
+   "inPAOK": 20,
+   "BasketNews (en)": 10,
    "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
-   "inPAOK": 20,
    "Kingsport": 20
   },
-  "picked": 27,
-  "written": [],
-  "skipped": [],
-  "errors": [],
-  "foreignJoined": 1,
-  "notSerious": 59,
+  "picked": 34,
+  "written": [
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "ΠΑΟΚ: Με στόχο το νικηφόρο ξεκίνημα στο 2027 απέναντι στον Φοίνικα Σύρου-Ώρα και κανάλι μετάδοσης",
+    "src": "Metrosport"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Απομακρύνθηκε εσπευσμένα από το Τελ Αβίβ η Χάποελ – Σε ξενοδοχείο εκτός πόλης η αποστολή",
+    "src": "Sportal"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Συναγερμός στη Χάποελ – Μεταφέρθηκαν παίκτες και προπονητές εκτός Τελ Αβίβ",
+    "src": "Novasports"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Τούρκος δημοσιογράφος για Μπόλντγουιν: «Πότε μπορεί να αποχωρήσει από τη Φενέρ»",
+    "src": "Metrosport"
+   },
+   {
+    "slug": "kalamata-opsion-vargas-endiaferon-aek",
+    "t": "Καλαμάτα: Οψιόν 800.000 ευρώ για Βάργκας και κρούση από την ΑΕΚ",
+    "src": "Metrosport, Enwsi, Athletiko, ΕΡΤ Sports, Gazzetta"
+   },
+   {
+    "slug": "el-kantouri-o-paok-tou-ntampl-itan-koryfaia-omada",
+    "t": "Ελ Καντουρί: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα»",
+    "src": "Gazzetta, Sportal"
+   },
+   {
+    "slug": "ntalas-maveriks-ntempoyto-sto-nba-gia-ton-tarik-mpimperompits",
+    "t": "Ντάλας Μάβερικς: Ντεμπούτο στο NBA για τον Ταρίκ Μπιμπέροβιτς",
+    "src": "Athletiko, Novasports"
+   },
+   {
+    "slug": "tzerian-gkrant-anartisi-2026-diaitites",
+    "t": "Τζέριαν Γκραντ: Η ανάρτηση για το 2026 και η αιχμή για τους Έλληνες διαιτητές",
+    "src": "Eurohoops, Novasports"
+   },
+   {
+    "slug": "kalvert-liouin-apeiles-gia-ti-zoi-tis-oikogeneias-mou",
+    "t": "Κάλβερτ-Λιούιν: «Απειλές θανάτου στην οικογένειά μου όταν έφυγα από την Έβερτον» (ενημέρωση)",
+    "src": "Enwsi, Sportal, Athletiko, Gazzetta, Novasports"
+   }
+  ],
+  "skipped": [
+   {
+    "t": "EuroLeague: Στον αέρα η επιστροφή στο Ισραήλ – Πρόβλημα και με την Ντουμπάι BC!",
+    "why": "δέθηκε με το θέμα «EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή» (+2 πηγές)"
+   },
+   {
+    "t": "Ο Αρης και οι χειμερινές μεταγραφές",
+    "why": "δέθηκε με το θέμα «Πότε «κλείνουν» οι μεταγραφές του EuroCup: Μέχρι πότε μπορούν να προσθέσουν παίκτη ΠΑΟΚ και Αρης» (+1 πηγές)"
+   },
+   {
+    "t": "Νότιγχαμ Φόρεστ - Φούλαμ Live 02-01-27",
+    "why": "δέθηκε με το θέμα «Με Λίβερπουλ - Κόβεντρι, Άρσεναλ - Ίπσουιτς και Νότιγχαμ Φόρεστ - Φούλαμ οι μεταδόσεις της ημέρας» (+1 πηγές)"
+   },
+   {
+    "t": "Ομάρ Ελ Καντουρί στο Fox Prime: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα»",
+    "why": "ο επιμελητής διόρθωσε: Προστέθηκε άσχετη ενότητα βαθμολογιών για τη Super League και τη Ligue 1 («Τα δεδομένα στο πρωτάθλημα»), η οποία διασπά τη θεματική ενότητα του άρθρου που αφορά αποκλειστικά τη συνέντευξη του Ομάρ Ελ Καντουρί (Κανόνας 6)."
+   },
+   {
+    "t": "Ντεμπούτο στο NBA για τον Μπιμπέροβιτς στη νίκη των Μάβερικς, εντυπωσίασε ο Ντε Λαρέα",
+    "why": "ο επιμελητής διόρθωσε: Αντιγραμμένες φράσεις από τις πηγές (π.χ. «μαγικό κόσμο του NBA», «άφησε πριν από μερικούς μήνες την Ευρώπη και τη Φενέρμπαχτσε για λογαριασμό», «ταλαιπωρήθηκε από πρόβλημα τραυματισμού στην αρχή της σεζόν»)."
+   },
+   {
+    "t": "Τζέριαν Γκραντ: Η ανάρτηση για το 2026 με αναφορά/αιχμή στους Έλληνες διαιτητές (pic)",
+    "why": "ο επιμελητής διόρθωσε: Γραμματικό σφάλμα στο πρώτο παράγραφο του κειμένου («μέση κοινωνικής δικτύωσης» αντί για «μέσα κοινωνικής δικτύωσης»)."
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout"
+  ],
+  "foreignJoined": 3,
+  "notSerious": 61,
   "foreignOnly": {
    "candidates": 2,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-latest": 3,
+   "gemini-3.5-flash": 7
+  },
   "mode": "write",
-  "queue": 76
+  "queue": 75
  },
  "lastReview": {
-  "at": 1798879598885,
-  "pub": 2,
+  "at": 1798883556087,
+  "pub": 4,
   "upd": 1,
-  "q": 81
+  "q": 75
  }
 }

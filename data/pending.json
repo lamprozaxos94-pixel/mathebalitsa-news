@@ -1,5 +1,5 @@
 {
- "at": 1798881710405,
+ "at": 1798883556087,
  "apprOk": true,
  "items": [
   {
@@ -835,7 +835,8 @@
     "to10",
     "Novasports",
     "Athletiko",
-    "Sportal"
+    "Sportal",
+    "Sportime"
    ],
    "urls": [
     "https://www.ertsports.gr/omades/panathinaikos/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-ekselikseis-sti-mesi-anatoli/",
@@ -1013,24 +1014,62 @@
    ],
    "urls": [
     "https://www.novasports.gr/category/psyxagwgia/article/15320225/me-liverpoul-koventri-arsenal-ipsouits-kai-notigxam-forest-foulam-oi-metadoseis-tis-imeras/",
-    "https://www.athletiko.gr/arsenal-ipsoyits-live-02-01-27-125841"
+    "https://www.athletiko.gr/arsenal-ipsoyits-live-02-01-27-125841",
+    "https://www.athletiko.gr/notighcham-forest-foulam-live-02-01-27-125833"
    ],
    "at": 1798879598885
   },
   {
-   "id": "1fl8ozz",
-   "kind": "upd",
-   "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
-   "slug": "kalvert-liouin-apeiles-gia-ti-zoi-tis-oikogeneias-mou",
+   "id": "76yywh",
+   "kind": "new",
+   "t": "ΠΑΟΚ: Με στόχο το νικηφόρο ξεκίνημα στο 2027 απέναντι στον Φοίνικα Σύρου-Ώρα και κανάλι μετάδοσης",
+   "slug": "",
    "src": [
-    "Gazzetta",
+    "Metrosport"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/paok-me-stocho-to-nikiforo-xekinima-sto-2027-apenanti-ston-foinika-syroy-1338934"
+   ],
+   "at": 1798883556087
+  },
+  {
+   "id": "w6q5c7",
+   "kind": "new",
+   "t": "Απομακρύνθηκε εσπευσμένα από το Τελ Αβίβ η Χάποελ – Σε ξενοδοχείο εκτός πόλης η αποστολή",
+   "slug": "",
+   "src": [
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/apomakrynthike-espefsmena-apo-to-tel-aviv-i-chapoel-se-xenodocheio-ektos-polis-i-apostoli"
+   ],
+   "at": 1798883556087
+  },
+  {
+   "id": "1joilsx",
+   "kind": "new",
+   "t": "Συναγερμός στη Χάποελ - Μεταφέρθηκαν παίκτες και προπονητές εκτός Τελ Αβίβ",
+   "slug": "",
+   "src": [
     "Novasports"
    ],
    "urls": [
-    "https://www.gazzetta.gr/football/premier-league/2599624/kalbert-lioyin-i-oikogeneia-moy-dehthike-apeiles-thanatoy-otan",
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320811/lints-apeiles-thanatou-dexthike-i-oikogeneia-tou-kalvert-liouin/"
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320827/synagermos-sti-xapoel-metaferthikan-paiktes-kai-proponites-ektos-tel-aviv/"
    ],
-   "at": 1798881312209
+   "at": 1798883556087
+  },
+  {
+   "id": "1btqx67",
+   "kind": "new",
+   "t": "Τούρκος δημοσιογράφος για Μπόλντγουιν: «Πότε μπορεί να αποχωρήσει από τη Φενέρ»",
+   "slug": "",
+   "src": [
+    "Metrosport"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/fenermpachtse-ti-ischyei-me-to-symvolaio-toy-mpolntgoyin-pote-mporei-na-apochorisei-1338936"
+   ],
+   "at": 1798883556087
   }
  ]
 }

@@ -4,10 +4,10 @@
    "slug": "kalvert-liouin-apeiles-gia-ti-zoi-tis-oikogeneias-mou",
    "sp": "fb",
    "tag": "res",
-   "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
-   "te": "Calvert-Lewin: \"My family received death threats\"",
-   "x": "Σοβαρή αποκάλυψη έκανε ο Ντόμινικ Κάλβερτ-Λιούιν μετά τη νίκη της Λιντς με 3-1 επί της Έβερτον, τονίζοντας πως τα μέλη της οικογένειάς του δέχθηκαν απειλές για τη ζωή τους μετά την αποχώρησή του από τους «τόφις».",
-   "xe": "Dominic Calvert-Lewin revealed that his family received death threats following his departure from Everton, speaking right after Leeds' 3-1 victory.",
+   "t": "Κάλβερτ-Λιούιν: «Απειλές θανάτου στην οικογένειά μου όταν έφυγα από την Έβερτον»",
+   "te": "Calvert-Lewin reveals death threats to his family after leaving Everton",
+   "x": "Ο Ντόμινικ Κάλβερτ-Λιούιν αποκάλυψε ότι η οικογένειά του δέχθηκε απειλές θανάτου μετά την αποχώρησή του από την Έβερτον, ύστερα από τη νίκη της Λιντς με 3-1.",
+   "xe": "Dominic Calvert-Lewin revealed that his family received death threats after leaving Everton, following Leeds' 3-1 victory.",
    "kw": [
     "Κάλβερτ-Λιούιν",
     "Λιντς",
@@ -19,22 +19,22 @@
    "a": "Έβερτον",
    "lk": [
     {
-     "n": "Βαθμολογία Premier League",
-     "ne": "Premier League Standings",
-     "h": "/prognostika/vathmologia-premier-league",
-     "he": "/en/predictions/premier-league-standings"
-    },
-    {
-     "n": "Μεταγραφές Λιντς",
-     "ne": "Leeds Transfers",
+     "n": "Λιντς",
+     "ne": "Leeds",
      "h": "/prognostika/metagrafes-premier-league#t-λιντς",
-     "he": "/en/predictions/premier-league-transfers#t-leeds"
+     "he": "/prognostika/metagrafes-premier-league#t-λιντς"
     },
     {
-     "n": "Μεταγραφές Έβερτον",
-     "ne": "Everton Transfers",
+     "n": "Έβερτον",
+     "ne": "Everton",
      "h": "/prognostika/metagrafes-premier-league#t-εβερτον",
-     "he": "/en/predictions/premier-league-transfers#t-everton"
+     "he": "/prognostika/metagrafes-premier-league#t-εβερτον"
+    },
+    {
+     "n": "Premier League",
+     "ne": "Premier League",
+     "h": "/prognostika/premier-league",
+     "he": "/prognostika/premier-league"
     }
    ],
    "src": [
@@ -49,12 +49,19 @@
     {
      "n": "Athletiko",
      "u": "https://www.athletiko.gr/kalvert-lioyin-i-oikogeneia-moy-dechthike-apeiles-gia-ti-zoi-tis-otan-efyga-apo-tin-everton-125848"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/football/premier-league/2599624/kalbert-lioyin-i-oikogeneia-moy-dehthike-apeiles-thanatoy-otan"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320811/lints-apeiles-thanatou-dexthike-i-oikogeneia-tou-kalvert-liouin/"
     }
    ],
    "srcT": [
-    "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
-    "Η σοκαριστική αποκάλυψη του Κάλβερτ – Λούιν: «Η οικογένεια μου δέχθηκε απειλές για τη ζωή της»",
-    "Κάλβερτ Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της όταν έφυγα από την Εβερτον»"
+    "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές θανάτου, όταν έφυγα από την Έβερτον»",
+    "Λιντς: Απειλές θανάτου δέχθηκε η οικογένεια του Κάλβερτ – Λιούιν"
    ],
    "teams": [
     "Λιντς",
@@ -64,10 +71,306 @@
     "pl"
    ],
    "lg": "Premier League",
-   "d": 1798875824000,
+   "d": 1798880963000,
    "up": 1798879598885,
-   "pr": 3,
-   "checked": 1798879598885
+   "mod": 1798883556087,
+   "pr": 5,
+   "checked": 1798883556087
+  },
+  {
+   "slug": "tzerian-gkrant-anartisi-2026-diaitites",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Athens_Olympic_Basketball_Court_1.JPG/1280px-Athens_Olympic_Basketball_Court_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Georgios Pazios",
+    "lic": "Attribution",
+    "src": "https://commons.wikimedia.org/wiki/File:Athens_Olympic_Basketball_Court_1.JPG",
+    "what": "Ολυμπιακό Κλειστό Γυμναστήριο"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Τζέριαν Γκραντ: Η ανάρτηση για το 2026 και η αιχμή για τους Έλληνες διαιτητές",
+   "te": "Jerian Grant: Post looking back at 2026 with a jab at Greek referees",
+   "x": "Ο Τζέριαν Γκραντ έκανε τον απολογισμό του για το 2026 στα social media, συμπεριλαμβάνοντας μια δημοσίευση με αιχμή για τους Έλληνες διαιτητές.",
+   "xe": "Jerian Grant reviewed his 2026 on social media, including a post featuring a jab aimed at Greek referees.",
+   "kw": [
+    "Τζέριαν Γκραντ",
+    "Παναθηναϊκός",
+    "Basket League",
+    "Ευρωλίγκα",
+    "διαιτητές"
+   ],
+   "lk": [
+    {
+     "n": "Βαθμολογία Ευρωλίγκα",
+     "ne": "Euroleague Standings",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/prognostika/vathmologia-euroleague"
+    },
+    {
+     "n": "Προγνωστικά Basket League",
+     "ne": "Basket League Predictions",
+     "h": "/prognostika/basket-league",
+     "he": "/prognostika/basket-league"
+    },
+    {
+     "n": "Βαθμολογία Basket League",
+     "ne": "Basket League Standings",
+     "h": "/prognostika/vathmologia-basket-league",
+     "he": "/prognostika/vathmologia-basket-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Eurohoops",
+     "u": "https://www.eurohoops.net/el/heba-el/2058295/tzerian-gkrant-i-anartisi-gia-to-2026-me-anafora-stous-ellines-dietites-pic/"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320763/panathinaikos-i-anafora-tou-gkrant-gia-tous-ellines-diaitites/"
+    }
+   ],
+   "srcT": [
+    "Τζέριαν Γκραντ: Η ανάρτηση για το 2026 με αναφορά/αιχμή στους Έλληνες διαιτητές (pic)",
+    "Παναθηναϊκός: Η αναφορά του Γκραντ για τους Έλληνες διαιτητές"
+   ],
+   "teams": [
+    "Παρί Μπάσκετ",
+    "Παναθηναϊκός",
+    "Παναθηναϊκός",
+    "Παναθηναϊκός"
+   ],
+   "keys": [
+    "bk_eu",
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798875023000,
+   "up": 1798883556087,
+   "pr": 2,
+   "checked": 1798883556087
+  },
+  {
+   "slug": "ntalas-maveriks-ntempoyto-sto-nba-gia-ton-tarik-mpimperompits",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/American_Airlines_Center_August_2015.jpg/1280px-American_Airlines_Center_August_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Michael Barera",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:American_Airlines_Center_August_2015.jpg",
+    "what": "American Airlines Center"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Ντάλας Μάβερικς: Ντεμπούτο στο NBA για τον Ταρίκ Μπιμπέροβιτς",
+   "te": "Dallas Mavericks: NBA debut for Tarik Biberovic",
+   "x": "Ο Ταρίκ Μπιμπέροβιτς πραγματοποίησε το επίσημο ντεμπούτο του στον κόσμο του NBA, αγωνιζόμενος στη νίκη των Ντάλας Μάβερικς.",
+   "xe": "Tarik Biberovic made his official debut in the NBA, playing in the Dallas Mavericks' victory.",
+   "kw": [
+    "Ταρίκ Μπιμπέροβιτς",
+    "Ντάλας Μάβερικς",
+    "NBA",
+    "Φενέρμπαχτσε"
+   ],
+   "lk": [
+    {
+     "n": "NBA",
+     "ne": "NBA",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    },
+    {
+     "n": "Ντάλας Μάβερικς",
+     "ne": "Dallas Mavericks",
+     "h": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς",
+     "he": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς"
+    },
+    {
+     "n": "Φενέρμπαχτσε",
+     "ne": "Fenerbahce",
+     "h": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε",
+     "he": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε"
+    }
+   ],
+   "src": [
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/ntempoyto-sto-nba-gia-ton-mpimperovits-sti-niki-ton-maveriks-entyposiase-o-nte-larea-125863"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15320756/ntempouto-gia-mpimperovits-sto-nba-ti-ekane-stin-proti-tou-emfanisi/"
+    }
+   ],
+   "srcT": [
+    "Ντεμπούτο στο NBA για τον Μπιμπέροβιτς στη νίκη των Μάβερικς, εντυπωσίασε ο Ντε Λαρέα",
+    "Ντεμπούτο για Μπιμπέροβιτς στο NBA – Τι έκανε στην πρώτη του εμφάνιση"
+   ],
+   "teams": [
+    "Ντάλας Μάβερικς",
+    "Φενέρμπαχτσε",
+    "Φενέρμπαχτσε"
+   ],
+   "keys": [
+    "bk_nbaw",
+    "bk_nbae",
+    "bk_eu"
+   ],
+   "lg": "NBA",
+   "d": 1798874040000,
+   "up": 1798883556087,
+   "pr": 2,
+   "checked": 1798883556087
+  },
+  {
+   "slug": "el-kantouri-o-paok-tou-ntampl-itan-koryfaia-omada",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Paok-spartak_%2811%29.jpg/1280px-Paok-spartak_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Эдгар Брещанов",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Paok-spartak_(11).jpg",
+    "what": "Γήπεδο Τούμπας"
+   },
+   "sp": "fb",
+   "tag": "gen",
+   "t": "Ελ Καντουρί: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα»",
+   "te": "El Kaddouri: \"The double-winning PAOK was truly a top team\"",
+   "x": "Σε συνέντευξή του στο Fox Prime, ο Ομάρ Ελ Καντουρί μίλησε για τα χρόνια του στην Ελλάδα, χαρακτηρίζοντας την ομάδα του αήττητου νταμπλ ως κορυφαία.",
+   "xe": "In an interview on Fox Prime, Omar El Kaddouri reflected on his years in Greece, calling the unbeaten double-winning side truly top class.",
+   "kw": [
+    "ΠΑΟΚ",
+    "Ομάρ Ελ Καντουρί",
+    "Ραζβάν Λουτσέσκου",
+    "Super League"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές ΠΑΟΚ",
+     "ne": "PAOK Transfers",
+     "h": "/prognostika/metagrafes-super-league#t-παοκ",
+     "he": "/prognostika/metagrafes-super-league#t-παοκ"
+    },
+    {
+     "n": "Προγνωστικά Super League",
+     "ne": "Super League Predictions",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    },
+    {
+     "n": "Μεταγραφές Μαρσέιγ",
+     "ne": "Marseille Transfers",
+     "h": "/prognostika/metagrafes-ligue-1#t-μαρσειγ",
+     "he": "/prognostika/metagrafes-ligue-1#t-μαρσειγ"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/football/2599071/omar-el-kantoyri-sto-fox-prime-o-paok-toy-ntampl-itan-pragmatika-koryfaia-omada"
+    },
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/podosfairo/article/omar-el-kantouri-sto-fox-prime-o-paok-tou-ntabl-itan-pragmatika-koryfaia-omada"
+    }
+   ],
+   "srcT": [
+    "Ομάρ Ελ Καντουρί στο Fox Prime: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα»",
+    "Ομάρ Ελ Καντουρί στο Fox Prime: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα»"
+   ],
+   "teams": [
+    "ΠΑΟΚ",
+    "ΠΑΟΚ",
+    "ΑΕΚ",
+    "Μαρσέιγ"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl",
+    "l1"
+   ],
+   "lg": "Basket League",
+   "d": 1798876800000,
+   "up": 1798883556087,
+   "pr": 2,
+   "checked": 1798883556087
+  },
+  {
+   "slug": "kalamata-opsion-vargas-endiaferon-aek",
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Καλαμάτα: Οψιόν 800.000 ευρώ για Βάργκας και κρούση από την ΑΕΚ",
+   "te": "Kalamata: 800,000 euro buy option for Vargas amid interest from AEK",
+   "x": "Σύμφωνα με ρεπορτάζ από την Κόστα Ρίκα, η Καλαμάτα ενεργοποίησε την οψιόν αγοράς του Κένεθ Βάργκας έναντι 800.000 ευρώ, την ώρα που η ΑΕΚ έχει εκδηλώσει επίσημο ενδιαφέρον για τον 24χρονο μεσοεπιθετικό.",
+   "xe": "According to reports from Costa Rica, Kalamata triggered the 800,000 euro purchase option for Kenneth Vargas, while AEK have expressed official interest in the 24-year-old attacking midfielder.",
+   "kw": [
+    "Κένεθ Βάργκας",
+    "Καλαμάτα",
+    "ΑΕΚ",
+    "Super League",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "Καλαμάτα",
+     "ne": "Kalamata",
+     "h": "/prognostika/metagrafes-super-league#t-καλαματα",
+     "he": "/prognostika/metagrafes-super-league#t-καλαματα"
+    },
+    {
+     "n": "ΑΕΚ",
+     "ne": "AEK",
+     "h": "/prognostika/metagrafes-super-league#t-αεκ",
+     "he": "/prognostika/metagrafes-super-league#t-αεκ"
+    },
+    {
+     "n": "Super League",
+     "ne": "Super League",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Metrosport",
+     "u": "https://www.metrosport.gr/kalamata-energopoihse-thn-opsion-agoras-toy-varga-pws-empleketai-h-aek-1338928"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899130/aek/aek-podosfairo/i-aek-ekane-krousi-gia-ton-keneth-vargkas-energopoiise-tin-opsion-agoras-i-kalamata.html"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/i-kalamata-energopoiise-tin-opsion-agoras-toy-vargkas-episimo-endiaferon-apo-tin-aek-125847"
+    },
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/super-league/kalamata-energopoiise-tin-opsion-agoras-tou-vargkas-endiaferon-apo-tin-aek/"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/football/superleague/2599610/kalamata-energopoiise-tin-opsion-toy-bargkas-idi-ehei-endiaferthei-i"
+    }
+   ],
+   "srcT": [
+    "Καλαμάτα: «Ενεργοποίησε την οψιόν αγοράς του Βάργκας»-Πως εμπλέκεται η ΑΕΚ",
+    "«Η ΑΕΚ έκανε κρούση για τον Κένεθ Βάργκας – Ενεργοποίησε την οψιόν αγοράς η Καλαμάτα»",
+    "«Η Καλαμάτα ενεργοποίησε την οψιόν αγοράς του Βάργκας – Επίσημο ενδιαφέρον από την ΑΕΚ»",
+    "Καλαμάτα: Ενεργοποίησε την οψιόν αγοράς του Βάργκας, ενδιαφέρον από την ΑΕΚ",
+    "Καλαμάτα: Ενεργοποίησε την οψιόν του Βάργκας, ήδη έχει ενδιαφερθεί η ΑΕΚ λένε οι Κοσταρικανοί"
+   ],
+   "teams": [
+    "ΑΕΚ",
+    "ΑΕΚ",
+    "Καλαμάτα"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Basket League",
+   "d": 1798879320000,
+   "up": 1798883556087,
+   "pr": 5,
+   "checked": 1798883556087
   },
   {
    "slug": "rockets-mavericks-dallas-win-3rd-place",
@@ -3780,290 +4083,7 @@
    "up": 1798639278383,
    "pr": 2,
    "checked": 1798639278383
-  },
-  {
-   "slug": "dontsits-40ara-stin-epistrofi-kai-niki-ton-leikers-epi-ton-rokes",
-   "sp": "bk",
-   "tag": "res",
-   "t": "Ντόντσιτς: 40άρα στην επιστροφή και νίκη των Λέικερς επί των Ρόκετς",
-   "te": "Doncic scores 40 in return as Lakers beat Rockets",
-   "x": "Ο Λούκα Ντόντσιτς επανήλθε στη δράση μετά από απουσία 6 ημερών λόγω ίωσης και σημείωσε 40 πόντους, οδηγώντας τους Λος Άντζελες Λέικερς στη νίκη απέναντι στους Χιούστον Ρόκετς.",
-   "xe": "Luka Doncic returned from a 6-day illness absence to score 40 points, leading the Los Angeles Lakers to victory over the Houston Rockets.",
-   "kw": [
-    "Ντόντσιτς",
-    "Λέικερς",
-    "Ρόκετς",
-    "NBA",
-    "Σενγκούν"
-   ],
-   "lk": [
-    {
-     "n": "Λος Άντζελες Λέικερς",
-     "ne": "Los Angeles Lakers",
-     "h": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς",
-     "he": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς"
-    },
-    {
-     "n": "Χιούστον Ρόκετς",
-     "ne": "Houston Rockets",
-     "h": "/prognostika/metagrafes-nba#t-χιουστον-ροκετς",
-     "he": "/prognostika/metagrafes-nba#t-χιουστον-ροκετς"
-    },
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/basket/article/astamatitos-ntontsits-me-40ara-odigise-tous-leikers-sti-niki-epi-ton-rokets-pic"
-    },
-    {
-     "n": "Eurohoops",
-     "u": "https://www.eurohoops.net/el/nba-news-el/2057429/leikers-adianoitos-ntontsits-isopedose-me-40ara-tous-rokets-sto-ntermpi-tis-disis/"
-    }
-   ],
-   "srcT": [
-    "Ασταμάτητος Ντόντσιτς με 40άρα, οδήγησε τους Λέικερς στη νίκη επί των Ρόκετς (pic)",
-    "Λέικερς: Αδιανόητος Ντόντσιτς ισοπέδωσε με 40αρα τους Ρόκετς στο ντέρμπι της Δύσης"
-   ],
-   "teams": [
-    "Χιούστον Ρόκετς",
-    "Λος Άντζελες Λέικερς",
-    "Σαν Αντόνιο Σπερς"
-   ],
-   "keys": [
-    "bk_nbaw",
-    "bk_nbae"
-   ],
-   "lg": "NBA",
-   "d": 1798616460000,
-   "up": 1798634452425,
-   "pr": 2,
-   "checked": 1798634452425
-  },
-  {
-   "slug": "euroleague-dioria-metagrafon-apeggrafon",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Arena_Sto%C5%BEice_%28Ljubljana%2C_SLO%29_2013.jpg/1280px-Arena_Sto%C5%BEice_%28Ljubljana%2C_SLO%29_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Gremi35",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Arena_Sto%C5%BEice_(Ljubljana,_SLO)_2013.jpg",
-    "what": ""
-   },
-   "sp": "bk",
-   "tag": "tr",
-   "t": "Euroleague: Λήγει σήμερα η διορία για μεταγραφές και απεγγραφές",
-   "te": "Euroleague: Deadline for transfers and deregistrations expires today",
-   "x": "Σήμερα συμπληρώνεται η διορία που έχουν οι σύλλογοι της Euroleague για να πραγματοποιήσουν μεταγραφές αλλά και απεγγραφές παικτών.",
-   "xe": "Today marks the final deadline for Euroleague clubs to complete player transfers and squad deregistrations.",
-   "kw": [
-    "Euroleague",
-    "μεταγραφές Euroleague",
-    "Euroleague ρόστερ",
-    "βαθμολογία Euroleague"
-   ],
-   "lk": [
-    {
-     "n": "Προγνωστικά Ευρωλίγκα",
-     "ne": "Euroleague Predictions",
-     "h": "/prognostika/euroleague",
-     "he": "/en/predictions/euroleague"
-    },
-    {
-     "n": "Μεταγραφές Ευρωλίγκα",
-     "ne": "Euroleague Transfers",
-     "h": "/prognostika/metagrafes-euroleague",
-     "he": "/en/transfers/euroleague"
-    },
-    {
-     "n": "Βαθμολογία Ευρωλίγκα",
-     "ne": "Euroleague Standings",
-     "h": "/prognostika/vathmologia-euroleague",
-     "he": "/en/standings/euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/basket/euroleague/4526722/i-deadline-tis-euroleague-pote-ligi-i-dioria-gia-tis-metagrafes-ola-ta-dedomena/"
-    },
-    {
-     "n": "inPAOK",
-     "u": "https://inpaok.com/928401/mia-kai-simera/"
-    }
-   ],
-   "srcT": [
-    "Μία και σήμερα!"
-   ],
-   "teams": [],
-   "keys": [
-    "bk_eu"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798615217000,
-   "up": 1798453540338,
-   "mod": 1798634452425,
-   "pr": 2,
-   "checked": 1798634452425
-  },
-  {
-   "slug": "dallas-mavericks-miami-heat-115-99-cooper-flagg",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/American_Airlines_Center2242.JPG/1280px-American_Airlines_Center2242.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Danny S.",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:American_Airlines_Center2242.JPG",
-    "what": "American Airlines Center"
-   },
-   "sp": "bk",
-   "tag": "res",
-   "t": "Ντάλας Μάβερικς – Μαϊάμι Χιτ 115-99: Triple-double ο Κούπερ Φλαγκ",
-   "te": "Dallas Mavericks beat Miami Heat 115-99 as Cooper Flagg posts triple-double",
-   "x": "Οι Ντάλας Μάβερικς επικράτησαν των Μαϊάμι Χιτ με 115-99, διευρύνοντας το νικηφόρο σερί τους στους 5 αγώνες.",
-   "xe": "Dallas Mavericks defeated Miami Heat 115-99, extending their winning streak to 5 games.",
-   "kw": [
-    "Ντάλας Μάβερικς",
-    "Μαϊάμι Χιτ",
-    "Κούπερ Φλαγκ",
-    "Γιάννης Αντετοκούνμπο",
-    "NBA"
-   ],
-   "sc": "115-99",
-   "h": "Ντάλας Μάβερικς",
-   "a": "Μαϊάμι Χιτ",
-   "lk": [
-    {
-     "n": "Ντάλας Μάβερικς",
-     "ne": "Dallas Mavericks",
-     "h": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς",
-     "he": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς"
-    },
-    {
-     "n": "Μαϊάμι Χιτ",
-     "ne": "Miami Heat",
-     "h": "/prognostika/metagrafes-nba#t-μαιαμι-χιτ",
-     "he": "/prognostika/metagrafes-nba#t-μαιαμι-χιτ"
-    },
-    {
-     "n": "NBA",
-     "ne": "NBA",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/basket/nba/4529584/ntalas-maveriks-maiami-chit-115-99-tetarti-seri-itta-gia-tin-omada-tou-antetokounbo/"
-    },
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/mpasket/nba/varia-itta-gia-tous-xit-sto-ntalas-entyposiakos-o-kouper-flagk/"
-    }
-   ],
-   "srcT": [
-    "Ντάλας Μάβερικς – Μαϊάμι Χιτ 115-99: Τέταρτη σερί ήττα για την ομάδα του Αντετοκούνμπο",
-    "Βαριά ήττα για τους Χιτ στο Ντάλας, εντυπωσιακός ο Κούπερ Φλαγκ"
-   ],
-   "teams": [
-    "Μαϊάμι Χιτ",
-    "Ντάλας Μάβερικς"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798614126000,
-   "up": 1798617672927,
-   "mod": 1798633860438,
-   "pr": 2,
-   "checked": 1798633860438
-  },
-  {
-   "slug": "douvikas-synentefxi-marca-komo-ethniki-elladas",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Stadio_Sinigaglia_Distinti_2025.jpg/1280px-Stadio_Sinigaglia_Distinti_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Fra Casa",
-    "lic": "CC0",
-    "src": "https://commons.wikimedia.org/wiki/File:Stadio_Sinigaglia_Distinti_2025.jpg",
-    "what": "Στάδιο Τζουζέππε Σινιγκάλια"
-   },
-   "sp": "fb",
-   "tag": "con",
-   "t": "Δουβίκας: «Σίγουρος για την Εθνική στο Euro, απίστευτο συναίσθημα στην Κόμο»",
-   "te": "Douvikas: 'Confident about National Team at Euro, incredible feeling at Como'",
-   "x": "Ο Τάσος Δουβίκας παραχώρησε συνέντευξη στη «MARCA» μιλώντας για τις εμφανίσεις του με την Κόμο, τη συνεργασία με τον Σεσκ Φάμπρεγας και την Εθνική Ελλάδας.",
-   "xe": "Tasos Douvikas gave an interview to MARCA talking about his performances with Como, working under Cesc Fabregas and the Greek national team.",
-   "kw": [
-    "Τάσος Δουβίκας",
-    "Κόμο",
-    "Σεσκ Φάμπρεγας",
-    "Champions League",
-    "Εθνική Ελλάδας"
-   ],
-   "lk": [
-    {
-     "n": "Κόμο",
-     "ne": "Como",
-     "h": "/prognostika/metagrafes-serie-a#t-κομο",
-     "he": "/prognostika/metagrafes-serie-a#t-κομο"
-    },
-    {
-     "n": "Βαθμολογία Serie A",
-     "ne": "Serie A standings",
-     "h": "/prognostika/vathmologia-serie-a",
-     "he": "/prognostika/vathmologia-serie-a"
-    },
-    {
-     "n": "Βαθμολογία La Liga",
-     "ne": "La Liga standings",
-     "h": "/prognostika/vathmologia-la-liga",
-     "he": "/prognostika/vathmologia-la-liga"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/podosfairo/douvikas-stin-komo-niotho-san-sto-spiti-mou-eimai-aisiodoksos-pos-i-ethniki-elladas-tha-einai-sta-telika-tou-euro/"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1898685/podosfairo/douvikas-apistevto-na-eimai-protos-skorer-sto-champions-league-eimai-sigouros-oti-tha-pame-sto-euro.html"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/douvikas-i-ellada-tha-einai-sto-euro-apistefto-na-eimai-protos-skorer-sto-champions-league"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/doyvikas-apistefto-na-imai-protos-skorer-sto-champions-league-imai-sighoyros-oti-tha-imaste-sto-euro-125459"
-    }
-   ],
-   "srcT": [
-    "Δουβίκας: «Στην Κόμο νιώθω σαν στο σπίτι μου, είμαι αισιόδοξος πως η Εθνική Ελλάδας θα είναι στα τελικά του Euro»",
-    "Δουβίκας: «Απίστευτο να είμαι πρώτος σκόρερ στο Champions League – Είμαι σίγουρος ότι θα πάμε στο EURO»",
-    "Δουβίκας: «Η Ελλάδα θα είναι στο Euro, απίστευτο να είμαι πρώτος σκόρερ στο Champions League»",
-    "Δουβίκας: «Απίστευτο να είμαι πρώτος σκόρερ στο Champions League - Είμαι σίγουρος ότι θα πάμε στο EURO»"
-   ],
-   "teams": [
-    "Κόμο",
-    "Θέλτα Βίγκο"
-   ],
-   "keys": [
-    "sa",
-    "ll"
-   ],
-   "lg": "Serie A",
-   "d": 1798620572000,
-   "up": 1798633860438,
-   "pr": 4,
-   "checked": 1798633860438
   }
  ],
- "at": 1798881710405
+ "at": 1798883556087
 }
