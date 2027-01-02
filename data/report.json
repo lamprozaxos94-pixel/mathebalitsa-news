@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798905811558,
+   "m": "write",
+   "w": 4,
+   "s": 5,
+   "e": 8
+  },
+  {
    "at": 1798904731415,
    "m": "write",
    "w": 0,
@@ -692,52 +699,96 @@
    "w": 4,
    "s": 4,
    "e": 0
-  },
-  {
-   "at": 1798639278383,
-   "m": "write",
-   "w": 6,
-   "s": 3,
-   "e": 6
   }
  ],
  "last": {
-  "at": 1798904731415,
+  "at": 1798905811558,
   "feeds": {
-   "Sportime": 50,
    "Metrosport": 50,
-   "ESPN NBA (en)": 10,
-   "Eurohoops": 20,
-   "BasketNews": "ERR HTTP 403",
-   "Athletiko": 50,
-   "Eurohoops (en)": 20,
-   "Sky Sports (en)": 14,
-   "90min (en)": 90,
-   "RealGM (en)": 31,
-   "Athletic.gr": 20,
-   "to10": 20,
    "Gazzetta": 49,
-   "BBC Sport (en)": 65,
-   "Kingsport": "ERR HTTP 415",
-   "Enwsi": 0,
+   "Athletiko": 50,
+   "to10": 20,
+   "Sportime": 50,
+   "Eurohoops (en)": 20,
    "Sportal": 20,
-   "inPAOK": 20,
+   "Eurohoops": 20,
+   "BasketNews (en)": 10,
+   "Sky Sports (en)": 16,
+   "Athletic.gr": 20,
+   "RealGM (en)": 31,
+   "90min (en)": 90,
+   "ESPN NBA (en)": 0,
    "Novasports": 50,
+   "BBC Sport (en)": 65,
+   "Enwsi": 20,
+   "inPAOK": 20,
    "Ola Prasina 1908": 10,
-   "ΕΡΤ Sports": 35
+   "ΕΡΤ Sports": 35,
+   "Kingsport": 20
   },
-  "picked": 31,
-  "written": [],
-  "skipped": [],
-  "errors": [],
-  "foreignJoined": 3,
-  "notSerious": 103,
+  "picked": 38,
+  "written": [
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Τρινκιέρι: «Πλέον το Περιστέρι δεν μπορεί να χαρακτηριστεί ομάδα έκπληξη, να εφαρμόσουμε το πλάνο μας»",
+    "src": "ΕΡΤ Sports, Eurohoops"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Με νίκη το νέο χρόνο και η Ατλέτικο Μαδρίτης",
+    "src": "ΕΡΤ Sports, to10, Athletiko"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ολυμπιακός, Παναθηναϊκός: Σενάριο για Ρούμπεν Βάργκας",
+    "src": "Sportime, Athletiko"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ντόρτμουντ: «Ανυπομονούμε να δούμε το ποδόσφαιρο του Ντέλια το 2027»",
+    "src": "Athletic.gr, Metrosport, ΕΡΤ Sports"
+   }
+  ],
+  "skipped": [
+   {
+    "t": "Το πιο τρελό ρεπορτάζ του Ρομάνο: «Με έπαιρναν επίμονα τηλέφωνο από την Μπάγερν»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "NBA: Νέο ρεκόρ για τον ασταμάτητο Ντόντσιτς με τους Λέικερς",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Ράγιο Βαγιεκάνο - Ατλέτικο Μαδρίτης 1-2: Ποδαρικό με νίκη στη νέα χρονιά",
+    "why": "δέθηκε με το θέμα «Με νίκη το νέο χρόνο και η Ατλέτικο Μαδρίτης» (+1 πηγές)"
+   },
+   {
+    "t": "Στο «Emirates» ο Ράφα Μπενίτεθ για να δει το Άρσεναλ – Ίπσουιτς",
+    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+2 πηγές)"
+   },
+   {
+    "t": "Πρώην προπονητής του Άρη για Μπενίτεθ στην Ίπσουιτς: «Πίστευα ότι η εποχή του έχει τελειώσει!»",
+    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+1 πηγές)"
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "github openai/gpt-4.1: 200 {}",
+   "github openai/gpt-4o: 200 {}",
+   "github openai/gpt-4.1-mini: 200 {}",
+   "κειμενογράφος: δεν απάντησε — ξανά στον επόμενο έλεγχο"
+  ],
+  "foreignJoined": 2,
+  "notSerious": 106,
   "foreignOnly": {
-   "candidates": 4,
-   "kept": 3
+   "candidates": 2,
+   "kept": 0
   },
   "mode": "write",
-  "queue": 66
+  "queue": 68
  },
  "lastReview": {
   "at": 1798900777648,

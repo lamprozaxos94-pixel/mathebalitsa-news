@@ -1,35 +1,7 @@
 {
- "at": 1798904731415,
+ "at": 1798905811558,
  "apprOk": true,
  "items": [
-  {
-   "id": "z7chc5",
-   "kind": "new",
-   "t": "Το πιο τρελό ρεπορτάζ του Ρομάνο: «Με έπαιρναν επίμονα τηλέφωνο από την Μπάγερν»",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899050/podosfairo/to-pio-trelo-reportaz-tou-romano-me-epairnan-epimona-tilefono-apo-tin-bagern.html",
-    "https://www.athletiko.gr/o-romano-apokalypse-to-pio-trelo-toy-reportaz-me-epairnan-epimona-tilefono-apo-tin-mpagern-125766"
-   ],
-   "at": 1798819271324
-  },
-  {
-   "id": "ffxa7e",
-   "kind": "new",
-   "t": "NBA: Νέο ρεκόρ για τον ασταμάτητο Ντόντσιτς με τους Λέικερς",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/nba/2599519/nba-neo-rekor-gia-ton-astamatito-ntontsits-me-toys-leikers"
-   ],
-   "at": 1798819271324
-  },
   {
    "id": "6toyv2",
    "kind": "new",
@@ -696,16 +668,17 @@
    "t": "Στην Ίπσουιτς ο Ράφα Μπενίτεθ",
    "slug": "",
    "src": [
-    "Metrosport",
     "Enwsi",
     "to10",
     "Athletic.gr",
-    "Athletiko"
+    "Athletiko",
+    "Sky Sports",
+    "Novasports"
    ],
    "urls": [
-    "https://www.metrosport.gr/premier-league-i-megali-epistrofi-toy-rafa-mpeniteth-poia-omada-anelave-1338953",
     "https://www.enwsi.gr/1899195/podosfairo/epistrofi-stin-premier-league-gia-ton-beniteth-anelave-tin-ipsouits.html",
-    "https://www.to10.gr/podosfero/premier-league/4533145/o-rafa-beniteth-anelave-tin-ipsouits-ke-epistrefi-stin-premier-league-pic/"
+    "https://www.to10.gr/podosfero/premier-league/4533145/o-rafa-beniteth-anelave-tin-ipsouits-ke-epistrefi-stin-premier-league-pic/",
+    "https://www.athletic.gr/europe-football/1072133-epistrofi-stin-premier-league-gia-ton-mpeniteth-anakoinothike-apo-tin/"
    ],
    "at": 1798890930242
   },
@@ -896,6 +869,71 @@
     "https://www.gazzetta.gr/football/superleague/2599686/o-koyesta-einai-sto-stohastro-tis-kalamatas"
    ],
    "at": 1798904521553
+  },
+  {
+   "id": "wqwarf",
+   "kind": "new",
+   "t": "Τρινκιέρι: «Πλέον το Περιστέρι δεν μπορεί να χαρακτηριστεί ομάδα έκπληξη, να εφαρμόσουμε το πλάνο μας»",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/mpasket/gbl/trinkieri-pleon-to-peristeri-den-mporei-na-xaraktiristei-omada-ekpliksi-na-efarmosoume-to-plano-mas/",
+    "https://www.eurohoops.net/el/heba-el/2058394/trinkieri-gia-peristeri-den-bori-na-charaktiristi-omada-ekplixi-apetitiko-mats-gia-paok/"
+   ],
+   "at": 1798905811558
+  },
+  {
+   "id": "qro1sq",
+   "kind": "new",
+   "t": "Με νίκη το νέο χρόνο και η Ατλέτικο Μαδρίτης",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "to10",
+    "Athletiko",
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/podosfairo/la-liga/me-niki-to-neo-xrono-kai-i-atletiko-madritis/",
+    "https://www.to10.gr/podosfero/la-liga/4533358/ragio-vagiekano-atletiko-madritis-1-2-antedrase-ke-pire-defteri-seri-niki/",
+    "https://www.athletiko.gr/ragio-vagiekano-atletiko-madritis-1-2-apodrasi-kai-sto-2-apo-tin-real-i-omada-toy-simeone-125917"
+   ],
+   "at": 1798905811558
+  },
+  {
+   "id": "8k36jq",
+   "kind": "new",
+   "t": "Ολυμπιακός, Παναθηναϊκός: Σενάριο για Ρούμπεν Βάργκας",
+   "slug": "",
+   "src": [
+    "Sportime",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://sportime.gr/podosfairo/olimpiakos-panathinaikos-senario-gia-roumpen-vargkas?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://www.athletiko.gr/panathinaikos-kai-olympiakos-endiaferontai-gia-ton-vargkas-125902"
+   ],
+   "at": 1798905811558
+  },
+  {
+   "id": "1xxy82z",
+   "kind": "new",
+   "t": "Ντόρτμουντ: «Ανυπομονούμε να δούμε το ποδόσφαιρο του Ντέλια το 2027»",
+   "slug": "",
+   "src": [
+    "Athletic.gr",
+    "Metrosport",
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.athletic.gr/europe-football/1072107-ntortmount-anupomonoume-na-doume-to-podosfairo-tou-ntelia-to-2027/",
+    "https://www.metrosport.gr/ntortmoynt-anypomonoyme-na-doyme-to-podosfairo-toy-konstantelia-to-2027-1338939",
+    "https://www.ertsports.gr/podosfairo/bundesliga/mporousia-ntortmount-anypomonoume-na-doume-to-podosfairo-tou-ntelia-to-2027/"
+   ],
+   "at": 1798905811558
   }
  ]
 }
