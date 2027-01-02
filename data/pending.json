@@ -1,5 +1,5 @@
 {
- "at": 1798879212453,
+ "at": 1798879598885,
  "apprOk": true,
  "items": [
   {
@@ -1036,19 +1036,6 @@
    "at": 1798876873345
   },
   {
-   "id": "1tqdmuu",
-   "kind": "upd",
-   "t": "ΑΕΚ: Επιστροφή στα Σπάτα, μεταγραφές και απαιτητικός Ιανουάριος",
-   "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
-   "src": [
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899136/aek/aek-podosfairo/epistrofi-sta-spata-gia-tin-aek-sikonei-manikia-gia-to-2027.html"
-   ],
-   "at": 1798876873345
-  },
-  {
    "id": "wevj69",
    "kind": "new",
    "t": "NBA: Ο GM των Γουόριορς σχολίασε αρνητικά τη συμπεριφορά του Πορζίνγκις - Τι απάντησε ο Λετονός",
@@ -1060,38 +1047,6 @@
    "urls": [
     "https://www.gazzetta.gr/basketball/nba/2599609/nba-o-gm-ton-goyoriors-sholiase-arnitika-ti-symperifora-toy-porzingkis-ti",
     "https://www.athletiko.gr/apantise-stin-epithesi-toy-gm-ton-goyoriors-o-porzingkis-eprepe-na-valo-tin-ygeia-moy-pano-ap-ola-125870"
-   ],
-   "at": 1798878067683
-  },
-  {
-   "id": "asl76e",
-   "kind": "new",
-   "t": "Μάβερικς: Στην 3η θέση με ισπανική υπογραφή και χωρίς κανένα βασικό, το μεγάλο “διπλό” κατά των Ρόκετς",
-   "slug": "",
-   "src": [
-    "Eurohoops",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.eurohoops.net/el/nba-news-el/2058298/maveriks-stin-3i-thesi-me-ispaniki-ipografi-ke-choris-kanena-vasiko-to-megalo-diplo-kata-ton-rokets/",
-    "https://www.gazzetta.gr/basketball/nba/live-chioyston-rokets-ntalas-maveriks-perigrafi-02-01-2027"
-   ],
-   "at": 1798878067683
-  },
-  {
-   "id": "1sry62n",
-   "kind": "new",
-   "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "Sportal",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899138/podosfairo/kalvert-liouin-i-oikogeneia-mou-dechthike-apeiles-gia-ti-zoi-tis.html",
-    "https://www.sportal.gr/podosfairo/article/kalvert-louin-i-oikogeneia-mou-dechthike-apeiles-gia-ti-zoi-tis",
-    "https://www.athletiko.gr/kalvert-lioyin-i-oikogeneia-moy-dechthike-apeiles-gia-ti-zoi-tis-otan-efyga-apo-tin-everton-125848"
    ],
    "at": 1798878067683
   },
@@ -1159,6 +1114,60 @@
     "https://www.to10.gr/basket/basket-league/4532929/o-gkrant-apocheretise-to-2026-me-echmes-gia-tin-elliniki-dietisia/"
    ],
    "at": 1798879212453
+  },
+  {
+   "id": "1ucsaik",
+   "kind": "new",
+   "t": "Ισραήλ: Αναβολή όλων των αγώνων και εκδηλώσεων μέχρι την Κυριακή",
+   "slug": "",
+   "src": [
+    "to10"
+   ],
+   "urls": [
+    "https://www.to10.gr/basket/euroleague/4532983/israil-anavoli-olon-ton-agonon-ke-ekdiloseon-mechri-tin-kyriaki/"
+   ],
+   "at": 1798879598885
+  },
+  {
+   "id": "16qt5r5",
+   "kind": "new",
+   "t": "«Η Καλαμάτα αποκτά τα δικαιώματα του Βάργκας – Ενδιαφέρον και από την ΑΕΚ»",
+   "slug": "",
+   "src": [
+    "to10"
+   ],
+   "urls": [
+    "https://www.to10.gr/podosfero/superleague/4532893/i-kalamata-apokta-ta-dikeomata-tou-vargkas-endiaferon-ke-apo-tin-aek/"
+   ],
+   "at": 1798879598885
+  },
+  {
+   "id": "hvpdra",
+   "kind": "new",
+   "t": "ΠΑΟΚ - Φοίνικας Σύρου Live 02-01-27",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/paok-finikas-syroy-live-02-01-27-125822"
+   ],
+   "at": 1798879598885
+  },
+  {
+   "id": "qbr2gg",
+   "kind": "new",
+   "t": "Με Λίβερπουλ - Κόβεντρι, Άρσεναλ - Ίπσουιτς και Νότιγχαμ Φόρεστ - Φούλαμ οι μεταδόσεις της ημέρας",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.novasports.gr/category/psyxagwgia/article/15320225/me-liverpoul-koventri-arsenal-ipsouits-kai-notigxam-forest-foulam-oi-metadoseis-tis-imeras/",
+    "https://www.athletiko.gr/arsenal-ipsoyits-live-02-01-27-125841"
+   ],
+   "at": 1798879598885
   }
  ]
 }

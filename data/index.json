@@ -1,6 +1,211 @@
 {
  "items": [
   {
+   "slug": "kalvert-liouin-apeiles-gia-ti-zoi-tis-oikogeneias-mou",
+   "sp": "fb",
+   "tag": "res",
+   "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
+   "te": "Calvert-Lewin: \"My family received death threats\"",
+   "x": "Σοβαρή αποκάλυψη έκανε ο Ντόμινικ Κάλβερτ-Λιούιν μετά τη νίκη της Λιντς με 3-1 επί της Έβερτον, τονίζοντας πως τα μέλη της οικογένειάς του δέχθηκαν απειλές για τη ζωή τους μετά την αποχώρησή του από τους «τόφις».",
+   "xe": "Dominic Calvert-Lewin revealed that his family received death threats following his departure from Everton, speaking right after Leeds' 3-1 victory.",
+   "kw": [
+    "Κάλβερτ-Λιούιν",
+    "Λιντς",
+    "Έβερτον",
+    "Premier League"
+   ],
+   "sc": "3-1",
+   "h": "Λιντς",
+   "a": "Έβερτον",
+   "lk": [
+    {
+     "n": "Βαθμολογία Premier League",
+     "ne": "Premier League Standings",
+     "h": "/prognostika/vathmologia-premier-league",
+     "he": "/en/predictions/premier-league-standings"
+    },
+    {
+     "n": "Μεταγραφές Λιντς",
+     "ne": "Leeds Transfers",
+     "h": "/prognostika/metagrafes-premier-league#t-λιντς",
+     "he": "/en/predictions/premier-league-transfers#t-leeds"
+    },
+    {
+     "n": "Μεταγραφές Έβερτον",
+     "ne": "Everton Transfers",
+     "h": "/prognostika/metagrafes-premier-league#t-εβερτον",
+     "he": "/en/predictions/premier-league-transfers#t-everton"
+    }
+   ],
+   "src": [
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899138/podosfairo/kalvert-liouin-i-oikogeneia-mou-dechthike-apeiles-gia-ti-zoi-tis.html"
+    },
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/podosfairo/article/kalvert-louin-i-oikogeneia-mou-dechthike-apeiles-gia-ti-zoi-tis"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/kalvert-lioyin-i-oikogeneia-moy-dechthike-apeiles-gia-ti-zoi-tis-otan-efyga-apo-tin-everton-125848"
+    }
+   ],
+   "srcT": [
+    "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
+    "Η σοκαριστική αποκάλυψη του Κάλβερτ – Λούιν: «Η οικογένεια μου δέχθηκε απειλές για τη ζωή της»",
+    "Κάλβερτ Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της όταν έφυγα από την Εβερτον»"
+   ],
+   "teams": [
+    "Λιντς",
+    "Έβερτον"
+   ],
+   "keys": [
+    "pl"
+   ],
+   "lg": "Premier League",
+   "d": 1798875824000,
+   "up": 1798879598885,
+   "pr": 3,
+   "checked": 1798879598885
+  },
+  {
+   "slug": "rockets-mavericks-dallas-win-3rd-place",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/American_Airlines_Center_01.jpg/1280px-American_Airlines_Center_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Joe Mabel",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:American_Airlines_Center_01.jpg",
+    "what": "American Airlines Center"
+   },
+   "sp": "bk",
+   "tag": "res",
+   "t": "Ρόκετς - Μάβερικς: Νίκη για το Ντάλας χωρίς βασικούς και άνοδος στην 3η θέση",
+   "te": "Rockets - Mavericks: Victory for Dallas without starters and climb to 3rd place",
+   "x": "Οι Ντάλας Μάβερικς επικράτησαν εκτός έδρας των Χιούστον Ρόκετς, παρότι αγωνίστηκαν χωρίς κανέναν παίκτη από τη βασική τους πεντάδα. Με αυτή τη νίκη η ομάδα του Ντάλας ανέβηκε στην 3η θέση της δυτικής περιφέρειας.",
+   "xe": "Dallas Mavericks defeated Houston Rockets on the road despite playing without any of their regular starters. With this victory, Dallas climbed to 3rd place in the Western Conference.",
+   "kw": [
+    "Ντάλας Μάβερικς",
+    "Χιούστον Ρόκετς",
+    "NBA",
+    "Σάντι Αλντάμα",
+    "Αλπερέν Σενγκούν"
+   ],
+   "lk": [
+    {
+     "n": "Βαθμολογία NBA",
+     "ne": "NBA Standings",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    },
+    {
+     "n": "Μεταγραφές Χιούστον Ρόκετς",
+     "ne": "Houston Rockets Transfers",
+     "h": "/prognostika/metagrafes-nba#t-χιουστον-ροκετς",
+     "he": "/prognostika/metagrafes-nba#t-χιουστον-ροκετς"
+    },
+    {
+     "n": "Προγνωστικά NBA",
+     "ne": "NBA Predictions",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    }
+   ],
+   "src": [
+    {
+     "n": "Eurohoops",
+     "u": "https://www.eurohoops.net/el/nba-news-el/2058298/maveriks-stin-3i-thesi-me-ispaniki-ipografi-ke-choris-kanena-vasiko-to-megalo-diplo-kata-ton-rokets/"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/nba/live-chioyston-rokets-ntalas-maveriks-perigrafi-02-01-2027"
+    }
+   ],
+   "srcT": [
+    "Μάβερικς: Στην 3η θέση με ισπανική υπογραφή και χωρίς κανένα βασικό, το μεγάλο “διπλό” κατά των Ρόκετς",
+    "LIVE: Ρόκετς - Μάβερικς"
+   ],
+   "teams": [
+    "Ουάσινγκτον Γουίζαρντς",
+    "Χιούστον Ρόκετς",
+    "Ντάλας Μάβερικς"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798876648000,
+   "up": 1798879598885,
+   "pr": 2,
+   "checked": 1798879598885
+  },
+  {
+   "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg/1280px-AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Demian vi",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg",
+    "what": "Γήπεδο «Αγιά Σοφιά»"
+   },
+   "sp": "fb",
+   "tag": "gen",
+   "t": "Επιστροφή στα Σπάτα για την ΑΕΚ",
+   "te": "AEK returns to Spata for 2027",
+   "x": "Οι ποδοσφαιριστές της ΑΕΚ επιστρέφουν στις προπονήσεις στα Σπάτα μετά την άδεια των εορτών.",
+   "xe": "AEK players return to training in Spata after the holiday break.",
+   "kw": [
+    "ΑΕΚ",
+    "Σπάτα",
+    "προπονήσεις",
+    "Super League",
+    "βαθμολογία"
+   ],
+   "lk": [
+    {
+     "n": "ΑΕΚ",
+     "ne": "AEK",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    },
+    {
+     "n": "βαθμολογία σουπερ λιγκ",
+     "ne": "super league standings",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/podosfero/superleague/4532380/adia-telos-stin-aek-i-epistrofi-stis-proponisis-i-metagrafes-ke-to-programma-tou-ianouariou-pou-krini-tous-stochous/"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899136/aek/aek-podosfairo/epistrofi-sta-spata-gia-tin-aek-sikonei-manikia-gia-to-2027.html"
+    }
+   ],
+   "srcT": [
+    "Άδεια τέλος στην ΑΕΚ: Η επιστροφή στις προπονήσεις, οι μεταγραφές και το πρόγραμμα του Ιανουαρίου που κρίνει τους στόχους",
+    "Επιστροφή στα Σπάτα για την ΑΕΚ – Σηκώνει μανίκια για το 2027"
+   ],
+   "teams": [
+    "ΑΕΚ",
+    "ΑΕΚ"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Basket League",
+   "d": 1798874724000,
+   "up": 1798822873163,
+   "mod": 1798879598885,
+   "pr": 2,
+   "checked": 1798879598885
+  },
+  {
    "slug": "paok-thelei-daneiko-ton-roui-silva",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paok_fans%2C_Toumba.JPG/1280px-Paok_fans%2C_Toumba.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1283,65 +1488,6 @@
    ],
    "lg": "Ευρωλίγκα",
    "d": 1798819558000,
-   "up": 1798822873163,
-   "pr": 1,
-   "checked": 1798822873163
-  },
-  {
-   "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg/1280px-AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Demian vi",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:AEK_fans_during_the_opening_ceremony_of_Agia_Sophia_Stadium.jpg",
-    "what": "Γήπεδο «Αγιά Σοφιά»"
-   },
-   "sp": "fb",
-   "tag": "gen",
-   "t": "ΑΕΚ: Επιστροφή στα Σπάτα, μεταγραφές και απαιτητικός Ιανουάριος",
-   "te": "AEK: Return to Spata, transfers and demanding January",
-   "x": "Οι ποδοσφαιριστές της ΑΕΚ επιστρέφουν στις προπονήσεις στα Σπάτα, καθώς ακολουθεί το απαιτητικό πρόγραμμα του Ιανουαρίου και οι μεταγραφές σουπερ λιγκ για το πρωτάθλημα.",
-   "xe": "AEK players are returning to training in Spata, as the demanding January schedule and league matches approach.",
-   "kw": [
-    "ΑΕΚ",
-    "Σπάτα",
-    "πρόγραμμα Ιανουαρίου",
-    "Super League",
-    "Basket League"
-   ],
-   "lk": [
-    {
-     "n": "μεταγραφές σουπερ λιγκ",
-     "ne": "Super League transfers",
-     "h": "/prognostika/metagrafes-super-league",
-     "he": "/prognostika/metagrafes-super-league"
-    },
-    {
-     "n": "βαθμολογία σουπερ λιγκ",
-     "ne": "Super League standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/podosfero/superleague/4532380/adia-telos-stin-aek-i-epistrofi-stis-proponisis-i-metagrafes-ke-to-programma-tou-ianouariou-pou-krini-tous-stochous/"
-    }
-   ],
-   "srcT": [
-    "Άδεια τέλος στην ΑΕΚ: Η επιστροφή στις προπονήσεις, οι μεταγραφές και το πρόγραμμα του Ιανουαρίου που κρίνει τους στόχους"
-   ],
-   "teams": [
-    "ΑΕΚ",
-    "ΑΕΚ"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Basket League",
-   "d": 1798818337000,
    "up": 1798822873163,
    "pr": 1,
    "checked": 1798822873163
@@ -3917,120 +4063,7 @@
    "up": 1798633860438,
    "pr": 4,
    "checked": 1798633860438
-  },
-  {
-   "slug": "nba-dontsits-alexanter-kai-rekor-peisers",
-   "sp": "bk",
-   "tag": "res",
-   "t": "NBA: Σόου από Ντόντσιτς - Αλεξάντερ και ανατροπή για Πέισερς",
-   "te": "NBA: Doncic and Alexander show and Pacers comeback",
-   "x": "Εντυπωσιακές εμφανίσεις από τον Λούκα Ντόντσιτς και τον Γκίλτζιους Αλεξάντερ, ενώ οι Ιντιάνα Πέισερς πέτυχαν τρομερή ανατροπή στο NBA.",
-   "xe": "Impressive performances from Luka Doncic and Gilgeous-Alexander, while the Indiana Pacers achieved a huge comeback in the NBA.",
-   "kw": [
-    "Ντόντσιτς",
-    "Αλεξάντερ",
-    "Πέισερς",
-    "Γουεμπανιάμα",
-    "NBA"
-   ],
-   "lk": [
-    {
-     "n": "Προγνωστικά NBA",
-     "ne": "NBA Predictions",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    },
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    },
-    {
-     "n": "Μεταγραφές Ιντιάνα Πέισερς",
-     "ne": "Indiana Pacers Transfers",
-     "h": "/prognostika/metagrafes-nba#t-ιντιανα-πεισερς",
-     "he": "/prognostika/metagrafes-nba#t-ιντιανα-πεισερς"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/nba/2599014/nba-40ares-apo-ntontsits-kai-alexanter-tromeri-anatropi-oi-peisers"
-    }
-   ],
-   "srcT": [
-    "NBA: «40άρες» από Ντόντσιτς και Αλεξάντερ, τρομερή ανατροπή οι Πέισερς"
-   ],
-   "teams": [
-    "Ιντιάνα Πέισερς"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798612923000,
-   "up": 1798621275754,
-   "pr": 1,
-   "checked": 1798621275754
-  },
-  {
-   "slug": "nba-doncic-wemby-epistrofi-giannis-itta",
-   "sp": "bk",
-   "tag": "res",
-   "t": "NBA: 40άρα Ντόντσιτς, επιστροφή Γουεμπανιαμά και 4η σερί ήττα για Χιτ και Αντετοκούνμπο",
-   "te": "NBA Roundup: Doncic and Wembanyama return with wins, fourth straight loss for Giannis",
-   "x": "Ο Λούκα Ντόντσιτς σημείωσε 40 πόντους, ο Βίκτορ Γουεμπανιαμά επανήλθε με επιτυχία για τους Σπερς, ενώ οι Χιτ του Γιάννη Αντετοκούνμπο ηττήθηκαν για 4ο διαδοχικό ματς.",
-   "xe": "Luka Doncic scored 40 points in a Lakers victory, Victor Wembanyama returned successfully for the Spurs, while Giannis Antetokounmpo and the Heat dropped their fourth straight game.",
-   "kw": [
-    "NBA",
-    "Λούκα Ντόντσιτς",
-    "Βίκτορ Γουεμπανιαμά",
-    "Γιάννης Αντετοκούνμπο",
-    "Λέικερς",
-    "Μάβερικς"
-   ],
-   "lk": [
-    {
-     "n": "Προγνωστικά NBA",
-     "ne": "NBA Predictions",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    },
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    },
-    {
-     "n": "Μεταγραφές NBA",
-     "ne": "NBA Transfers",
-     "h": "/prognostika/metagrafes-nba",
-     "he": "/prognostika/metagrafes-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "Eurohoops",
-     "u": "https://www.eurohoops.net/en/nba-news/2057401/luka-doncic-victor-wembanyama-giannis-antetokounmpo-nba-european-full-recap/"
-    }
-   ],
-   "srcT": [
-    "NBA Roundup: Doncic, Wemby return with wins, Giannis drops fourth straight"
-   ],
-   "teams": [],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798611066000,
-   "up": 1798621275754,
-   "pr": 1,
-   "checked": 1798621275754
   }
  ],
- "at": 1798879212453
+ "at": 1798879598885
 }

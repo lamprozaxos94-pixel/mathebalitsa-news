@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798879598885,
+   "m": "write",
+   "w": 7,
+   "s": 2,
+   "e": 9
+  },
+  {
    "at": 1798879212453,
    "m": "write",
    "w": 4,
@@ -692,83 +699,110 @@
    "w": 5,
    "s": 5,
    "e": 8
-  },
-  {
-   "at": 1798567276255,
-   "m": "write",
-   "w": 4,
-   "s": 4,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798879212453,
+  "at": 1798879598885,
   "feeds": {
    "Gazzetta": 48,
+   "Athletiko": 50,
    "Metrosport": 50,
    "Athletic.gr": 20,
-   "Athletiko": 50,
-   "Sportal": 20,
-   "Sportime": 50,
-   "Novasports": 50,
    "to10": 20,
+   "Sportime": 50,
    "Eurohoops (en)": 20,
    "Sky Sports (en)": 8,
    "BasketNews (en)": 10,
+   "Sportal": 20,
    "RealGM (en)": 31,
-   "Eurohoops": 20,
-   "90min (en)": 90,
    "ESPN NBA (en)": 0,
+   "BBC Sport (en)": 66,
+   "Novasports": 50,
    "Enwsi": 20,
-   "BBC Sport (en)": 67,
-   "ΕΡΤ Sports": 35,
+   "90min (en)": 90,
    "inPAOK": 20,
+   "Eurohoops": 20,
    "Ola Prasina 1908": 10,
+   "ΕΡΤ Sports": 35,
    "Kingsport": 20
   },
-  "picked": 29,
+  "picked": 24,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Άρης: Αναμένει επιστροφές για τα ντέρμπι ο Γρηγορίου",
+    "t": "Ισραήλ: Αναβολή όλων των αγώνων και εκδηλώσεων μέχρι την Κυριακή",
     "src": "to10"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Μακάμπι & Χάποελ: Αναστέλλονται όλες οι αθλητικές εκδηλώσεις μετά τη νέα επίθεση σε Ιράν",
-    "src": "Eurohoops"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Τα δεδομένα για το συμβόλαιο του Μπόλντγουιν – Δεν μπορεί να αποχωρήσει το καλοκαίρι από τη Φενέρμπαχτσε",
-    "src": "Sportal"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ο Γκραντ αποχαιρέτησε το 2026 με αιχμές για την ελληνική διαιτησία",
+    "t": "«Η Καλαμάτα αποκτά τα δικαιώματα του Βάργκας – Ενδιαφέρον και από την ΑΕΚ»",
     "src": "to10"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "ΠΑΟΚ - Φοίνικας Σύρου Live 02-01-27",
+    "src": "Athletiko"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Με Λίβερπουλ – Κόβεντρι, Άρσεναλ – Ίπσουιτς και Νότιγχαμ Φόρεστ – Φούλαμ οι μεταδόσεις της ημέρας",
+    "src": "Novasports, Athletiko"
+   },
+   {
+    "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
+    "t": "Επιστροφή στα Σπάτα για την ΑΕΚ (ενημέρωση)",
+    "src": "to10, Enwsi"
+   },
+   {
+    "slug": "rockets-mavericks-dallas-win-3rd-place",
+    "t": "Ρόκετς - Μάβερικς: Νίκη για το Ντάλας χωρίς βασικούς και άνοδος στην 3η θέση",
+    "src": "Eurohoops, Gazzetta"
+   },
+   {
+    "slug": "kalvert-liouin-apeiles-gia-ti-zoi-tis-oikogeneias-mou",
+    "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
+    "src": "Enwsi, Sportal, Athletiko"
    }
   ],
   "skipped": [
    {
-    "t": "Euroleague: Αργεί η επιστροφή των αγώνων στο Ισραήλ-Τι ισχύει για Παναθηναϊκό και Ολυμπιακό",
-    "why": "δέθηκε με το θέμα «Αργεί η επιστροφή του Φαν Ντάικ» (+1 πηγές)"
+    "t": "ΑΕΚ: Επιστροφή στα Σπάτα, μεταγραφές και απαιτητικός Ιανουάριος",
+    "why": "ο επιμελητής διόρθωσε: Αυτούσια αντιγραφή φράσης από την πηγή («Οι παίκτες της ΑΕΚ επιστρέφουν σήμερα στις προπονήσεις μετά την άδεια των γιορτών και πιάνουν δουλειά ενόψει της απαιτητικής συνέχειας»)."
+   },
+   {
+    "t": "Μάβερικς: Στην 3η θέση με ισπανική υπογραφή και χωρίς κανένα βασικό, το μεγάλο “διπλό” κατά των Ρόκετς",
+    "why": "ο επιμελητής διόρθωσε: Αναφέρονται άσχετοι σύνδεσμοι μεταγραφών και προγνωστικών στο τέλος των παραγράφων που δεν δικαιολογούνται από το περιεχόμενο."
    }
   ],
-  "errors": [],
+  "errors": [
+   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-3.5-flash: The operation was aborted due to timeout"
+  ],
   "foreignJoined": 0,
-  "notSerious": 47,
+  "notSerious": 49,
   "foreignOnly": {
    "candidates": 3,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-lite-latest": 2,
+   "gemini-3.5-flash": 2,
+   "gemini-flash-latest": 2
+  },
   "mode": "write",
-  "queue": 80
+  "queue": 81
  },
  "lastReview": {
-  "at": 1798878067683,
-  "pub": 0,
+  "at": 1798879598885,
+  "pub": 2,
   "upd": 1,
-  "q": 76
+  "q": 81
  }
 }
