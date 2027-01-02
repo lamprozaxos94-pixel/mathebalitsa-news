@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798881312209,
+   "m": "write",
+   "w": 0,
+   "s": 8,
+   "e": 0
+  },
+  {
    "at": 1798879598885,
    "m": "write",
    "w": 7,
@@ -692,112 +699,78 @@
    "w": 4,
    "s": 12,
    "e": 4
-  },
-  {
-   "at": 1798567864601,
-   "m": "write",
-   "w": 5,
-   "s": 5,
-   "e": 8
   }
  ],
  "last": {
-  "at": 1798879598885,
+  "at": 1798881312209,
   "feeds": {
    "Gazzetta": 48,
    "Athletiko": 50,
    "Metrosport": 50,
-   "Athletic.gr": 20,
    "to10": 20,
    "Sportime": 50,
-   "Eurohoops (en)": 20,
-   "Sky Sports (en)": 8,
-   "BasketNews (en)": 10,
-   "Sportal": 20,
-   "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
-   "BBC Sport (en)": 66,
    "Novasports": 50,
-   "Enwsi": 20,
+   "Sportal": 20,
+   "Eurohoops (en)": 20,
+   "Sky Sports (en)": 7,
+   "BasketNews (en)": 10,
    "90min (en)": 90,
-   "inPAOK": 20,
+   "ESPN NBA (en)": 0,
+   "RealGM (en)": 31,
+   "BBC Sport (en)": 66,
+   "Enwsi": 20,
    "Eurohoops": 20,
-   "Ola Prasina 1908": 10,
    "ΕΡΤ Sports": 35,
-   "Kingsport": 20
+   "Ola Prasina 1908": 10,
+   "inPAOK": 20,
+   "Kingsport": 20,
+   "Athletic.gr": 20
   },
-  "picked": 24,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ισραήλ: Αναβολή όλων των αγώνων και εκδηλώσεων μέχρι την Κυριακή",
-    "src": "to10"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "«Η Καλαμάτα αποκτά τα δικαιώματα του Βάργκας – Ενδιαφέρον και από την ΑΕΚ»",
-    "src": "to10"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "ΠΑΟΚ - Φοίνικας Σύρου Live 02-01-27",
-    "src": "Athletiko"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Με Λίβερπουλ – Κόβεντρι, Άρσεναλ – Ίπσουιτς και Νότιγχαμ Φόρεστ – Φούλαμ οι μεταδόσεις της ημέρας",
-    "src": "Novasports, Athletiko"
-   },
-   {
-    "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
-    "t": "Επιστροφή στα Σπάτα για την ΑΕΚ (ενημέρωση)",
-    "src": "to10, Enwsi"
-   },
-   {
-    "slug": "rockets-mavericks-dallas-win-3rd-place",
-    "t": "Ρόκετς - Μάβερικς: Νίκη για το Ντάλας χωρίς βασικούς και άνοδος στην 3η θέση",
-    "src": "Eurohoops, Gazzetta"
-   },
-   {
-    "slug": "kalvert-liouin-apeiles-gia-ti-zoi-tis-oikogeneias-mou",
-    "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
-    "src": "Enwsi, Sportal, Athletiko"
-   }
-  ],
+  "picked": 26,
+  "written": [],
   "skipped": [
    {
-    "t": "ΑΕΚ: Επιστροφή στα Σπάτα, μεταγραφές και απαιτητικός Ιανουάριος",
-    "why": "ο επιμελητής διόρθωσε: Αυτούσια αντιγραφή φράσης από την πηγή («Οι παίκτες της ΑΕΚ επιστρέφουν σήμερα στις προπονήσεις μετά την άδεια των γιορτών και πιάνουν δουλειά ενόψει της απαιτητικής συνέχειας»)."
+    "t": "ΜΜΕ Τουρκίας: «Ο Εντιαγέ είναι ευτυχισμένος στον ΠΑΟΚ και θέλει να παραμείνει»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Μάβερικς: Στην 3η θέση με ισπανική υπογραφή και χωρίς κανένα βασικό, το μεγάλο “διπλό” κατά των Ρόκετς",
-    "why": "ο επιμελητής διόρθωσε: Αναφέρονται άσχετοι σύνδεσμοι μεταγραφών και προγνωστικών στο τέλος των παραγράφων που δεν δικαιολογούνται από το περιεχόμενο."
+    "t": "Αποθέωσε τον Πέρεθ ο Μόντριτς – «Πέρασα 13 χρόνια με τον καλύτερο πρόεδρο όλων των εποχών»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Premier League (19η Αγωνιστική): Λιντς και Έβερτον κάνουν “ποδαρικό” στο 2027",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Τίμπεργουλβς - Νάγκετς 114-123: Διπλό με double - double του Γιόκιτς",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "1927-2027: Η Ρόμα, η Προοδευτική και οι... άλλοι που συμπληρώνουν 100 χρόνια ζωής!",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Η εμφάνιση του Αντετοκούνμπο στην ήττα των Χιτ από τους Θάντερ",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Καλαμάτα: Ενεργοποίησε την οψιόν αγοράς του Βάργκας, ενδιαφέρον από την ΑΕΚ",
+    "why": "δέθηκε με το θέμα «Καλαμάτα: «Ενεργοποίησε την οψιόν αγοράς του Βάργκας»-Πως εμπλέκεται η ΑΕΚ» (+2 πηγές)"
+   },
+   {
+    "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές θανάτου, όταν έφυγα από την Έβερτον»",
+    "why": "δέθηκε με το θέμα «Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»» (+2 πηγές)"
    }
   ],
-  "errors": [
-   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: The operation was aborted due to timeout",
-   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
-   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: The operation was aborted due to timeout",
-   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: The operation was aborted due to timeout",
-   "gemini gemini-flash-latest: The operation was aborted due to timeout",
-   "gemini gemini-3.5-flash: The operation was aborted due to timeout"
-  ],
-  "foreignJoined": 0,
-  "notSerious": 49,
+  "errors": [],
+  "foreignJoined": 1,
+  "notSerious": 57,
   "foreignOnly": {
-   "candidates": 3,
+   "candidates": 2,
    "kept": 0
   },
-  "wby": {
-   "gemini-flash-lite-latest": 2,
-   "gemini-3.5-flash": 2,
-   "gemini-flash-latest": 2
-  },
   "mode": "write",
-  "queue": 81
+  "queue": 76
  },
  "lastReview": {
   "at": 1798879598885,
