@@ -1,0 +1,76 @@
+{
+ "slug": "aris-hapoel-jerusalem-eurocup-airspace",
+ "img": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Arena_Sto%C5%BEice_%28Ljubljana%2C_SLO%29_2013.jpg/1280px-Arena_Sto%C5%BEice_%28Ljubljana%2C_SLO%29_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "by": "Gremi35",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Arena_Sto%C5%BEice_(Ljubljana,_SLO)_2013.jpg",
+  "what": ""
+ },
+ "sp": "bk",
+ "tag": "gen",
+ "t": "Στον «αέρα» το Άρης - Χάποελ Ιερουσαλήμ λόγω κλεισίματος του εναέριου χώρου στο Ισραήλ",
+ "te": "Aris vs Hapoel Jerusalem in doubt due to airspace closure in Israel",
+ "x": "Αμφίβολη παραμένει η διεξαγωγή της αναμέτρησης του Άρη με τη Χάποελ Ιερουσαλήμ για τη 13η αγωνιστική του Eurocup, την Τρίτη 5/1. Το κλείσιμο του εναέριου χώρου στο Ισραήλ δημιούργησε πρόβλημα στη μετακίνηση της φιλοξενούμενης ομάδας.",
+ "xe": "The match between Aris and Hapoel Jerusalem for the 13th round of the Eurocup on Tuesday 5/1 remains in doubt. The closure of airspace in Israel has created travel issues for the visiting team.",
+ "body": [
+  "Στον «αέρα» βρίσκεται η αναμέτρηση του Άρη απέναντι στη Χάποελ Ιερουσαλήμ, η οποία είναι προγραμματισμένη για την Τρίτη 5/1 στο πλαίσιο της 13ης αγωνιστικής του Eurocup. Η εξέλιξη αυτή οφείλεται στο κλείσιμο του εναέριου χώρου του Ισραήλ, γεγονός που προκάλεσε δυσκολίες στη μετακίνηση του συλλόγου.",
+  "Παρά το πρόβλημα που παρουσιάστηκε, οι Ισραηλινοί εξετάζουν εναλλακτικούς τρόπους εξόδου από τη χώρα ώστε να μπορέσουν να ταξιδέψουν για το παιχνίδι."
+ ],
+ "bodyEn": [
+  "The game between Aris and Hapoel Jerusalem, scheduled for Tuesday 5/1 for the 13th round of the Eurocup, remains in doubt. This situation is due to the closure of Israeli airspace, which created travel problems for the club.",
+  "Despite the issue, the Israeli team is searching for alternative ways to leave the country in order to travel for the match.",
+  "Regarding the Euroleague, Hapoel Tel Aviv holds 9th place with a 10-10 record in 20 games, according to the standings."
+ ],
+ "kw": [
+  "Άρης",
+  "Χάποελ Ιερουσαλήμ",
+  "Eurocup",
+  "μπάσκετ"
+ ],
+ "lk": [
+  {
+   "n": "Ευρωλίγκας",
+   "ne": "Euroleague",
+   "h": "/prognostika/euroleague",
+   "he": "/prognostika/euroleague"
+  },
+  {
+   "n": "Χάποελ Τελ Αβίβ",
+   "ne": "Hapoel Tel Aviv",
+   "h": "/prognostika/metagrafes-euroleague#t-χαποελ-τελ-αβιβ",
+   "he": "/prognostika/metagrafes-euroleague#t-χαποελ-τελ-αβιβ"
+  },
+  {
+   "n": "βαθμολογία Ευρωλίγκας",
+   "ne": "Euroleague standings",
+   "h": "/prognostika/vathmologia-euroleague",
+   "he": "/prognostika/vathmologia-euroleague"
+  }
+ ],
+ "src": [
+  {
+   "n": "to10",
+   "u": "https://www.to10.gr/basket/eurocup/4533157/amfivoli-i-anametrisi-tou-ari-me-ti-chapoel-ierousalim-logo-tis-katastasis-sto-israil/"
+  },
+  {
+   "n": "Metrosport",
+   "u": "https://www.metrosport.gr/chapoel-ieroysalim-anazitei-tropo-exodoy-apo-to-israil-enopsei-toy-agona-me-ton-ari-1338955"
+  }
+ ],
+ "srcT": [
+  "Αμφίβολη η αναμέτρηση του Άρη με τη Χάποελ Ιερουσαλήμ λόγω της κατάστασης στο Ισραήλ",
+  "Χάποελ Ιερουσαλήμ: Αναζητεί τρόπο εξόδου από το Ισραήλ ενόψει του αγώνα με τον Άρη"
+ ],
+ "teams": [
+  "Χάποελ Τελ Αβίβ"
+ ],
+ "keys": [
+  "bk_eu"
+ ],
+ "lg": "Ευρωλίγκα",
+ "d": 1798892945000,
+ "up": 1798897109813,
+ "pr": 2,
+ "checked": 1798897109813
+}

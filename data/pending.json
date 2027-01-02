@@ -1,5 +1,5 @@
 {
- "at": 1798894875537,
+ "at": 1798897109813,
  "apprOk": true,
  "items": [
   {
@@ -599,7 +599,8 @@
    "src": [
     "Eurohoops",
     "BasketNews",
-    "RealGM"
+    "RealGM",
+    "ESPN NBA"
    ],
    "urls": [
     "https://www.eurohoops.net/en/nba-news/2058267/warriors-gm-criticizes-kristaps-porzingis-he-left-us-high-and-dry/",
@@ -995,19 +996,6 @@
    "at": 1798891273298
   },
   {
-   "id": "13mwsv6",
-   "kind": "upd",
-   "t": "Καλαμάτα: Στο στόχαστρο ο Χούλιαν Κουέστα σύμφωνα με δημοσιεύματα",
-   "slug": "kalamata-xoulian-kouesta-metagrafiko-senario",
-   "src": [
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/sto-metagrafiko-stochastro-tis-kalamatas-o-choylian-koyesta-125883"
-   ],
-   "at": 1798891273298
-  },
-  {
    "id": "12fcq52",
    "kind": "new",
    "t": "Μπράιτον - Μάντσεστερ Γιουνάιτεντ Live 02-01-2027 | Premier League",
@@ -1019,49 +1007,6 @@
    "urls": [
     "https://www.gazzetta.gr/football/premier-league/live-mpraiton-mantsester-gioynaitent-perigrafi-02-01-2027",
     "https://www.to10.gr/matchcenter/5795598/"
-   ],
-   "at": 1798893510159
-  },
-  {
-   "id": "16mgq3u",
-   "kind": "new",
-   "t": "Νέο δημοσίευμα για ΠΑΟΚ και Λαπούχοφ",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/neo-dimosievma-gia-paok-kai-lapouchof",
-    "https://www.athletiko.gr/seltik-kai-zenit-ston-antagonismo-toy-paok-gia-lapoychof-125900"
-   ],
-   "at": 1798893510159
-  },
-  {
-   "id": "1uubjjt",
-   "kind": "new",
-   "t": "Αμφίβολη η αναμέτρηση του Άρη με τη Χάποελ Ιερουσαλήμ λόγω της κατάστασης στο Ισραήλ",
-   "slug": "",
-   "src": [
-    "to10",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.to10.gr/basket/eurocup/4533157/amfivoli-i-anametrisi-tou-ari-me-ti-chapoel-ierousalim-logo-tis-katastasis-sto-israil/",
-    "https://www.metrosport.gr/chapoel-ieroysalim-anazitei-tropo-exodoy-apo-to-israil-enopsei-toy-agona-me-ton-ari-1338955"
-   ],
-   "at": 1798893510159
-  },
-  {
-   "id": "1fjvfs9",
-   "kind": "new",
-   "t": "Πώς ο πόλεμος στο Ιράν μπορεί να αλλάξει τα μεταγραφικά δεδομένα στη Super League",
-   "slug": "",
-   "src": [
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/pos-o-polemos-sto-iran-borei-na-allaxei-ta-metagrafika-dedomena-sti-super-league"
    ],
    "at": 1798893510159
   },
@@ -1081,47 +1026,79 @@
    "at": 1798894875537
   },
   {
-   "id": "1lveujv",
+   "id": "1skxsc7",
    "kind": "new",
-   "t": "Alperen Sengun urges Rockets to “grow up” after fourth straight loss",
-   "slug": "",
-   "src": [
-    "Eurohoops",
-    "BasketNews"
-   ],
-   "urls": [
-    "https://www.eurohoops.net/en/nba-news/2058370/alperen-sengun-urges-rockets-to-grow-up-after-fourth-straight-loss/",
-    "https://basketnews.com/news-262275-76ers-knicks-bucks-kelel-ware-trade-interest-four-teams.html"
-   ],
-   "at": 1798894875537
-  },
-  {
-   "id": "1ii69xu",
-   "kind": "new",
-   "t": "Σενάριο επιστροφής του Κουέστα στην Ελλάδα για την Καλαμάτα",
-   "slug": "",
-   "src": [
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899165/podosfairo/senario-epistrofis-tou-kouesta-stin-ellada-gia-tin-kalamata.html"
-   ],
-   "at": 1798894875537
-  },
-  {
-   "id": "szrtx",
-   "kind": "new",
-   "t": "«Η Παρί πιέζει για τον Γιλντίζ – Στα 120 εκατ. ευρώ οι απαιτήσεις της Γιουβέντους» (pic)",
+   "t": "Η ανασκόπηση του Φουρνιέ: Οι «ερυθρόλευκοι» Peaky Blinders και ο… κ@λ@μπαράς Γουόρντ! (pic)",
    "slug": "",
    "src": [
     "to10",
-    "Enwsi"
+    "Eurohoops"
    ],
    "urls": [
-    "https://www.to10.gr/podosfero/serie-a/4533115/i-pari-piezi-gia-ton-gilntiz-sta-120-ekat-evro-i-apetisis-tis-giouventous-pic/",
-    "https://www.enwsi.gr/1899163/podosfairo/i-giouvedous-aperripse-protasi-100-ekat-evro-tis-pari-gia-ton-gildiz.html"
+    "https://www.to10.gr/basket/euroleague/4533199/i-anaskopisi-tou-fournie-i-erythrolefki-peaky-blinders-ke-o-klbaras-gouornt-pic/",
+    "https://www.eurohoops.net/el/euroleague-el-2/2058375/fournie-i-apithani-anartisi-gia-to-2026-me-feta-choriatiki-ke-peaky-blinders/"
    ],
-   "at": 1798894875537
+   "at": 1798897109813
+  },
+  {
+   "id": "1z8krw",
+   "kind": "new",
+   "t": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
+   "slug": "",
+   "src": [
+    "RealGM",
+    "ESPN NBA"
+   ],
+   "urls": [
+    "https://basketball.realgm.com/wiretap/289188/Kevin-Durant-On-Rockets-Losing-Streak-I-Hate-Where-We-Are-Right-Now",
+    "https://www.espn.com/nba/story/_/id/50943205/durant-stresses-urgency-next-game-rockets-skid-hits-4"
+   ],
+   "at": 1798897109813
+  },
+  {
+   "id": "udv7rg",
+   "kind": "new",
+   "t": "ΟΦΗ: Επιστροφή στις προπονήσεις, μπήκαν Θεοδοσουλάκης και Ντίκμαν",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Athletic.gr"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/football/superleague/2599663/ofi-epistrofi-stis-proponiseis-mpikan-theodosoylakis-kai-ntikman",
+    "https://www.athletic.gr/ofi/1072128-ofi-proponithikan-kanonika-ntikman-kai-theodosoulakis/"
+   ],
+   "at": 1798897109813
+  },
+  {
+   "id": "1lrarrt",
+   "kind": "new",
+   "t": "Σέλτικς: Δεν βλέπουν… κανέναν ακόμα και χωρίς Τέιτουμ, στο 14-0 το σερί των νικών",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "Sky Sports",
+    "ESPN NBA"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/nba-news-el/2058303/seltiks-den-vlepoun-kanenan-akoma-ke-choris-teitoum-sto-14-0-to-seri-ton-nikon/",
+    "https://www.skysports.com/football/news/12040/13629324/rangers-vs-celtic-chris-sutton-and-kris-boyd-preview-sundays-old-firm-clash-at-ibrox-live-on-sky-sports",
+    "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight"
+   ],
+   "at": 1798897109813
+  },
+  {
+   "id": "1kda1ap",
+   "kind": "upd",
+   "t": "Τέλος συνεργασίας της Φενέρμπαχτσε με τον Μακσβίτις",
+   "slug": "fenerbahce-maksvytis-rytas-apochorisi",
+   "src": [
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/mpasket/diethni-mpasket/apoxorise-o-maksvitis-apo-ti-fenermpaxtse-analamvanei-ti-ritas-vilnious/"
+   ],
+   "at": 1798897109813
   }
  ]
 }

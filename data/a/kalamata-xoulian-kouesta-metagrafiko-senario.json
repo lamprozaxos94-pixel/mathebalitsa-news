@@ -9,35 +9,30 @@
  },
  "sp": "fb",
  "tag": "rum",
- "t": "Καλαμάτα: Στο στόχαστρο ο Χούλιαν Κουέστα σύμφωνα με δημοσιεύματα",
- "te": "Kalamata: Julian Cuesta on the radar according to reports",
+ "t": "Στο στόχαστρο της Καλαμάτας ο Χουλιάν Κουέστα",
+ "te": "Julian Cuesta targeted by Kalamata",
  "x": "Σύμφωνα με ρεπορτάζ από την Τουρκία, η Καλαμάτα εξετάζει την περίπτωση του Χούλιαν Κουέστα για την ενίσχυση στη θέση του τερματοφύλακα.",
- "xe": "According to reports from Turkey, Kalamata is considering the case of Julian Cuesta to reinforce the goalkeeper position.",
+ "xe": "According to reports from Turkey, Kalamata is considering Julian Cuesta to strengthen its goalkeeper position.",
  "body": [
+  "Σύμφωνα με ρεπορτάζ από την Τουρκία, η Καλαμάτα εξετάζει την περίπτωση του Χούλιαν Κουέστα για την ενίσχυση στη θέση του τερματοφύλακα.",
   "Όπως αναφέρουν δημοσιεύματα από τη γειτονική χώρα, ο 35χρονος Ισπανός γκολκίπερ δεν υπολογίζεται από τον προπονητή της Αντάλιασπορ και αναζητά τον επόμενο σταθμό της καριέρας του. Ο πρώην παίκτης του Άρη αποχώρησε από τη Θεσσαλονίκη το καλοκαίρι του 2025 με προορισμό την ομάδα της [Süper Lig](/prognostika/super-lig), αλλά τη φετινή σεζόν καταγράφει μόλις 2 συμμετοχές σε όλες τις διοργανώσεις.",
   "Βάσει των ίδιων πληροφοριών, ο Κουέστα δεν έχει δηλωθεί στη λίστα του τουρκικού πρωταθλήματος και έχει αποστείλει εξώδικο στην ομάδα του για οφειλόμενα ποσά, επιδιώκοντας τη λύση του συμβολαίου του. Παράλληλα, ο 35χρονος ποδοσφαιριστής εμφανίζεται θετικός στο ενδεχόμενο να επιστρέψει στην Ελλάδα για να αγωνιστεί στη [Super League](/prognostika/super-league).",
   "Στα δεδομένα του συλλόγου, η Καλαμάτα βρίσκεται στην 8η θέση στη [βαθμολογία της Super League](/prognostika/vathmologia-super-league) μετά από 15 αγώνες, έχοντας συγκεντρώσει 19 βαθμούς με ρεκόρ 5-4-6 και τέρματα 22-25."
  ],
  "bodyEn": [
-  "According to reports from the neighboring country, the 35-year-old Spanish goalkeeper is not in Antalyaspor's manager plans and is searching for his next team. The former Aris player left Thessaloniki in the summer of 2025 for the Süper Lig side, but this season he has recorded just 2 appearances across all competitions.",
-  "Based on the same information, Cuesta has not been registered in the Turkish league squad list and has sent a notice to his club regarding unpaid wages, seeking to terminate his contract. At the same time, the 35-year-old footballer is reportedly open to returning to Greece to play in the Super League.",
-  "Regarding the team's record, Kalamata currently occupies 8th place in the Super League standings after 15 matches, having collected 19 points with a 5-4-6 record and 22-25 goals."
+  "According to reports from Turkey, Kalamata is considering Julian Cuesta to strengthen its goalkeeper position.",
+  "As reports from the neighboring country state, the 35-year-old Spanish goalkeeper is not counted upon by the Antalyaspor coach and is looking for the next stop in his career. The former Aris player departed Thessaloniki in the summer of 2025 heading to the Süper Lig team, but this season he records just 2 appearances in all competitions.",
+  "Based on the same information, Cuesta has not been registered in the Turkish league's list and has sent an extrajudicial notice to his team for overdue amounts, seeking the termination of his contract. At the same time, the 35-year-old footballer appears positive about the prospect of returning to Greece to play in the Super League.",
+  "Regarding the club's data, Kalamata is in the 8th position of the Super League standings after 15 matches, having collected 19 points with a 5-4-6 record and 22-25 goals."
  ],
  "kw": [
   "Καλαμάτα",
   "Χούλιαν Κουέστα",
-  "Άρης",
-  "Αντάλιασπορ",
   "Super League",
+  "Αντάλιασπορ",
   "μεταγραφές"
  ],
  "lk": [
-  {
-   "n": "Μεταγραφές Καλαμάτα",
-   "ne": "Kalamata Transfers",
-   "h": "/prognostika/metagrafes-super-league#t-καλαματα",
-   "he": "/prognostika/metagrafes-super-league#t-καλαματα"
-  },
   {
    "n": "Süper Lig",
    "ne": "Süper Lig",
@@ -49,16 +44,27 @@
    "ne": "Super League",
    "h": "/prognostika/super-league",
    "he": "/prognostika/super-league"
+  },
+  {
+   "n": "βαθμολογία της Super League",
+   "ne": "Super League standings",
+   "h": "/prognostika/vathmologia-super-league",
+   "he": "/prognostika/vathmologia-super-league"
   }
  ],
  "src": [
   {
    "n": "Novasports",
    "u": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320871/kalamata-sto-stoxastro-proin-gkolkiper-tou-ari/"
+  },
+  {
+   "n": "Athletiko",
+   "u": "https://www.athletiko.gr/sto-metagrafiko-stochastro-tis-kalamatas-o-choylian-koyesta-125883"
   }
  ],
  "srcT": [
-  "Καλαμάτα: Στο στόχαστρο πρώην γκολκίπερ του Άρη!"
+  "Καλαμάτα: Στο στόχαστρο πρώην γκολκίπερ του Άρη!",
+  "«Στο μεταγραφικό στόχαστρο της Καλαμάτας ο Χουλιάν Κουέστα»"
  ],
  "teams": [
   "Καλαμάτα"
@@ -70,6 +76,7 @@
  "lg": "Super League",
  "d": 1798886820000,
  "up": 1798890930242,
- "pr": 1,
- "checked": 1798890930242
+ "mod": 1798897109813,
+ "pr": 2,
+ "checked": 1798897109813
 }
