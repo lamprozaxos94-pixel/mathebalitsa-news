@@ -1,5 +1,5 @@
 {
- "at": 1798916511420,
+ "at": 1798918035170,
  "apprOk": true,
  "items": [
   {
@@ -438,8 +438,7 @@
     "to10",
     "Athletiko",
     "Enwsi",
-    "Novasports",
-    "BBC Sport"
+    "Novasports"
    ],
    "urls": [
     "https://www.to10.gr/podosfero/premier-league/4533463/i-proti-emfanisi-tou-rafa-beniteth-os-proponitis-tis-ipsouits-vlepi-to-mats-me-tin-arsenal-pic/",
@@ -647,8 +646,7 @@
    "src": [
     "ΕΡΤ Sports",
     "Eurohoops",
-    "to10",
-    "Novasports"
+    "to10"
    ],
    "urls": [
     "https://www.ertsports.gr/mpasket/gbl/trinkieri-pleon-to-peristeri-den-mporei-na-xaraktiristei-omada-ekpliksi-na-efarmosoume-to-plano-mas/",
@@ -744,8 +742,7 @@
     "ΕΡΤ Sports",
     "Athletiko",
     "to10",
-    "Athletic.gr",
-    "Sportal"
+    "Athletic.gr"
    ],
    "urls": [
     "https://www.ertsports.gr/podosfairo/serie-a/syntrivi-gia-tin-latsio-tou-manda-apo-tin-fiorentina/",
@@ -797,8 +794,7 @@
     "to10",
     "Eurohoops",
     "Athletiko",
-    "Sportal",
-    "BasketNews"
+    "Sportal"
    ],
    "urls": [
     "https://www.gazzetta.gr/basketball/euroleague/2599710/armani-milano-anisyhia-me-rait",
@@ -880,12 +876,10 @@
    "t": "Χάποελ Τελ Αβίβ: Φυγάδευσαν τους παίκτες εν μέσω βομβαρδισμών",
    "slug": "",
    "src": [
-    "Metrosport",
-    "Eurohoops"
+    "Metrosport"
    ],
    "urls": [
-    "https://www.metrosport.gr/chapoel-tel-aviv-fygadeysan-toys-paiktes-en-meso-vomvardismon-1338945",
-    "https://www.eurohoops.net/en/euroleague/2058457/scariolo-on-the-situation-in-israel-everyone-here-knows-what-to-do/"
+    "https://www.metrosport.gr/chapoel-tel-aviv-fygadeysan-toys-paiktes-en-meso-vomvardismon-1338945"
    ],
    "at": 1798916511420
   },
@@ -895,14 +889,10 @@
    "t": "Ποτσετίνο: «Δύσκολος ο Ιανουάριος, ψάχνουμε το κατάλληλο προφίλ»",
    "slug": "",
    "src": [
-    "Novasports",
-    "Sky Sports",
-    "BBC Sport"
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15321265/potsetino-dyskolos-o-ianouarios-psaxnoume-to-katallilo-profil/",
-    "https://www.skysports.com/football/news/12040/13629398/man-utd-defensive-problems-why-mauricio-pochettino-needs-january-reinforcements-after-brighton-defeat",
-    "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss"
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15321265/potsetino-dyskolos-o-ianouarios-psaxnoume-to-katallilo-profil/"
    ],
    "at": 1798916511420
   },
@@ -931,6 +921,64 @@
     "https://www.ertsports.gr/omades/real-madritis/xanei-to-ypoloipo-tis-sezon-o-entrik/"
    ],
    "at": 1798916511420
+  },
+  {
+   "id": "iwixlq",
+   "kind": "new",
+   "t": "Αγωνία για Ράιτ!",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15321592/agonia-gia-rait/",
+    "https://www.eurohoops.net/en/proa/2058463/milan-edges-varese-but-loses-moses-wright-to-injury/"
+   ],
+   "at": 1798918035170
+  },
+  {
+   "id": "1cc26o2",
+   "kind": "new",
+   "t": "Ομπραντόιρο - Βαλένθια 101-99: Ήττα για τις «Νυχτερίδες»",
+   "slug": "",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/mpasket-ispania/2599734/omprantoiro-balenthia-101-99-itta-gia-tis-nyhterides"
+   ],
+   "at": 1798918035170
+  },
+  {
+   "id": "1izkf7m",
+   "kind": "new",
+   "t": "Knicks reportedly enter trade talks for long-time Lakers target",
+   "slug": "",
+   "src": [
+    "BasketNews",
+    "RealGM"
+   ],
+   "urls": [
+    "https://basketnews.com/news-262283-knicks-hold-trade-talks-with-pelicans-over-long-time-lakers-trade-target.html",
+    "https://basketball.realgm.com/wiretap/289190/Knicks-Pelicans-Have-Held-Exploratory-Discussions-For-Herb-Jones-Yves-Missi-Karlo-Matkovic"
+   ],
+   "at": 1798918035170
+  },
+  {
+   "id": "1anvorp",
+   "kind": "new",
+   "t": "Αντίπαλοι ΑΕΚ: Με ανατροπή μπήκε στο 2027 η Ρόμα – Λύγισε τη Φροζινόνε και πλησίασε τη Λάτσιο!",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899288/aek/aek-podosfairo/adipaloi-aek-me-anatropi-bike-sto-2027-i-roma-lygise-ti-frozinone-kai-plisiase-ti-latsio.html",
+    "https://www.ertsports.gr/podosfairo/serie-a/me-anatropi-mpike-to-2027-gia-tin-kaliari/"
+   ],
+   "at": 1798918035170
   }
  ]
 }
