@@ -171,7 +171,7 @@ function check(A, srcText, ourText, allowed) {
 
 // ---------- 5β) 🖼 εικόνα θέματος (26/12): γήπεδο/κλειστό της ομάδας από Wikimedia Commons, ΜΟΝΟ ελεύθερη άδεια, με δημιουργό + άδεια ----------
 // (ΟΧΙ πρόσωπα — μόνο χώροι/γήπεδα). Κρυφή μνήμη στο data/img-cache.json ώστε να μη ρωτάμε ξανά τα ίδια.
-function NOPE_LATE(x) { return /graffit|mural|ultra[s ]|hooligan|tifo|pyro|flare|choreo|street[ _-]?art|gate[ _-]?\d|entrance|θύρα|supporters|vandal|riot/i.test(decodeURIComponent(String((x && (x.src || x.u)) || ""))); } // 2/1: όχι οπαδικά/γκράφιτι
+function NOPE_LATE(x) { return /graffit|mural|ultra[s ]|hooligan|tifo|choreo|street[ _-]?art|gate[ _-]?\d|entrance|θύρα|supporters|vandal|riot/i.test(decodeURIComponent(String((x && (x.src || x.u)) || ""))); } // 2/1: όχι οπαδικά/γκράφιτι
 const IMGC = Object.fromEntries(Object.entries(rd("data/img-cache.json", {})).filter(([k, v]) => v && !/^(fb|bk):/.test(k)).map(([k, v]) => [k, Array.isArray(v) ? v.filter((x) => !NOPE_LATE(x)) : v])), WUA = { "user-agent": "MatheBalitsaNews/1.0 (https://mathebalitsa.gr; info.mathebalitsa@gmail.com)" };
 const WST = {}; // μετρητής απαντήσεων Wikimedia (για το report)
 const WJ = async (u) => { for (let i = 0; i < 4; i++) { try { const r = await fetch(u, { headers: WUA, signal: AbortSignal.timeout(15000) }); WST[r.status] = (WST[r.status] || 0) + 1;
@@ -181,7 +181,7 @@ const FREE = /^(cc[ -]?by|cc[ -]?by[ -]?sa|cc0|public domain|pd|attribution|gfdl
 // 🖼 26/12 (β): ΕΝΑΛΛΑΓΕΣ. Για κάθε ομάδα κρατάμε ΠΟΛΛΕΣ φωτογραφίες του γηπέδου/κλειστού της (από μακριά, από ψηλά, μέσα, ώρα αγώνα)
 // + γενικές φωτογραφίες αγωνιστικών χώρων ανά άθλημα. Η ίδια φωτογραφία δεν ξαναμπαίνει σε πρόσφατο άρθρο· κάποια άρθρα βγαίνουν ΧΩΡΙΣ φωτογραφία
 // (μόνο τα χρώματά μας). ΟΧΙ κοντινά πορτρέτα, σήματα, χάρτες, φανέλες.
-const NOPE = /graffit|mural|ultra[s ]|hooligan|tifo|pyro|flare|choreo|street[ _-]?art|gate[ _-]?\d|entrance|θύρα|supporters|fans?[ _]|banner|sticker|vandal|riot|volleyball|handball|rugby|portrait|headshot|selfie|close[- ]?up|signing|autograph|press[ _]conference|logo|crest|badge|emblem|wappen|escudo|\bkit\b|jersey|shirt|\bmap\b|diagram|plan\b|ticket|\.svg$|\.png$|\.gif$|\.tiff?$/i;
+const NOPE = /graffit|mural|ultra[s ]|hooligan|tifo|choreo|street[ _-]?art|gate[ _-]?\d|entrance|θύρα|supporters|fans?[ _]|banner|sticker|vandal|riot|volleyball|handball|rugby|portrait|headshot|selfie|close[- ]?up|signing|autograph|press[ _]conference|logo|crest|badge|emblem|wappen|escudo|\bkit\b|jersey|shirt|\bmap\b|diagram|plan\b|ticket|\.svg$|\.png$|\.gif$|\.tiff?$/i;
 const fileInfo = (ii, title, what) => { if (!/\.(jpe?g|png|webp)$/i.test(String(title || ""))) return null; /* 1/1: μόνο φωτογραφίες (όχι ήχος .ogg, βίντεο, pdf, svg) */ const md = ii?.extmetadata || {}, lic = String(md.LicenseShortName?.value || "").trim();
   let by = String(md.Artist?.value || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(); const am = by.match(/No machine-readable author provided\.?\s*(\S+)\s+assumed/i); if (am) by = am[1]; by = by.replace(/\s*\(.*$/, "").slice(0, 50).trim(); // καθαρό όνομα δημιουργού
   if (!ii?.thumburl || !FREE.test(lic) || /fair use|non-free/i.test(lic) || NOPE.test(title) || NOPE.test(String(md.ImageDescription?.value || "").replace(/<[^>]+>/g, " ")) || (ii.width && ii.height && (ii.width < 1000 || ii.height > ii.width * 1.05))) return null;
