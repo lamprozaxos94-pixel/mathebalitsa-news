@@ -1,145 +1,7 @@
 {
- "at": 1798905811558,
+ "at": 1798909381366,
  "apprOk": true,
  "items": [
-  {
-   "id": "6toyv2",
-   "kind": "new",
-   "t": "Βογιατζάκης: «Τρεις βασικοί άξονες οδήγησαν τον ΟΦΗ στις ιστορικές επιτυχίες»",
-   "slug": "",
-   "src": [
-    "Athletic.gr"
-   ],
-   "urls": [
-    "https://www.athletic.gr/ofi/1072041-bogiatzakis-treis-basikoi-axones-odigisan-ton-ofi-stis-istorikes-epituchies/"
-   ],
-   "at": 1798819966535
-  },
-  {
-   "id": "1m8t93v",
-   "kind": "new",
-   "t": "Ολυμπιακός: Τιμωρία στη Φορταλέζα για τον Γκουστάβο Μάνσα",
-   "slug": "",
-   "src": [
-    "Sportime"
-   ],
-   "urls": [
-    "https://sportime.gr/podosfairo/olimpiakos-timoria-sti-fortaleza-gia-ton-gkoustavo-mansa"
-   ],
-   "at": 1798819966535
-  },
-  {
-   "id": "1maskc1",
-   "kind": "new",
-   "t": "Επίσημα ο Γκαλμπιάτι στην Μπαρτσελόνα",
-   "slug": "",
-   "src": [
-    "Athletic.gr",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.athletic.gr/basket/1072047-episima-o-gkalmpiati-stin-mpartselona/",
-    "https://www.ertsports.gr/mpasket/episima-o-gkalmpiati-stin-mpartselona/"
-   ],
-   "at": 1798821582846
-  },
-  {
-   "id": "lz16g5",
-   "kind": "new",
-   "t": "ΠΑΟΚ: Ανταγωνισμός από το εξωτερικό για Χόρχε Πόμπο",
-   "slug": "",
-   "src": [
-    "Sportime",
-    "Novasports"
-   ],
-   "urls": [
-    "https://sportime.gr/podosfairo/paok-antagonismos-apo-to-exoteriko-gia-chorche-pompo",
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319911/panathinaikos-kai-paok-gia-pompo/"
-   ],
-   "at": 1798821582846
-  },
-  {
-   "id": "eukewr",
-   "kind": "new",
-   "t": "Αργεί η επιστροφή του Φαν Ντάικ",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319844/argei-i-epistrofi-tou-fan-ntaik/",
-    "https://www.metrosport.gr/euroleague-argei-i-epistrofi-ton-agonon-sto-israil-ti-ischyei-gia-panathinaiko-kai-olympiako-1338930"
-   ],
-   "at": 1798821582846
-  },
-  {
-   "id": "1xx4xbp",
-   "kind": "new",
-   "t": "Ταπεινός ο Ιφί: «Ξέρω ότι είμαι καλύτερος από πολλούς παίκτες του NBA»",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.sportal.gr/basket/article/tapeinos-o-ifi-xero-oti-eimai-kalyteros-apo-pollous-paiktes-tou-nba",
-    "https://www.ertsports.gr/mpasket/ifi-ksero-oti-eimai-pragmatika-kalyteros-apo-pollous-paiktes-tou-nba/"
-   ],
-   "at": 1798821582846
-  },
-  {
-   "id": "o8msgf",
-   "kind": "new",
-   "t": "«Παγώνια» για Ευρώπη!",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15316749/pagonia-gia-eyropi/"
-   ],
-   "at": 1798822873163
-  },
-  {
-   "id": "1b9cun1",
-   "kind": "new",
-   "t": "Παναθηναϊκός: Το «ντόμινο» που μπορεί να προκαλέσει η μεταγραφή του Εμπεμπά! – Τα χρήματα ανά θέση",
-   "slug": "",
-   "src": [
-    "Ola Prasina 1908"
-   ],
-   "urls": [
-    "https://olaprasina1908.gr/%cf%80%ce%bf%ce%b4%cf%8c%cf%83%cf%86%ce%b1%ce%b9%cf%81%ce%bf/panathinaikos-to-ntomino-pou-borei-na-prokalesei-i-metagrafi-tou-ebeba-ta-chrimata-ana-thesi/"
-   ],
-   "at": 1798822873163
-  },
-  {
-   "id": "mcouso",
-   "kind": "new",
-   "t": "Υπογράφηκε το deal για την πώληση των Λέικερς!",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319946/ypografike-to-deal-gia-tin-polisi-ton-leikers/"
-   ],
-   "at": 1798822873163
-  },
-  {
-   "id": "1fk03fs",
-   "kind": "new",
-   "t": "Παναθηναϊκός: Τι αλλάζει στα μεταγραφικά από σήμερα!",
-   "slug": "",
-   "src": [
-    "Ola Prasina 1908"
-   ],
-   "urls": [
-    "https://olaprasina1908.gr/%ce%b5%ce%be%ce%ac%cf%83%cf%84%ce%b5%cf%81%ce%bf%cf%82/panathinaikos-ti-allazei-sta-metagrafika-apo-simera/"
-   ],
-   "at": 1798822873163
-  },
   {
    "id": "1ixtx3p",
    "kind": "new",
@@ -404,16 +266,16 @@
    "t": "EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή",
    "slug": "",
    "src": [
-    "Novasports",
-    "Sportal",
     "Enwsi",
     "Athletiko",
-    "ΕΡΤ Sports"
+    "ΕΡΤ Sports",
+    "Sportal",
+    "Novasports"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320859/ntoumpai-bc-pithani-epistrofi-sti-vosnia-logo-tis-empolemis-katastasis-sti-mesi-anatoli/",
-    "https://www.sportal.gr/basket/article/kai-i-ntoubai-ston-aera-logo-ton-exelixeon-sti-mesi-anatoli-anoichto-to-senario-metakomisis-sti-vosnia",
-    "https://www.enwsi.gr/1899169/basket/metamesonyktia-epicheirisi-apomakrynsis-tis-chapoel-tel-aviv-to-plano-diafygis-apo-to-israil.html"
+    "https://www.enwsi.gr/1899169/basket/metamesonyktia-epicheirisi-apomakrynsis-tis-chapoel-tel-aviv-to-plano-diafygis-apo-to-israil.html",
+    "https://www.athletiko.gr/ta-dedomena-gia-to-final-four-tis-euroleague-i-anisychia-gia-to-ampoy-ntampi-kai-o-polemos-sti-mesi-anatoli-125884",
+    "https://www.ertsports.gr/mpasket/eurocup/avevaii-i-dieksagogi-tis-anametrisis-tou-ari-me-ti-xapoel-ierousalim-logo-tis-entasis-sti-mesi-anatoli/"
    ],
    "at": 1798873269746
   },
@@ -545,7 +407,8 @@
    "slug": "",
    "src": [
     "Athletiko",
-    "to10"
+    "to10",
+    "Novasports"
    ],
    "urls": [
     "https://www.athletiko.gr/notighcham-forest-foulam-live-02-01-27-125833",
@@ -672,7 +535,6 @@
     "to10",
     "Athletic.gr",
     "Athletiko",
-    "Sky Sports",
     "Novasports"
    ],
    "urls": [
@@ -723,11 +585,14 @@
    "slug": "",
    "src": [
     "Novasports",
-    "Gazzetta"
+    "Gazzetta",
+    "Eurohoops",
+    "to10"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15321148/skariolo-mpainoume-kai-vgainoume-apo-to-katafygio-feygoume-apo-to-israil/",
-    "https://www.gazzetta.gr/basketball/euroleague/2599675/skariolo-prepei-na-pigainoerhomaste-sto-katafygio-molis-ginei-dynato"
+    "https://www.gazzetta.gr/basketball/euroleague/2599675/skariolo-prepei-na-pigainoerhomaste-sto-katafygio-molis-ginei-dynato",
+    "https://www.eurohoops.net/el/euroleague-el-2/2058431/skariolo-pigenoerchomaste-sta-katafigia-molis-katasti-dinato-tha-figoume-apo-ti-chora/"
    ],
    "at": 1798900777648
   },
@@ -913,7 +778,7 @@
     "Athletiko"
    ],
    "urls": [
-    "https://sportime.gr/podosfairo/olimpiakos-panathinaikos-senario-gia-roumpen-vargkas?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://sportime.gr/podosfairo/olimpiakos-panathinaikos-senario-gia-roumpen-vargkas",
     "https://www.athletiko.gr/panathinaikos-kai-olympiakos-endiaferontai-gia-ton-vargkas-125902"
    ],
    "at": 1798905811558
@@ -934,6 +799,68 @@
     "https://www.ertsports.gr/podosfairo/bundesliga/mporousia-ntortmount-anypomonoume-na-doume-to-podosfairo-tou-ntelia-to-2027/"
    ],
    "at": 1798905811558
+  },
+  {
+   "id": "10jnwz8",
+   "kind": "new",
+   "t": "Ηρακλής: Πρώτη προπόνηση στο 2027",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15321407/iraklis-proti-proponisi-sto-2027/",
+    "https://www.ertsports.gr/omades/panathinaikos/proti-proponisi-gia-to-2027-gia-tous-prasinous/"
+   ],
+   "at": 1798909381366
+  },
+  {
+   "id": "16qdm0i",
+   "kind": "new",
+   "t": "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ – Έρχεται στην Ελλάδα για υπογραφές",
+   "slug": "",
+   "src": [
+    "to10",
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.to10.gr/podosfero/superleague/4533511/panetolikos-eklise-ton-leantro-sour-erchete-stin-ellada-gia-ypografes/",
+    "https://www.gazzetta.gr/football/superleague/2599670/panaitolikos-ekleise-ton-leantor-soyr"
+   ],
+   "at": 1798909381366
+  },
+  {
+   "id": "npqp4v",
+   "kind": "new",
+   "t": "Φενέρμπαχτσε - Γαλατάσαραϊ 93-80: Πήραν το ντέρμπι οι γηπεδούχοι",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/mpasket-toyrkia/2599680/fenermpahtse-galatasarai-93-80-piran-ntermpi-oi-gipedoyhoi",
+    "https://www.eurohoops.net/en/tbl/2058443/horton-tucker-drops-34-as-fenerbahce-defeats-galatasaray/"
+   ],
+   "at": 1798909381366
+  },
+  {
+   "id": "1eiwwy6",
+   "kind": "new",
+   "t": "Συντριβή για την Λάτσιο του Μανδά από την Φιορεντίνα",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "Athletiko",
+    "to10"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/podosfairo/serie-a/syntrivi-gia-tin-latsio-tou-manda-apo-tin-fiorentina/",
+    "https://www.athletiko.gr/i-fiorentina-evale-telos-sto-aittito-tis-latsio-podariko-me-to-aristero-gia-ton-manda-125922",
+    "https://www.to10.gr/podosfero/serie-a/4533505/fiorentina-latsio-5-2-emfatiki-viola-ypochreosan-tin-omada-tou-manda-stin-proti-tis-itta/"
+   ],
+   "at": 1798909381366
   }
  ]
 }

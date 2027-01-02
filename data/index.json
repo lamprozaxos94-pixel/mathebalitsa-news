@@ -1,6 +1,196 @@
 {
  "items": [
   {
+   "slug": "sto-stoxastro-tis-fiorentina-o-kostas-tsimikas",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Anfield_Stadium.jpg/1280px-Anfield_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Vojta.zurek",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Anfield_Stadium.jpg",
+    "what": "Άνφιλντ"
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Στο στόχαστρο της Φιορεντίνα ο Κώστας Τσιμίκας",
+   "te": "Fiorentina targeting Liverpool left-back Kostas Tsimikas",
+   "x": "Ο Κώστας Τσιμίκας αποτελεί τον βασικό μεταγραφικό στόχο της Φιορεντίνα για την ενίσχυση στο αριστερό άκρο της άμυνας ενόψει Ιανουαρίου.",
+   "xe": "Kostas Tsimikas is Fiorentina's main transfer target for the left-back position in January.",
+   "kw": [
+    "Κώστας Τσιμίκας",
+    "Φιορεντίνα",
+    "Λίβερπουλ",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "Φιορεντίνα",
+     "ne": "Fiorentina",
+     "h": "/prognostika/metagrafes-serie-a#t-φιορεντινα",
+     "he": "/prognostika/metagrafes-serie-a#t-φιορεντινα"
+    },
+    {
+     "n": "Λίβερπουλ",
+     "ne": "Liverpool",
+     "h": "/prognostika/metagrafes-premier-league#t-λιβερπουλ",
+     "he": "/prognostika/metagrafes-premier-league#t-λιβερπουλ"
+    },
+    {
+     "n": "Premier League",
+     "ne": "Premier League",
+     "h": "/prognostika/premier-league",
+     "he": "/prognostika/premier-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899211/podosfairo/i-fioredina-thelei-ton-tsimika.html"
+    },
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/podosfairo/article/sto-proskinio-i-fiorentina-gia-ton-tsimika-ti-ischyei-me-ti-liverpoul-pic"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/thelei-tsimika-i-fiorentina-i-stasi-tis-liverpoyl-kai-oi-enallaktikes-125904"
+    }
+   ],
+   "srcT": [
+    "Η Φιορεντίνα θέλει τον Τσιμίκα",
+    "«Στο προσκήνιο η Φιορεντίνα για τον Τσιμίκα – Τι ισχύει με τη Λίβερπουλ»",
+    "Θέλει Τσιμίκα η Φιορεντίνα – Η στάση της Λίβερπουλ και οι εναλλακτικές"
+   ],
+   "teams": [
+    "Λίβερπουλ",
+    "Φιορεντίνα"
+   ],
+   "keys": [
+    "pl",
+    "sa"
+   ],
+   "lg": "Premier League",
+   "d": 1798900237000,
+   "up": 1798909381366,
+   "pr": 3,
+   "checked": 1798909381366
+  },
+  {
+   "slug": "exi-eyropaikoi-syllogoi-sto-kynigi-toy-tetei",
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Έξι ευρωπαϊκοί σύλλογοι κοιτούν τον Τετέι του Παναθηναϊκού",
+   "te": "Six European clubs watching Panathinaikos striker Tetei",
+   "x": "Σύμφωνα με δημοσίευμα, έξι σύλλογοι από την Ευρώπη παρακολουθούν τον Ανδρέα Τετέι του Παναθηναϊκού, χωρίς ωστόσο να υπάρχει επίσημη πρόταση.",
+   "xe": "According to reports, six European clubs are monitoring Panathinaikos striker Andreas Tetei, while no official bid has been made yet.",
+   "kw": [
+    "Τετέι",
+    "Παναθηναϊκός",
+    "μεταγραφές",
+    "Άγιαξ",
+    "Λεβερκούζεν"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Παναθηναϊκός",
+     "ne": "Panathinaikos Transfers",
+     "h": "/prognostika/metagrafes-euroleague#t-παναθηναικος",
+     "he": "/prognostika/metagrafes-euroleague#t-panathinaikos"
+    },
+    {
+     "n": "Μεταγραφές Άγιαξ",
+     "ne": "Ajax Transfers",
+     "h": "/prognostika/metagrafes-eredivisie#t-αγιαξ",
+     "he": "/prognostika/metagrafes-eredivisie#t-ajax"
+    }
+   ],
+   "src": [
+    {
+     "n": "Ola Prasina 1908",
+     "u": "https://olaprasina1908.gr/%cf%80%ce%bf%ce%b4%cf%8c%cf%83%cf%86%ce%b1%ce%b9%cf%81%ce%bf/exi-evropaikoi-syllogoi-sto-kynigi-tou-tetei/"
+    }
+   ],
+   "srcT": [
+    "Έξι ευρωπαϊκοί σύλλογοι στο «κυνήγι» του Τετέι!"
+   ],
+   "teams": [
+    "Παναθηναϊκός",
+    "Παναθηναϊκός",
+    "Λεβερκούζεν",
+    "Άγιαξ"
+   ],
+   "keys": [
+    "bk_eu",
+    "bk_gr",
+    "bl"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798900764000,
+   "up": 1798909381366,
+   "pr": 1,
+   "checked": 1798909381366
+  },
+  {
+   "slug": "ntourant-miso-tin-katastasi-itta-gia-toys-rokets",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Dallas_November_2018_2_%28American_Airlines_Center%29.jpg/1280px-Dallas_November_2018_2_%28American_Airlines_Center%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Michael Barera",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Dallas_November_2018_2_(American_Airlines_Center).jpg",
+    "what": "American Airlines Center"
+   },
+   "sp": "bk",
+   "tag": "res",
+   "t": "Ντουράντ: «Μισώ την κατάσταση», ήττα για τους Ρόκετς",
+   "te": "Durant: 'I Hate Where We Are', Rockets Lose",
+   "x": "Οι Χιούστον Ρόκετς γνώρισαν την τέταρτη διαδοχική ήττα τους με 114-104 εντός έδρας από τους Ντάλας Μάβερικς, με τον Κέβιν Ντουράντ να εκφράζει την έντονη απογοήτευσή του.",
+   "xe": "The Houston Rockets suffered their fourth straight loss, 114-104 at home to the Dallas Mavericks, with Kevin Durant expressing deep frustration.",
+   "kw": [
+    "Κέβιν Ντουράντ",
+    "Χιούστον Ρόκετς",
+    "Ντάλας Μάβερικς",
+    "NBA"
+   ],
+   "sc": "114-104",
+   "h": "Χιούστον Ρόκετς",
+   "a": "Ντάλας Μάβερικς",
+   "lk": [
+    {
+     "n": "Χιούστον Ρόκετς",
+     "ne": "Houston Rockets",
+     "h": "/prognostika/metagrafes-nba#t-χιουστον-ροκετς",
+     "he": "/prognostika/metagrafes-nba#t-χιουστον-ροκετς"
+    },
+    {
+     "n": "Ντάλας Μάβερικς",
+     "ne": "Dallas Mavericks",
+     "h": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς",
+     "he": "/prognostika/metagrafes-nba#t-νταλας-μαβερικς"
+    }
+   ],
+   "src": [
+    {
+     "n": "RealGM",
+     "u": "https://basketball.realgm.com/wiretap/289188/Kevin-Durant-On-Rockets-Losing-Streak-I-Hate-Where-We-Are-Right-Now"
+    }
+   ],
+   "srcT": [
+    "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'"
+   ],
+   "teams": [
+    "Χιούστον Ρόκετς",
+    "Ντάλας Μάβερικς"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798893412000,
+   "up": 1798909381366,
+   "pr": 1,
+   "checked": 1798909381366
+  },
+  {
    "slug": "sakil-o-nil-giokis-leikers",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1280px-Crypto.com_Arena_exterior_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3776,211 +3966,7 @@
    "up": 1798747271622,
    "pr": 1,
    "checked": 1798747271622
-  },
-  {
-   "slug": "panathinaikos-konta-se-mpewpa-me-7-ekat-evro",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Apostolos-nikolaidis.JPG/1280px-Apostolos-nikolaidis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Jamppa4720",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Apostolos-nikolaidis.JPG",
-    "what": "Γήπεδο Απόστολος Νικολαΐδης"
-   },
-   "sp": "fb",
-   "tag": "tr",
-   "t": "Παναθηναϊκός: Στην τελική ευθεία για Μπεμπά με 7 εκατ. ευρώ",
-   "te": "Panathinaikos close to deal for Mbemba for 7 million euros",
-   "x": "Ο Παναθηναϊκός βρίσκεται σε προχωρημένες διαπραγματεύσεις για την απόκτηση του 24χρονου Μπεμπά από τη Σαρλερουά, με το κόστος της συμφωνίας να φτάνει τα 7 εκατ. ευρώ.",
-   "xe": "Panathinaikos is in advanced negotiations to sign 24-year-old Mbemba from Charleroi, with the deal estimated at 7 million euros.",
-   "kw": [
-    "Παναθηναϊκός",
-    "Μπεμπά",
-    "Σαρλερουά",
-    "μεταγραφές",
-    "Super League"
-   ],
-   "lk": [
-    {
-     "n": "Παναθηναϊκός",
-     "ne": "Panathinaikos",
-     "h": "/prognostika/metagrafes-super-league#t-παναθηναικος",
-     "he": "/prognostika/metagrafes-super-league#t-παναθηναικος"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "βαθμολογίας",
-     "ne": "standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/transfert-news/aggizei-ton-mpempa-o-panathinaikos-oi-leptomereies-tou-deal-kai-o-deyteros-ekstrem/"
-    }
-   ],
-   "srcT": [
-    "“Αγγίζει” τον Μπεμπά ο Παναθηναϊκός – Οι λεπτομέρειες του deal και ο… δεύτερος εξτρέμ"
-   ],
-   "teams": [
-    "Παναθηναϊκός",
-    "Παναθηναϊκός",
-    "Παναθηναϊκός"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798736160000,
-   "up": 1798746127772,
-   "pr": 1,
-   "checked": 1798746127772
-  },
-  {
-   "slug": "iraklis-apoxairetismos-valter-matsari",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kaftanzoglio_west_stand.jpg/1280px-Kaftanzoglio_west_stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Hansi667",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Kaftanzoglio_west_stand.jpg",
-    "what": "Καυτανζόγλειο Εθνικό Στάδιο"
-   },
-   "sp": "fb",
-   "tag": "tr",
-   "t": "Ηρακλής: Το αποχαιρετιστήριο μήνυμα του Βάλτερ Ματσάρι",
-   "te": "Iraklis: Walter Mazzarri's farewell message",
-   "x": "Ο Βάλτερ Ματσάρι αποχαιρέτησε τον Ηρακλή και τους φιλάθλους του, εκφράζοντας την ευγνωμοσύνη του για τη στήριξη που έλαβε στη Θεσσαλονίκη.",
-   "xe": "Walter Mazzarri bid farewell to Iraklis and its supporters, expressing gratitude for the backing he received in Thessaloniki.",
-   "kw": [
-    "Ηρακλής",
-    "Βάλτερ Ματσάρι",
-    "Σεμπαστιάν Μέντες",
-    "Super League"
-   ],
-   "lk": [
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "Βαθμολογία Super League",
-     "ne": "Super League Standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    },
-    {
-     "n": "Μεταγραφές Super League",
-     "ne": "Super League Transfers",
-     "h": "/prognostika/metagrafes-super-league",
-     "he": "/prognostika/metagrafes-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/uncategorized/article/to-apochairetistirio-minyma-tou-matsari"
-    }
-   ],
-   "srcT": [
-    "Το αποχαιρετιστήριο μήνυμα του Ματσάρι"
-   ],
-   "teams": [
-    "Ηρακλής",
-    "Ηρακλής"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Basket League",
-   "d": 1798743375000,
-   "up": 1798746127772,
-   "pr": 1,
-   "checked": 1798746127772
-  },
-  {
-   "slug": "olympiacos-roger-hinojosa-mundo-deportivo",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal_crop.jpg/1280px-Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "TodorBozhinov",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal_crop.jpg",
-    "what": "Στάδιο «Γεώργιος Καραϊσκάκης»"
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Ολυμπιακός: Επιμένει για τον Ρότζερ Ινόχο σύμφωνα με τη Mundo Deportivo",
-   "te": "Olympiacos keeps pushing for Roger Hinojosa according to Mundo Deportivo",
-   "x": "Η Mundo Deportivo αποκαλύπτει πως ο Ολυμπιακός διατηρεί έντονο ενδιαφέρον για την απόκτηση του Ρότζερ Ινόχο από την Εσπανιόλ.",
-   "xe": "According to a report by Spanish newspaper Mundo Deportivo, Olympiacos continues its effort to sign Roger Hinojosa from Espanyol.",
-   "kw": [
-    "Ολυμπιακός",
-    "Ρότζερ Ινόχο",
-    "Εσπανιόλ",
-    "Mundo Deportivo",
-    "Super League"
-   ],
-   "lk": [
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiacos",
-     "h": "/prognostika/metagrafes-super-league#t-ολυμπιακος",
-     "he": "/prognostika/metagrafes-super-league#t-ολυμπιακος"
-    },
-    {
-     "n": "Εσπανιόλ",
-     "ne": "Espanyol",
-     "h": "/prognostika/metagrafes-la-liga#t-εσπανιολ",
-     "he": "/prognostika/metagrafes-la-liga#t-εσπανιολ"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/podosfero/superleague/4531837/mundo-deportivo-epimeni-o-olybiakos-gia-inocho-pic/"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2599407/olympiakos-epimenei-gia-ton-rotzer-inoho-symfona-me-ti-mundo-deportivo"
-    }
-   ],
-   "srcT": [
-    "Mundo Deportivo: «Επιμένει ο Ολυμπιακός για Ινόχο» (pic)",
-    "Ολυμπιακός: Επιμένει για τον Ρότζερ Ινόχο, σύμφωνα με τη Mundo Deportivo"
-   ],
-   "teams": [
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Εσπανιόλ"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798740950000,
-   "up": 1798746127772,
-   "pr": 2,
-   "checked": 1798746127772
   }
  ],
- "at": 1798905811558
+ "at": 1798909381366
 }
