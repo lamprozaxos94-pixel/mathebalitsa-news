@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798897934328,
+   "m": "write",
+   "w": 0,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798897109813,
    "m": "write",
    "w": 8,
@@ -692,164 +699,42 @@
    "w": 4,
    "s": 12,
    "e": 0
-  },
-  {
-   "at": 1798624874940,
-   "m": "write",
-   "w": 4,
-   "s": 7,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798897109813,
+  "at": 1798897934328,
   "feeds": {
-   "Athletiko": 50,
-   "Metrosport": 50,
-   "Sportime": 50,
    "Gazzetta": 47,
-   "Eurohoops (en)": 20,
-   "Eurohoops": 20,
-   "Athletic.gr": 20,
-   "BasketNews": "ERR HTTP 403",
-   "Sky Sports (en)": 13,
-   "ESPN NBA (en)": 10,
-   "RealGM (en)": 31,
-   "90min (en)": 90,
-   "BBC Sport (en)": 67,
    "to10": 20,
+   "Metrosport": 50,
    "Sportal": 20,
+   "Athletiko": 50,
+   "Sportime": 50,
+   "Athletic.gr": 20,
    "Novasports": 50,
-   "Enwsi": 0,
-   "inPAOK": 20,
-   "Kingsport": "ERR HTTP 415",
+   "Sky Sports (en)": 12,
+   "90min (en)": 90,
+   "Eurohoops": 20,
+   "ESPN NBA (en)": 0,
+   "Enwsi": 20,
+   "Eurohoops (en)": 20,
+   "BBC Sport (en)": 67,
+   "RealGM (en)": 31,
+   "BasketNews (en)": 10,
+   "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
-   "ΕΡΤ Sports": 35
+   "inPAOK": 20,
+   "Kingsport": 20
   },
-  "picked": 21,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Η ανασκόπηση του Φουρνιέ: Οι «ερυθρόλευκοι» Peaky Blinders και ο… κ@λ@μπαράς Γουόρντ! (pic)",
-    "src": "to10, Eurohoops"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
-    "src": "RealGM, ESPN NBA"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "ΟΦΗ: Επιστροφή στις προπονήσεις, μπήκαν Θεοδοσουλάκης και Ντίκμαν",
-    "src": "Gazzetta, Athletic.gr"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Σέλτικς: Δεν βλέπουν… κανέναν ακόμα και χωρίς Τέιτουμ, στο 14-0 το σερί των νικών",
-    "src": "Eurohoops, Sky Sports, ESPN NBA"
-   },
-   {
-    "slug": "kalamata-xoulian-kouesta-metagrafiko-senario",
-    "t": "Στο στόχαστρο της Καλαμάτας ο Χουλιάν Κουέστα (ενημέρωση)",
-    "src": "Novasports, Athletiko"
-   },
-   {
-    "slug": "paok-metagrafes-fedor-lapoukhov",
-    "t": "ΠΑΟΚ: Αυξάνεται ο ανταγωνισμός για τον 22χρονο Φέντορ Λαπούχοφ",
-    "src": "Sportal, Athletiko"
-   },
-   {
-    "slug": "aris-hapoel-jerusalem-eurocup-airspace",
-    "t": "Στον «αέρα» το Άρης - Χάποελ Ιερουσαλήμ λόγω κλεισίματος του εναέριου χώρου στο Ισραήλ",
-    "src": "to10, Metrosport"
-   },
-   {
-    "slug": "pari-xerei-gia-gildiz-120-ekat-giouventous",
-    "t": "Η Παρί πιέζει για Γιλντίζ: Στα 120 εκατ. ευρώ οι απαιτήσεις της Γιουβέντους",
-    "src": "to10, Enwsi"
-   }
-  ],
-  "skipped": [
-   {
-    "t": "Stephen Curry Says He Was Not Involved In Draymond Green Trade",
-    "why": "δέθηκε με το θέμα «Warriors GM criticizes Kristaps Porzingis: “He left us high and dry”» (+2 πηγές)"
-   },
-   {
-    "t": "Αποχώρησε ο Μακσβίτις από τη Φενέρμπαχτσε, αναλαμβάνει τη Ρίτας Βίλνιους",
-    "why": "δέθηκε με το θέμα «Τέλος συνεργασίας της Φενέρμπαχτσε με τον Μακσβίτις» (+1 πηγές)"
-   },
-   {
-    "t": "Νέο δημοσίευμα για ΠΑΟΚ και Λαπούχοφ",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιέχει άσχετα δεδομένα βαθμολογίας της Super League που δεν αναφέρονται στις πηγές για το συγκεκριμένο μεταγραφικό θέμα."
-   },
-   {
-    "t": "Αμφίβολη η αναμέτρηση του Άρη με τη Χάποελ Ιερουσαλήμ λόγω της κατάστασης στο Ισραήλ",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο ανακατεύει άσχετο γεγονός (τη Χάποελ Τελ Αβίβ στην Ευρωλίγκα) ενώ το κύριο θέμα είναι ο αγώνας του Eurocup ανάμεσα στον Άρη και τη Χάποελ Ιερουσαλήμ."
-   },
-   {
-    "t": "Πώς ο πόλεμος στο Ιράν μπορεί να αλλάξει τα μεταγραφικά δεδομένα στη Super League",
-    "why": "ο επιμελητής διόρθωσε: Το κείμενο περιείχε αυτούσια αντιγραμμένα αποσπάσματα από την πηγή (copy-paste). · Έλειπε σημαντική πληροφορία από την πηγή σχετικά με το προηγούμενο της Ουκρανίας και το πλαίσιο της FIFA για την αναστολή συμβολαίων."
-   },
-   {
-    "t": "Πώς ο πόλεμος στο Ιράν μπορεί να αλλάξει τα μεταγραφικά δεδομένα στη Super League",
-    "why": "τίτλος πάνω από 110"
-   },
-   {
-    "t": "Alperen Sengun urges Rockets to “grow up” after fourth straight loss",
-    "why": "ο επιμελητής διόρθωσε: Υπάρχει λάθος στο κείμενο (οφθαλμοφανές τυπογραφικό): «συμπληρώνοντας 4 εκατοστά παιχνίδια χωρίς νίκη» αντί για 4 συνεχόμενα."
-   },
-   {
-    "t": "Alperen Sengun urges Rockets to “grow up” after fourth straight loss",
-    "why": "κακό slug"
-   },
-   {
-    "t": "Σενάριο επιστροφής του Κουέστα στην Ελλάδα για την Καλαμάτα",
-    "why": "ο επιμελητής διόρθωσε: Ο σύνδεσμος για την Καλαμάτα και την ΑΕΚ στις παραγράφους δείχνει στη βαθμολογία Super League και όχι στις μεταγραφές ή στην ομάδα, ενώ υπάρχουν ειδικοί σύνδεσμοι. · Στο άρθρο προστέθηκαν στατιστικά στοιχεία (θέσεις, βαθμοί) εκτός πηγής, τα οποία αν και είναι στα δεδομένα μας, αποτελούν περιττό ανακάτεμα άλλου θέματος (στατιστικά/βαθμολογία) σε ένα άρθρο που αφορά αποκλειστικά μεταγραφικό σενάριο."
-   },
-   {
-    "t": "Σενάριο επιστροφής του Κουέστα στην Ελλάδα για την Καλαμάτα",
-    "why": "λιγότερες από 2 παράγραφοι"
-   }
-  ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: The operation was aborted due to timeout",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 8,
-  "notSerious": 93,
+  "picked": 20,
+  "written": [],
+  "skipped": [],
+  "errors": [],
+  "foreignJoined": 3,
+  "notSerious": 99,
   "foreignOnly": {
-   "candidates": 4,
-   "kept": 3
-  },
-  "wby": {
-   "gemini-flash-lite-latest": 10,
-   "gemini-3.5-flash": 4
+   "candidates": 2,
+   "kept": 0
   },
   "mode": "write",
   "queue": 79
