@@ -1,5 +1,5 @@
 {
- "at": 1798912993355,
+ "at": 1798916511420,
  "apprOk": true,
  "items": [
   {
@@ -17,64 +17,6 @@
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15320135/kari-se-ntreimont-gkrin-to-no-23-ton-ouoriors-tha-einai-athanato/"
    ],
    "at": 1798826473444
-  },
-  {
-   "id": "1adp1to",
-   "kind": "new",
-   "t": "Μαρίν: «2026 ήσουν ξεχωριστό»",
-   "slug": "",
-   "src": [
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/marin-2026-isoun-xechoristo"
-   ],
-   "at": 1798828926450
-  },
-  {
-   "id": "1rck632",
-   "kind": "new",
-   "t": "Ολυμπιακός: Πώς δουλεύει το δίδυμο Αντόνιο Κορδόν και Τζόφρι Μονκαντά",
-   "slug": "",
-   "src": [
-    "Sportime",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://sportime.gr/podosfairo/olimpiakos-pos-doulevi-to-didimo-antonio-kordon-ke-tzofri-monkanta",
-    "https://www.athletiko.gr/olympiakos-to-triptycho-dioikisi-kordon-monkanta-125755"
-   ],
-   "at": 1798828926450
-  },
-  {
-   "id": "14mvhm2",
-   "kind": "new",
-   "t": "Λίβερπουλ: Παραμένει εκτός ο Φαν Ντάικ, άγνωστο πότε θα επιστρέψει",
-   "slug": "",
-   "src": [
-    "Athletic.gr",
-    "ΕΡΤ Sports",
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.athletic.gr/europe-football/1072055-liberpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/",
-    "https://www.ertsports.gr/podosfairo/premier-league/liverpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/",
-    "https://www.sportal.gr/podosfairo/article/neo-provlima-me-fan-ntaik-sti-liverpoul"
-   ],
-   "at": 1798828926450
-  },
-  {
-   "id": "um0wje",
-   "kind": "new",
-   "t": "Λουτσέσκου: «Η αποχώρησή μου από τον ΠΑΟΚ με έκανε να υποφέρω»",
-   "slug": "",
-   "src": [
-    "Athletic.gr"
-   ],
-   "urls": [
-    "https://www.athletic.gr/superleague-1/1072050-loutseskou-i-apochorisi-mou-apo-ton-paok-me-ekane-na-upofero/"
-   ],
-   "at": 1798830072549
   },
   {
    "id": "ds84g6",
@@ -353,11 +295,13 @@
    "slug": "",
    "src": [
     "Athletiko",
-    "inPAOK"
+    "inPAOK",
+    "Gazzetta"
    ],
    "urls": [
     "https://www.athletiko.gr/paok-finikas-syroy-live-02-01-27-125822",
-    "https://inpaok.com/928658/allagi-ora-sto-paok-foinikas-syrou/"
+    "https://inpaok.com/928658/allagi-ora-sto-paok-foinikas-syrou/",
+    "https://www.gazzetta.gr/volleyball/volley-league/2599715/paok-foinikas-syroy-idaniko-podariko-sto-2027-oi-aspromayroi"
    ],
    "at": 1798879598885
   },
@@ -491,16 +435,16 @@
    "t": "Στην Ίπσουιτς ο Ράφα Μπενίτεθ",
    "slug": "",
    "src": [
-    "Athletic.gr",
     "to10",
     "Athletiko",
     "Enwsi",
-    "Novasports"
+    "Novasports",
+    "BBC Sport"
    ],
    "urls": [
-    "https://www.athletic.gr/europe-football/1072133-epistrofi-stin-premier-league-gia-ton-mpeniteth-anakoinothike-apo-tin/",
     "https://www.to10.gr/podosfero/premier-league/4533463/i-proti-emfanisi-tou-rafa-beniteth-os-proponitis-tis-ipsouits-vlepi-to-mats-me-tin-arsenal-pic/",
-    "https://www.athletiko.gr/sto-emireits-o-rafa-mpeniteth-gia-na-dei-arsenal-tzoli-kai-ti-nea-toy-omada-photo-125919"
+    "https://www.athletiko.gr/sto-emireits-o-rafa-mpeniteth-gia-na-dei-arsenal-tzoli-kai-ti-nea-toy-omada-photo-125919",
+    "https://www.enwsi.gr/1899232/podosfairo/sto-emirates-o-rafa-beniteth-gia-na-dei-to-arsenal-ipsouits.html"
    ],
    "at": 1798890930242
   },
@@ -702,11 +646,14 @@
    "slug": "",
    "src": [
     "ΕΡΤ Sports",
-    "Eurohoops"
+    "Eurohoops",
+    "to10",
+    "Novasports"
    ],
    "urls": [
     "https://www.ertsports.gr/mpasket/gbl/trinkieri-pleon-to-peristeri-den-mporei-na-xaraktiristei-omada-ekpliksi-na-efarmosoume-to-plano-mas/",
-    "https://www.eurohoops.net/el/heba-el/2058394/trinkieri-gia-peristeri-den-bori-na-charaktiristi-omada-ekplixi-apetitiko-mats-gia-paok/"
+    "https://www.eurohoops.net/el/heba-el/2058394/trinkieri-gia-peristeri-den-bori-na-charaktiristi-omada-ekplixi-apetitiko-mats-gia-paok/",
+    "https://www.to10.gr/basket/basket-league/4533757/trinkieri-na-efarmosoume-me-synepia-to-plano-mas-den-apoteli-ekplixi-pleon-to-peristeri-betsson/"
    ],
    "at": 1798905811558
   },
@@ -796,7 +743,9 @@
    "src": [
     "ΕΡΤ Sports",
     "Athletiko",
-    "to10"
+    "to10",
+    "Athletic.gr",
+    "Sportal"
    ],
    "urls": [
     "https://www.ertsports.gr/podosfairo/serie-a/syntrivi-gia-tin-latsio-tou-manda-apo-tin-fiorentina/",
@@ -844,10 +793,17 @@
    "t": "Αρμάνι Μιλάνο: Ανησυχία με Ράιτ",
    "slug": "",
    "src": [
-    "Gazzetta"
+    "Gazzetta",
+    "to10",
+    "Eurohoops",
+    "Athletiko",
+    "Sportal",
+    "BasketNews"
    ],
    "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599710/armani-milano-anisyhia-me-rait"
+    "https://www.gazzetta.gr/basketball/euroleague/2599710/armani-milano-anisyhia-me-rait",
+    "https://www.to10.gr/basket/efropi-basket/4533841/armani-milano-vareze-87-85-protos-skorer-o-rait-alla-anisychia-gia-ton-travmatismo-tou/",
+    "https://www.eurohoops.net/el/legabasket-el/2058460/armani-milano-nikise-sto-nima-ti-vareze-echase-me-diastremma-ton-rait/"
    ],
    "at": 1798912188226
   },
@@ -898,12 +854,10 @@
    "t": "Ποδαρικό με επιβλητική νίκη για τον ΠΑΟΚ",
    "slug": "",
    "src": [
-    "inPAOK",
-    "RealGM"
+    "inPAOK"
    ],
    "urls": [
-    "https://inpaok.com/928667/podariko-me-epivlitiki-niki-gia-ton-paok/",
-    "https://basketball.realgm.com/wiretap/289189/Karim-Lopez-Out-For-Season-After-Hamstring-Surgery;-Richie-Saunders-Set-To-Make-Grizzlies-Debut"
+    "https://inpaok.com/928667/podariko-me-epivlitiki-niki-gia-ton-paok/"
    ],
    "at": 1798912993355
   },
@@ -919,6 +873,64 @@
     "https://www.gazzetta.gr/basketball/mpasket-germania/2599689/mpagern-monahoy-oylm-85-68-mpikan-sto-2027-me-niki-oi-bayaroi"
    ],
    "at": 1798912993355
+  },
+  {
+   "id": "1kikrv6",
+   "kind": "new",
+   "t": "Χάποελ Τελ Αβίβ: Φυγάδευσαν τους παίκτες εν μέσω βομβαρδισμών",
+   "slug": "",
+   "src": [
+    "Metrosport",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/chapoel-tel-aviv-fygadeysan-toys-paiktes-en-meso-vomvardismon-1338945",
+    "https://www.eurohoops.net/en/euroleague/2058457/scariolo-on-the-situation-in-israel-everyone-here-knows-what-to-do/"
+   ],
+   "at": 1798916511420
+  },
+  {
+   "id": "102ywyx",
+   "kind": "new",
+   "t": "Ποτσετίνο: «Δύσκολος ο Ιανουάριος, ψάχνουμε το κατάλληλο προφίλ»",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Sky Sports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15321265/potsetino-dyskolos-o-ianouarios-psaxnoume-to-katallilo-profil/",
+    "https://www.skysports.com/football/news/12040/13629398/man-utd-defensive-problems-why-mauricio-pochettino-needs-january-reinforcements-after-brighton-defeat",
+    "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss"
+   ],
+   "at": 1798916511420
+  },
+  {
+   "id": "1kjfuma",
+   "kind": "new",
+   "t": "Οι εσωτερικές «μεταγραφές» που περιμένει ο Νίκολιτς στην ΑΕΚ",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/oi-esoterikes-metagrafes-poy-perimenei-o-nikolits-stin-aek-125874"
+   ],
+   "at": 1798916511420
+  },
+  {
+   "id": "1qsov17",
+   "kind": "new",
+   "t": "Χάνει το υπόλοιπο της σεζόν ο Έντρικ",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/omades/real-madritis/xanei-to-ypoloipo-tis-sezon-o-entrik/"
+   ],
+   "at": 1798916511420
   }
  ]
 }
