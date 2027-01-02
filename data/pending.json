@@ -1,5 +1,5 @@
 {
- "at": 1798918035170,
+ "at": 1798920073279,
  "apprOk": true,
  "items": [
   {
@@ -17,40 +17,6 @@
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15320135/kari-se-ntreimont-gkrin-to-no-23-ton-ouoriors-tha-einai-athanato/"
    ],
    "at": 1798826473444
-  },
-  {
-   "id": "ds84g6",
-   "kind": "new",
-   "t": "Κουτλουάι: «Ο Φρανσίσκο ήταν σαν φάντασμα στο παρκέ, η αντίδραση του Ομπράντοβιτς ήταν φυσιολογική»",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports",
-    "Ola Prasina 1908",
-    "Eurohoops",
-    "Gazzetta",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/mpasket/euroleague/koutlouai-o-fransisko-itan-san-fantasma-sto-parke-i-antidrasi-tou-omprantovits-itan-fysiologiki/",
-    "https://olaprasina1908.gr/%ce%b5%ce%be%ce%ac%cf%83%cf%84%ce%b5%cf%81%ce%bf%cf%82/koutlouai-gia-fransisko-itan-san-fantasma-sto-parke-fysiologiki-i-antidrasi-tou-obrantovits/",
-    "https://www.eurohoops.net/el/euroleague-el-2/2058194/koutlouai-kata-fransisko-itan-san-fantasma-sto-parke-fisiologiki-i-antidrasi-tou-omprantovits/"
-   ],
-   "at": 1798832887577
-  },
-  {
-   "id": "6ovs4y",
-   "kind": "new",
-   "t": "Παναθηναϊκός: Μια ανάσα από τη συμφωνία με τον Φρέντι Εμπεμπά",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports",
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/super-league/panathinaikos-mia-anasa-apo-ti-symfonia-me-ton-frenti-empempa/",
-    "https://www.sportal.gr/podosfairo/article/panathinaikos-mia-anasa-apo-tin-oristiki-symfonia-gia-ton-ebeba"
-   ],
-   "at": 1798832887577
   },
   {
    "id": "1qsda8",
@@ -214,10 +180,14 @@
    "t": "Εσπανιόλ - Μπαρτσελόνα Live 02-01-27",
    "slug": "",
    "src": [
-    "Athletiko"
+    "Athletiko",
+    "to10",
+    "Gazzetta"
    ],
    "urls": [
-    "https://www.athletiko.gr/espaniol-mpartselona-live-02-01-27-125829"
+    "https://www.athletiko.gr/espaniol-mpartselona-live-02-01-27-125829",
+    "https://www.to10.gr/matchcenter/5868183/",
+    "https://www.gazzetta.gr/football/la-liga/live-espaniol-real-madritis-perigrafi-22-08-2026-0"
    ],
    "at": 1798873269746
   },
@@ -871,19 +841,6 @@
    "at": 1798912993355
   },
   {
-   "id": "1kikrv6",
-   "kind": "new",
-   "t": "Χάποελ Τελ Αβίβ: Φυγάδευσαν τους παίκτες εν μέσω βομβαρδισμών",
-   "slug": "",
-   "src": [
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/chapoel-tel-aviv-fygadeysan-toys-paiktes-en-meso-vomvardismon-1338945"
-   ],
-   "at": 1798916511420
-  },
-  {
    "id": "102ywyx",
    "kind": "new",
    "t": "Ποτσετίνο: «Δύσκολος ο Ιανουάριος, ψάχνουμε το κατάλληλο προφίλ»",
@@ -910,75 +867,62 @@
    "at": 1798916511420
   },
   {
-   "id": "1qsov17",
+   "id": "iz9fxf",
    "kind": "new",
-   "t": "Χάνει το υπόλοιπο της σεζόν ο Έντρικ",
+   "t": "Ομπραντόιρο-Βαλένθια 101-99: Χωρίς Σορτς λύγισε με buzzer beater",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/acb-el/2058479/omprantoiro-valenthia-101-99-choris-sorts-ligise-me-buzzer-beater/",
+    "https://www.novasports.gr/sport/mpasket/event/spagnola-acb/article/15321725/itta-xoris-sorts-gia-ti-valenthia/"
+   ],
+   "at": 1798920073279
+  },
+  {
+   "id": "guz4gt",
+   "kind": "new",
+   "t": "Μπόρνμουθ - Άστον Βίλα 1-1: Ο ΜακΓκίν απάντησε στον Ράιαν και έδωσε τον βαθμό στους φιλοξενούμενους",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Sky Sports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/football/premier-league/2599738/mpornmoyth-aston-bila-1-1-o-makgkin-apantise-ston-raian-kai-edose",
+    "https://www.skysports.com/football/bournemouth-vs-aston-villa/report/559625",
+    "https://www.bbc.co.uk/sport/football/videos/cmp3393dy24go?at_medium=RSS&at_campaign=rss"
+   ],
+   "at": 1798920073279
+  },
+  {
+   "id": "13swe7",
+   "kind": "new",
+   "t": "Επέστρεψε στις νίκες με ανατροπή η Ρόμα",
    "slug": "",
    "src": [
     "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://www.ertsports.gr/omades/real-madritis/xanei-to-ypoloipo-tis-sezon-o-entrik/"
+    "https://www.ertsports.gr/podosfairo/serie-a/epestrepse-stis-nikes-me-anatropi-i-roma/"
    ],
-   "at": 1798916511420
+   "at": 1798920073279
   },
   {
-   "id": "iwixlq",
+   "id": "1o1y378",
    "kind": "new",
-   "t": "Αγωνία για Ράιτ!",
+   "t": "Κλείνει Ρόμπινσον η ΑΕΚ και βάζει στο στόχαστρο τον Μιντζ",
    "slug": "",
    "src": [
-    "Novasports",
-    "Eurohoops"
+    "Sportal"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15321592/agonia-gia-rait/",
-    "https://www.eurohoops.net/en/proa/2058463/milan-edges-varese-but-loses-moses-wright-to-injury/"
+    "https://www.sportal.gr/basket/article/kleinei-robinson-i-aek-kai-vazei-sto-stochastro-ton-mintz"
    ],
-   "at": 1798918035170
-  },
-  {
-   "id": "1cc26o2",
-   "kind": "new",
-   "t": "Ομπραντόιρο - Βαλένθια 101-99: Ήττα για τις «Νυχτερίδες»",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/mpasket-ispania/2599734/omprantoiro-balenthia-101-99-itta-gia-tis-nyhterides"
-   ],
-   "at": 1798918035170
-  },
-  {
-   "id": "1izkf7m",
-   "kind": "new",
-   "t": "Knicks reportedly enter trade talks for long-time Lakers target",
-   "slug": "",
-   "src": [
-    "BasketNews",
-    "RealGM"
-   ],
-   "urls": [
-    "https://basketnews.com/news-262283-knicks-hold-trade-talks-with-pelicans-over-long-time-lakers-trade-target.html",
-    "https://basketball.realgm.com/wiretap/289190/Knicks-Pelicans-Have-Held-Exploratory-Discussions-For-Herb-Jones-Yves-Missi-Karlo-Matkovic"
-   ],
-   "at": 1798918035170
-  },
-  {
-   "id": "1anvorp",
-   "kind": "new",
-   "t": "Αντίπαλοι ΑΕΚ: Με ανατροπή μπήκε στο 2027 η Ρόμα – Λύγισε τη Φροζινόνε και πλησίασε τη Λάτσιο!",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899288/aek/aek-podosfairo/adipaloi-aek-me-anatropi-bike-sto-2027-i-roma-lygise-ti-frozinone-kai-plisiase-ti-latsio.html",
-    "https://www.ertsports.gr/podosfairo/serie-a/me-anatropi-mpike-to-2027-gia-tin-kaliari/"
-   ],
-   "at": 1798918035170
+   "at": 1798920073279
   }
  ]
 }
