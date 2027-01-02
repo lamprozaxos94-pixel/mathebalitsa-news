@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798912188226,
+   "m": "write",
+   "w": 4,
+   "s": 6,
+   "e": 2
+  },
+  {
    "at": 1798909381366,
    "m": "write",
    "w": 7,
@@ -692,146 +699,76 @@
    "w": 4,
    "s": 4,
    "e": 4
-  },
-  {
-   "at": 1798642879793,
-   "m": "write",
-   "w": 4,
-   "s": 6,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798909381366,
+  "at": 1798912188226,
   "feeds": {
-   "Gazzetta": 50,
-   "Metrosport": 50,
-   "Novasports": 50,
-   "Athletiko": 50,
-   "Sportime": 50,
-   "Sportal": 20,
-   "to10": 20,
+   "Gazzetta": 49,
    "Athletic.gr": 20,
-   "Eurohoops (en)": 20,
-   "Eurohoops": 20,
-   "Sky Sports (en)": 16,
+   "Metrosport": 50,
+   "Athletiko": 50,
+   "Sportal": 20,
+   "Sportime": 50,
+   "to10": 20,
+   "Novasports": 50,
    "BasketNews (en)": 10,
-   "ESPN NBA (en)": 0,
-   "Enwsi": 20,
+   "Eurohoops": 20,
    "RealGM (en)": 31,
+   "ESPN NBA (en)": 0,
    "90min (en)": 90,
-   "BBC Sport (en)": 64,
+   "Eurohoops (en)": 20,
+   "Enwsi": 20,
+   "BBC Sport (en)": 63,
+   "Ola Prasina 1908": 10,
    "inPAOK": 20,
    "Kingsport": 20,
-   "Ola Prasina 1908": 10,
+   "Sky Sports (en)": 13,
    "ΕΡΤ Sports": 35
   },
   "picked": 45,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ηρακλής: Πρώτη προπόνηση στο 2027",
-    "src": "Novasports, ΕΡΤ Sports"
+    "t": "Premier League: Η Άρσεναλ ξέφυγε στο +7, νέα ανατροπή για τη Λίβερπουλ",
+    "src": "Enwsi, Kingsport, Metrosport, Gazzetta, Sky Sports, BBC Sport"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ – Έρχεται στην Ελλάδα για υπογραφές",
-    "src": "to10, Gazzetta"
+    "t": "Νίκη στο ρελαντί για την πρωταθλήτρια Άρσεναλ",
+    "src": "inPAOK, ΕΡΤ Sports, Sky Sports, BBC Sport"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Φενέρμπαχτσε - Γαλατάσαραϊ 93-80: Πήραν το ντέρμπι οι γηπεδούχοι",
+    "t": "Αρμάνι Μιλάνο: Ανησυχία με Ράιτ",
     "src": "Gazzetta, Eurohoops"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Συντριβή για την Λάτσιο του Μανδά από την Φιορεντίνα",
-    "src": "ΕΡΤ Sports, Athletiko, to10"
-   },
-   {
-    "slug": "ntourant-miso-tin-katastasi-itta-gia-toys-rokets",
-    "t": "Ντουράντ: «Μισώ την κατάσταση», ήττα για τους Ρόκετς",
-    "src": "RealGM"
-   },
-   {
-    "slug": "exi-eyropaikoi-syllogoi-sto-kynigi-toy-tetei",
-    "t": "Έξι ευρωπαϊκοί σύλλογοι κοιτούν τον Τετέι του Παναθηναϊκού",
-    "src": "Ola Prasina 1908"
-   },
-   {
-    "slug": "sto-stoxastro-tis-fiorentina-o-kostas-tsimikas",
-    "t": "Στο στόχαστρο της Φιορεντίνα ο Κώστας Τσιμίκας",
-    "src": "Enwsi, Sportal, Athletiko"
+    "t": "Γιουβέντους - Ζάλγκιρις Κάουνας 82-105: Έκανε το πρώτο βήμα",
+    "src": "Gazzetta"
    }
   ],
   "skipped": [
    {
-    "t": "Βογιατζάκης: «Τρεις βασικοί άξονες οδήγησαν τον ΟΦΗ στις ιστορικές επιτυχίες»",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Λεβάντε – Βαλένθια 0-0: Χωρίς νικητή το «Derbi del Turia»",
+    "why": "δέθηκε με το θέμα «Λεβάντε - Βαλένθια Live 02-01-27» (+2 πηγές)"
    },
    {
-    "t": "Ολυμπιακός: Τιμωρία στη Φορταλέζα για τον Γκουστάβο Μάνσα",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Σκαριόλο: «Δεν αισθάνομαι κανέναν κίνδυνο» – Το σχέδιο αποχώρησης της Χάποελ από το Ισραήλ",
+    "why": "δέθηκε με το θέμα «Σκαριόλο: «Μπαίνουμε και βγαίνουμε από το καταφύγιο – Φεύγουμε από το Ισραήλ»» (+1 πηγές)"
    },
    {
-    "t": "Επίσημα ο Γκαλμπιάτι στην Μπαρτσελόνα",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Μπενίτεθ: Φοβερό σκηνικό στο Sky Sports με την επιστροφή του στην Premier League",
+    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+2 πηγές)"
    },
    {
-    "t": "ΠΑΟΚ: Ανταγωνισμός από το εξωτερικό για Χόρχε Πόμπο",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "LIVE: Μπόρνμουθ – Άστον Βίλα",
+    "why": "δέθηκε με το θέμα «Live οι «μάχες» της Premier League | Premier League» (+2 πηγές)"
    },
    {
-    "t": "Αργεί η επιστροφή του Φαν Ντάικ",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Ταπεινός ο Ιφί: «Ξέρω ότι είμαι καλύτερος από πολλούς παίκτες του NBA»",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "«Παγώνια» για Ευρώπη!",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Παναθηναϊκός: Το «ντόμινο» που μπορεί να προκαλέσει η μεταγραφή του Εμπεμπά! – Τα χρήματα ανά θέση",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Υπογράφηκε το deal για την πώληση των Λέικερς!",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Παναθηναϊκός: Τι αλλάζει στα μεταγραφικά από σήμερα!",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
-   },
-   {
-    "t": "Πήρε θέση η Μακάμπι για την ασφάλεια της ομάδας εν μέσω της κατάστασης στη Μέση Ανατολή",
-    "why": "δέθηκε με το θέμα «EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή» (+2 πηγές)"
-   },
-   {
-    "t": "Σκαριόλο: “Πηγαινοερχόμαστε στα καταφύγια, μόλις καταστεί δυνατό θα φύγουμε από τη χώρα”",
-    "why": "δέθηκε με το θέμα «Σκαριόλο: «Μπαίνουμε και βγαίνουμε από το καταφύγιο – Φεύγουμε από το Ισραήλ»» (+2 πηγές)"
-   },
-   {
-    "t": "Νότιγχαμ Φόρεστ-Φούλαμ 1-0: Νίκησε με Γουίλιαμς, κινδύνευσε με Ντελάπ",
-    "why": "δέθηκε με το θέμα «Με Λίβερπουλ - Κόβεντρι, Άρσεναλ - Ίπσουιτς και Νότιγχαμ Φόρεστ - Φούλαμ οι μεταδόσεις της ημέρας» (+1 πηγές)"
-   },
-   {
-    "t": "Νότιγχαμ Φόρεστ – Φούλαμ 1-0: Επιστροφή στις νίκες με Γουίλιαμς και με 10 παίκτες",
-    "why": "δέθηκε με το θέμα «Με Λίβερπουλ - Κόβεντρι, Άρσεναλ - Ίπσουιτς και Νότιγχαμ Φόρεστ - Φούλαμ οι μεταδόσεις της ημέρας» (+1 πηγές)"
-   },
-   {
-    "t": "«Είναι κάποιο αστείο»; Η επική αντίδραση όταν έμαθαν ότι ο Μπενίτεθ υπέγραψε στην Ίπσουιτς",
-    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+1 πηγές)"
-   },
-   {
-    "t": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
-    "why": "ο επιμελητής διόρθωσε: Υπήρχαν ορθογραφικά λάθη με ελληνικούς και λατινικούς χαρακτήρες (π.χ. Κაίρι Ίρβινγκ, Οκλαχóμα Σίτι Θάντερ)."
-   },
-   {
-    "t": "Έξι ευρωπαϊκοί σύλλογοι στο «κυνήγι» του Τετέι!",
-    "why": "ο επιμελητής διόρθωσε: Χρήση συνδέσμου για τον Άγιαξ (/prognostika/metagrafes-eredivisie#t-αγιαξ) ο οποίος δεν υπάρχει στη λίστα των επιτρεπόμενων ΣΥΝΔΕΣΜΩΝ."
+    "t": "Νότιγχαμ Φόρεστ-Φούλαμ 1-0: Νίκησε με Γουίλιαμς, κινδύνευσε με Ντελάπ (highlights)",
+    "why": "δέθηκε με το θέμα «Με Λίβερπουλ - Κόβεντρι, Άρσεναλ - Ίπσουιτς και Νότιγχαμ Φόρεστ - Φούλαμ οι μεταδόσεις της ημέρας» (+2 πηγές)"
    },
    {
     "t": "Μακάμπι Τελ Αβίβ: «Όλοι οι παίκτες και το σταφ βρίσκονται στα σπίτια τους σε προστατευμένους χώρους»",
@@ -840,33 +777,19 @@
   ],
   "errors": [
    "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
   ],
-  "foreignJoined": 2,
-  "notSerious": 99,
+  "foreignJoined": 9,
+  "notSerious": 103,
   "foreignOnly": {
-   "candidates": 2,
+   "candidates": 5,
    "kept": 0
   },
   "wby": {
-   "gemini-flash-lite-latest": 6,
-   "gemini-3.5-flash": 1
+   "gemini-flash-lite-latest": 1
   },
   "mode": "write",
-  "queue": 59
+  "queue": 63
  },
  "lastReview": {
   "at": 1798909381366,

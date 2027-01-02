@@ -1,6 +1,6 @@
 {
- "at": 1798909381366,
- "apprOk": true,
+ "at": 1798912188226,
+ "apprOk": false,
  "items": [
   {
    "id": "1ixtx3p",
@@ -285,10 +285,14 @@
    "t": "Λεβάντε - Βαλένθια Live 02-01-27",
    "slug": "",
    "src": [
-    "Athletiko"
+    "Athletiko",
+    "Novasports",
+    "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://www.athletiko.gr/levante-valenthia-live-02-01-27-125839"
+    "https://www.athletiko.gr/levante-valenthia-live-02-01-27-125839",
+    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15321541/levante-valenthia-0-0-xoris-nikiti-to-derbi-del-turia/",
+    "https://www.ertsports.gr/podosfairo/la-liga/xoris-nikiti-to-ntermpi-tis-valenthia/"
    ],
    "at": 1798873269746
   },
@@ -408,7 +412,8 @@
    "src": [
     "Athletiko",
     "to10",
-    "Novasports"
+    "Novasports",
+    "Sky Sports"
    ],
    "urls": [
     "https://www.athletiko.gr/notighcham-forest-foulam-live-02-01-27-125833",
@@ -531,16 +536,17 @@
    "t": "Στην Ίπσουιτς ο Ράφα Μπενίτεθ",
    "slug": "",
    "src": [
-    "Enwsi",
-    "to10",
     "Athletic.gr",
+    "to10",
     "Athletiko",
-    "Novasports"
+    "Enwsi",
+    "Novasports",
+    "Gazzetta"
    ],
    "urls": [
-    "https://www.enwsi.gr/1899195/podosfairo/epistrofi-stin-premier-league-gia-ton-beniteth-anelave-tin-ipsouits.html",
-    "https://www.to10.gr/podosfero/premier-league/4533145/o-rafa-beniteth-anelave-tin-ipsouits-ke-epistrefi-stin-premier-league-pic/",
-    "https://www.athletic.gr/europe-football/1072133-epistrofi-stin-premier-league-gia-ton-mpeniteth-anakoinothike-apo-tin/"
+    "https://www.athletic.gr/europe-football/1072133-epistrofi-stin-premier-league-gia-ton-mpeniteth-anakoinothike-apo-tin/",
+    "https://www.to10.gr/podosfero/premier-league/4533463/i-proti-emfanisi-tou-rafa-beniteth-os-proponitis-tis-ipsouits-vlepi-to-mats-me-tin-arsenal-pic/",
+    "https://www.athletiko.gr/sto-emireits-o-rafa-mpeniteth-gia-na-dei-arsenal-tzoli-kai-ti-nea-toy-omada-photo-125919"
    ],
    "at": 1798890930242
   },
@@ -586,13 +592,13 @@
    "src": [
     "Novasports",
     "Gazzetta",
-    "Eurohoops",
-    "to10"
+    "to10",
+    "Enwsi"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15321148/skariolo-mpainoume-kai-vgainoume-apo-to-katafygio-feygoume-apo-to-israil/",
     "https://www.gazzetta.gr/basketball/euroleague/2599675/skariolo-prepei-na-pigainoerhomaste-sto-katafygio-molis-ginei-dynato",
-    "https://www.eurohoops.net/el/euroleague-el-2/2058431/skariolo-pigenoerchomaste-sta-katafigia-molis-katasti-dinato-tha-figoume-apo-ti-chora/"
+    "https://www.to10.gr/basket/euroleague/4533352/skariolo-prepi-na-pigenoerchomaste-sto-katafygio-molis-katasti-dynato-tha-fygoume-apo-to-israil/"
    ],
    "at": 1798900777648
   },
@@ -651,7 +657,8 @@
    "slug": "",
    "src": [
     "Gazzetta",
-    "Athletiko"
+    "Athletiko",
+    "to10"
    ],
    "urls": [
     "https://www.gazzetta.gr/football/premier-league/live-oi-mahes-tis-premier-league-02-01-2027",
@@ -836,12 +843,10 @@
    "t": "Φενέρμπαχτσε - Γαλατάσαραϊ 93-80: Πήραν το ντέρμπι οι γηπεδούχοι",
    "slug": "",
    "src": [
-    "Gazzetta",
-    "Eurohoops"
+    "Gazzetta"
    ],
    "urls": [
-    "https://www.gazzetta.gr/basketball/mpasket-toyrkia/2599680/fenermpahtse-galatasarai-93-80-piran-ntermpi-oi-gipedoyhoi",
-    "https://www.eurohoops.net/en/tbl/2058443/horton-tucker-drops-34-as-fenerbahce-defeats-galatasaray/"
+    "https://www.gazzetta.gr/basketball/mpasket-toyrkia/2599680/fenermpahtse-galatasarai-93-80-piran-ntermpi-oi-gipedoyhoi"
    ],
    "at": 1798909381366
   },
@@ -861,6 +866,72 @@
     "https://www.to10.gr/podosfero/serie-a/4533505/fiorentina-latsio-5-2-emfatiki-viola-ypochreosan-tin-omada-tou-manda-stin-proti-tis-itta/"
    ],
    "at": 1798909381366
+  },
+  {
+   "id": "1br0ugo",
+   "kind": "new",
+   "t": "Premier League: Η Άρσεναλ ξέφυγε στο +7, νέα ανατροπή για τη Λίβερπουλ",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Kingsport",
+    "Metrosport",
+    "Gazzetta",
+    "Sky Sports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899270/podosfairo/premier-league-i-arsenal-xefyge-sto-7-nea-anatropi-gia-ti-liverpoul.html",
+    "https://kingsport.gr/premier-league-anomali-prosgeiosi-gia-giounaitent-nikes-gia-arsenal-kai-liverpoul/",
+    "https://www.metrosport.gr/premier-league-agchotiki-niki-gia-ti-liverpoyl-aneti-i-arsenal-okto-gkol-sto-mprentfornt-1338984"
+   ],
+   "at": 1798912188226
+  },
+  {
+   "id": "130padu",
+   "kind": "new",
+   "t": "Νίκη στο ρελαντί για την πρωταθλήτρια Άρσεναλ",
+   "slug": "",
+   "src": [
+    "inPAOK",
+    "ΕΡΤ Sports",
+    "Sky Sports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://inpaok.com/928661/niki-sto-relanti-gia-tin-protathlitria-arsenal/",
+    "https://www.ertsports.gr/podosfairo/premier-league/niki-sto-relanti-gia-tin-protathlitria-arsenal-isopalia-me-8-gkol-sto-londino-gia-mprentfornt-kai-kristal-palas/",
+    "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630"
+   ],
+   "at": 1798912188226
+  },
+  {
+   "id": "56ps4i",
+   "kind": "new",
+   "t": "Αρμάνι Μιλάνο: Ανησυχία με Ράιτ",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/euroleague/2599710/armani-milano-anisyhia-me-rait",
+    "https://www.eurohoops.net/en/euroleague/2058426/kyle-allman-sidelined-with-hamstring-injury/"
+   ],
+   "at": 1798912188226
+  },
+  {
+   "id": "1c8xti3",
+   "kind": "new",
+   "t": "Γιουβέντους - Ζάλγκιρις Κάουνας 82-105: Έκανε το πρώτο βήμα",
+   "slug": "",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/mpasket-lithoyania/2599698/gioybentoys-zalgkiris-kaoynas-82-105-ekane-proto-bima"
+   ],
+   "at": 1798912188226
   }
  ]
 }
