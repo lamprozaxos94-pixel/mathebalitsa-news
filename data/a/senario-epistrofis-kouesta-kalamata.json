@@ -1,0 +1,68 @@
+{
+ "slug": "senario-epistrofis-kouesta-kalamata",
+ "sp": "fb",
+ "tag": "rum",
+ "t": "Σενάριο για Κουέστα και Καλαμάτα",
+ "te": "Rumor for Cuesta and Kalamata",
+ "x": "Σύμφωνα με πληροφορίες, η Καλαμάτα εξετάζει την περίπτωση απόκτησης του πρώην τερματοφύλακα του Άρη, Χουλιάν Κουέστα.",
+ "xe": "According to reports, Kalamata is considering the acquisition of former Aris goalkeeper Julian Cuesta.",
+ "body": [
+  "Σύμφωνα με δημοσιεύματα, η [Καλαμάτα](/prognostika/metagrafes-super-league#t-καλαματα) φέρεται να εξετάζει την απόκτηση του πρώην τερματοφύλακα του Άρη, Χουλιάν Κουέστα, ο οποίος βρίσκεται στο προσκήνιο για μια πιθανή επιστροφή στην Ελλάδα.",
+  "Η [ΑΕΚ](/prognostika/metagrafes-super-league#t-αεκ) θα υποδεχθεί την [Καλαμάτα](/prognostika/vathmologia-super-league) στις 16 Ιανουαρίου στη Νέα Φιλαδέλφεια."
+ ],
+ "bodyEn": [
+  "According to reports, Kalamata is allegedly examining the acquisition of former Aris goalkeeper Julian Cuesta, who is in the spotlight for a potential return to Greece.",
+  "AEK will host Kalamata on January 16 in Nea Filadelfeia."
+ ],
+ "kw": [
+  "Κουέστα",
+  "Καλαμάτα",
+  "ΑΕΚ",
+  "μεταγραφές"
+ ],
+ "lk": [
+  {
+   "n": "Καλαμάτα",
+   "ne": "Kalamata",
+   "h": "/prognostika/metagrafes-super-league#t-καλαματα",
+   "he": "/prognostika/metagrafes-super-league#t-καλαματα"
+  },
+  {
+   "n": "ΑΕΚ",
+   "ne": "AEK",
+   "h": "/prognostika/metagrafes-super-league#t-αεκ",
+   "he": "/prognostika/metagrafes-super-league#t-αεκ"
+  },
+  {
+   "n": "Καλαμάτα",
+   "ne": "Kalamata",
+   "h": "/prognostika/vathmologia-super-league",
+   "he": "/prognostika/vathmologia-super-league"
+  }
+ ],
+ "src": [
+  {
+   "n": "Enwsi",
+   "u": "https://www.enwsi.gr/1899165/podosfairo/senario-epistrofis-tou-kouesta-stin-ellada-gia-tin-kalamata.html"
+  }
+ ],
+ "srcT": [
+  "Σενάριο επιστροφής του Κουέστα στην Ελλάδα για την Καλαμάτα"
+ ],
+ "teams": [
+  "ΑΕΚ",
+  "ΑΕΚ",
+  "Καλαμάτα",
+  "Φιλαδέλφεια Σίξερς"
+ ],
+ "keys": [
+  "bk_gr",
+  "sl",
+  "bk_nbae"
+ ],
+ "lg": "Basket League",
+ "d": 1798889458000,
+ "up": 1798900777648,
+ "pr": 1,
+ "checked": 1798900777648
+}

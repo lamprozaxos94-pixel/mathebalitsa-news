@@ -1,67 +1,7 @@
 {
- "at": 1798898475170,
+ "at": 1798900777648,
  "apprOk": true,
  "items": [
-  {
-   "id": "uk8puf",
-   "kind": "new",
-   "t": "Επίσημο: Εποχή Γκαλμπιάτι στον πάγκο της Μπαρτσελόνα",
-   "slug": "",
-   "src": [
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.sportal.gr/basket/article/episimo-epochi-gkalbiati-ston-pagko-tis-bartselona"
-   ],
-   "at": 1798812904911
-  },
-  {
-   "id": "z0b5es",
-   "kind": "new",
-   "t": "Ποδαρικό στο 2027 με τριπλό Goal/Goal και Ενισχυμένο Παρολί στο 5.70 στη Superbet!",
-   "slug": "",
-   "src": [
-    "inPAOK",
-    "Athletiko",
-    "Sportal"
-   ],
-   "urls": [
-    "https://inpaok.com/928603/podariko-sto-2027-me-triplo-goal-goal-kai-enischymeno-paroli-sto-5-70-sti-superbet/",
-    "https://www.athletiko.gr/podariko-sto-2027-me-triplo-goal-goal-kai-enischymeno-paroli-sto-5-70-sti-superbet-125776",
-    "https://www.sportal.gr/sportal-bet/article/to-2027-bainei-me-over-kai-enischymeno-paroli-sto-4-00-sti-superbet"
-   ],
-   "at": 1798812904911
-  },
-  {
-   "id": "wy3oet",
-   "kind": "new",
-   "t": "Μαρινάκης: «Πιο ισχυρή από ποτέ η δέσμευση για μία ανταγωνιστική Νότιγχαμ σε Αγγλία και Ευρώπη» (pic)",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "Athletiko",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/marinakis-i-desmefsi-mou-na-kathieroso-ti-notigcham-os-dynami-stin-anglia-kai-tin-evropi-paramenei-ischyri-pic",
-    "https://www.athletiko.gr/marinakis-i-desmeysi-moy-gia-ti-notigcham-forest-paramenei-ischyri-oso-pote-125779",
-    "https://www.gazzetta.gr/football/premier-league/2599498/marinakis-pio-ishyri-apo-pote-i-desmeysi-gia-mia-antagonistiki"
-   ],
-   "at": 1798812904911
-  },
-  {
-   "id": "4cm4h5",
-   "kind": "new",
-   "t": "Άρης: Με επιστροφές και ερωτηματικά η προετοιμασία για το ντέρμπι με τον Ηρακλή",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/mpasket/gbl/aris-me-epistrofes-kai-erotimatika-i-proetoimasia-gia-to-ntermpi-me-ton-irakli/"
-   ],
-   "at": 1798812904911
-  },
   {
    "id": "1ku6zqm",
    "kind": "new",
@@ -563,17 +503,16 @@
    "t": "EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή",
    "slug": "",
    "src": [
-    "Sportime",
-    "Gazzetta",
     "Novasports",
     "Sportal",
     "Enwsi",
-    "Athletiko"
+    "Athletiko",
+    "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://sportime.gr/basket/euroleague-ston-aera-i-epistrofi-sto-israil-provlima-ke-me-tin-ntoumpai-bc",
-    "https://www.gazzetta.gr/basketball/euroleague/2599627/euroleague-dedomeni-i-anatropi-tis-apofasis-epistrofis-ton-agonon-sto",
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320859/ntoumpai-bc-pithani-epistrofi-sti-vosnia-logo-tis-empolemis-katastasis-sti-mesi-anatoli/"
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320859/ntoumpai-bc-pithani-epistrofi-sti-vosnia-logo-tis-empolemis-katastasis-sti-mesi-anatoli/",
+    "https://www.sportal.gr/basket/article/kai-i-ntoubai-ston-aera-logo-ton-exelixeon-sti-mesi-anatoli-anoichto-to-senario-metakomisis-sti-vosnia",
+    "https://www.enwsi.gr/1899169/basket/metamesonyktia-epicheirisi-apomakrynsis-tis-chapoel-tel-aviv-to-plano-diafygis-apo-to-israil.html"
    ],
    "at": 1798873269746
   },
@@ -826,17 +765,17 @@
    "t": "Στην Ίπσουιτς ο Ράφα Μπενίτεθ",
    "slug": "",
    "src": [
-    "Sportal",
-    "Novasports",
     "Athletiko",
     "Gazzetta",
     "Metrosport",
-    "Enwsi"
+    "Enwsi",
+    "to10",
+    "Athletic.gr"
    ],
    "urls": [
-    "https://www.sportal.gr/podosfairo/article/rafa-beniteth-epistrofi-se-omada-ekplixi-stin-premier-league-pic",
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320901/ipsouits-anelave-ta-inia-o-rafa-mpeniteth/",
-    "https://www.athletiko.gr/epestrepse-stin-premier-league-o-mpeniteth-anelave-tin-ipsoyits-125896"
+    "https://www.athletiko.gr/epestrepse-stin-premier-league-o-mpeniteth-anelave-tin-ipsoyits-125896",
+    "https://www.gazzetta.gr/football/premier-league/2599641/rafa-mpeniteth-epestrepse-stin-premier-league",
+    "https://www.metrosport.gr/premier-league-i-megali-epistrofi-toy-rafa-mpeniteth-poia-omada-anelave-1338953"
    ],
    "at": 1798890930242
   },
@@ -1017,32 +956,6 @@
    "at": 1798897109813
   },
   {
-   "id": "1kda1ap",
-   "kind": "upd",
-   "t": "Τέλος συνεργασίας της Φενέρμπαχτσε με τον Μακσβίτις",
-   "slug": "fenerbahce-maksvytis-rytas-apochorisi",
-   "src": [
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/mpasket/diethni-mpasket/apoxorise-o-maksvitis-apo-ti-fenermpaxtse-analamvanei-ti-ritas-vilnious/"
-   ],
-   "at": 1798897109813
-  },
-  {
-   "id": "z45748",
-   "kind": "new",
-   "t": "Με γεμάτο PAOK Sports Arena και στόχο την επιστροφή στις νίκες κάνει ποδαρικό στο 2027 ο ΠΑΟΚ",
-   "slug": "",
-   "src": [
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/me-gemato-paok-sports-arena-kai-stocho-tin-epistrofi-stis-nikes-kanei-podariko-sto-2027-o-paok-1338964-1338965"
-   ],
-   "at": 1798898475170
-  },
-  {
    "id": "19mp595",
    "kind": "new",
    "t": "Μασταντουόνο: Εκτός βασικής ενδεκάδας στη Φιορεντίνα – Τι ισχύει με το σενάριο επιστροφής στη Ρεάλ Μαδρίτης",
@@ -1084,19 +997,64 @@
    "at": 1798898475170
   },
   {
-   "id": "qk3kcq",
-   "kind": "upd",
-   "t": "Σακίλ Ο’Νιλ: Φήμες για Γιόκιτς στους Λέικερς με Λούκα",
-   "slug": "sakil-o-nil-giokis-leikers",
+   "id": "e46n1a",
+   "kind": "new",
+   "t": "Έξι ευρωπαϊκοί σύλλογοι στο «κυνήγι» του Τετέι!",
+   "slug": "",
    "src": [
-    "Eurohoops",
+    "Ola Prasina 1908",
     "BasketNews"
    ],
    "urls": [
-    "https://www.eurohoops.net/el/nba-news-el/2058314/o-sakil-stelni-giokits-stous-leikers-tha-ine-tromaktiko/",
-    "https://basketnews.com/news-262276-lakers-nuggets-nikola-jokic-luka-doncic-potential-trade.html"
+    "https://olaprasina1908.gr/%cf%80%ce%bf%ce%b4%cf%8c%cf%83%cf%86%ce%b1%ce%b9%cf%81%ce%bf/exi-evropaikoi-syllogoi-sto-kynigi-tou-tetei/?utm_source=rss&utm_medium=rss&utm_campaign=exi-evropaikoi-syllogoi-sto-kynigi-tou-tetei",
+    "https://basketnews.com/news-262281-east-contender-emerges-as-norman-powell-suitor-trade-package-revealed.html"
    ],
-   "at": 1798898475170
+   "at": 1798900777648
+  },
+  {
+   "id": "1ebbf0p",
+   "kind": "new",
+   "t": "Σκαριόλο: «Μπαίνουμε και βγαίνουμε από το καταφύγιο – Φεύγουμε από το Ισραήλ»",
+   "slug": "",
+   "src": [
+    "Novasports",
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15321148/skariolo-mpainoume-kai-vgainoume-apo-to-katafygio-feygoume-apo-to-israil/",
+    "https://www.gazzetta.gr/basketball/euroleague/2599675/skariolo-prepei-na-pigainoerhomaste-sto-katafygio-molis-ginei-dynato"
+   ],
+   "at": 1798900777648
+  },
+  {
+   "id": "gx3s6t",
+   "kind": "new",
+   "t": "Ο Σκαριόλο αποκάλυψε το σχέδιο απομάκρυνσης της Χάποελ Τελ Αβίβ από την εμπόλεμη ζώνη",
+   "slug": "",
+   "src": [
+    "Sportal",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/o-skariolo-apokalypse-to-schedio-apomakrynsis-tis-chapoel-tel-aviv-apo-tin-ebolemi-zoni",
+    "https://www.athletiko.gr/o-skariolo-apokalypse-to-schedio-apodrasis-tis-chapoel-tel-aviv-apo-tin-empolemi-zoni-125911"
+   ],
+   "at": 1798900777648
+  },
+  {
+   "id": "wncong",
+   "kind": "new",
+   "t": "Μακάμπι Τελ Αβίβ: «Όλοι οι παίκτες και το σταφ βρίσκονται στα σπίτια τους σε προστατευμένους χώρους»",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/mpasket/euroleague/makampi-tel-aviv-oloi-oi-paiktes-kai-to-staf-vriskontai-sta-spitia-tous-se-prostateymenous-xorous/",
+    "https://www.sportal.gr/basket/article/se-prostatevmenous-chorous-oi-paiktes-tis-makabi-i-enimerosi-tis-omadas"
+   ],
+   "at": 1798900777648
   }
  ]
 }

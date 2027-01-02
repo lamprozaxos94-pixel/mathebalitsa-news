@@ -1,6 +1,339 @@
 {
  "items": [
   {
+   "slug": "sakil-o-nil-giokis-leikers",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1280px-Crypto.com_Arena_exterior_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Troutfarm27",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg",
+    "what": "Crypto.com Arena"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Σακίλ Ο’Νιλ: «Έχω ακούσει φήμες για Γιόκιτς στους Λέικερς με Ντόντσιτς»",
+   "te": "Shaquille O'Neal: \"I've heard rumors of Jokic joining Luka in LA\"",
+   "x": "Ο Σακίλ Ο'Νιλ μετέφερε σε τηλεοπτική του εμφάνιση τη φήμη πως ο Νίκολα Γιόκιτς ενδέχεται να μετακομίσει στους Λος Άντζελες Λέικερς για να αγωνιστεί μαζί με τον Λούκα Ντόντσιτς.",
+   "xe": "Shaquille O'Neal shared a rumor during a TV appearance that Nikola Jokic could move to the Los Angeles Lakers to play alongside Luka Doncic.",
+   "kw": [
+    "Σακίλ Ο'Νιλ",
+    "Νίκολα Γιόκιτς",
+    "Λούκα Ντόντσιτς",
+    "Λέικερς",
+    "Νάγκετς",
+    "NBA"
+   ],
+   "lk": [
+    {
+     "n": "Λος Άντζελες Λέικερς",
+     "ne": "Los Angeles Lakers",
+     "h": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς",
+     "he": "/prognostika/metagrafes-nba#t-λος-αντζελες-λεικερς"
+    },
+    {
+     "n": "NBA",
+     "ne": "NBA",
+     "h": "/prognostika/nba",
+     "he": "/prognostika/nba"
+    },
+    {
+     "n": "μεταγραφές NBA",
+     "ne": "NBA transfers",
+     "h": "/prognostika/metagrafes-nba",
+     "he": "/prognostika/metagrafes-nba"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/nba/2599544/sakil-o-nil-eho-akoysei-fimes-pos-o-giokits-tha-paei-sto-los-antzeles"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899093/basket/o-sakil-o-nil-anapse-foties-akougetai-oti-o-giokits-tha-paei-stous-leikers.html"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/o-sakil-o-nil-anapse-foties-akoygetai-oti-o-giokits-tha-paei-stoys-leikers-me-ton-ntontsits-125800"
+    },
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/"
+    },
+    {
+     "n": "Eurohoops",
+     "u": "https://www.eurohoops.net/el/nba-news-el/2058314/o-sakil-stelni-giokits-stous-leikers-tha-ine-tromaktiko/"
+    }
+   ],
+   "srcT": [
+    "Ο Σακίλ στέλνει Γιόκιτς… στους Λέικερς: “Θα είναι τρομακτικό”"
+   ],
+   "teams": [
+    "Λος Άντζελες Λέικερς"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798882834000,
+   "up": 1798832887577,
+   "mod": 1798900777648,
+   "pr": 5,
+   "checked": 1798900777648
+  },
+  {
+   "slug": "fenerbahce-maksvytis-rytas-apochorisi",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fenerbahce_%C3%9Clker_Arena.jpg/1280px-Fenerbahce_%C3%9Clker_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "https://www.flickr.com/photos/davidcjones/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Fenerbahce_%C3%9Clker_Arena.jpg",
+    "what": "Αρένα Ούλκερ Σπορτς"
+   },
+   "sp": "bk",
+   "tag": "res",
+   "t": "Τέλος συνεργασίας της Φενέρμπαχτσε με τον Μακσβίτις",
+   "te": "Fenerbahce and Jasikevicius part ways with Jasikevicius",
+   "x": "Παρελθόν αποτελεί από την τεχνική ηγεσία της Φενέρμπαχτσε ο Κάζις Μακσβίτις, με τον Λιθουανό προπονητή να συνεχίζει την καριέρα του στη Ρίτας.",
+   "xe": "Kazys Maksvytis has left Fenerbahce and joined Rytas.",
+   "kw": [
+    "Φενέρμπαχτσε",
+    "Μακσβίτις",
+    "Ρίτας",
+    "Ευρωλίγκα",
+    "Γιασικεβίτσιους"
+   ],
+   "lk": [
+    {
+     "n": "Φενέρμπαχτσε",
+     "ne": "Fenerbahce",
+     "h": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε",
+     "he": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε"
+    },
+    {
+     "n": "Ευρωλίγκα",
+     "ne": "Euroleague",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/prognostika/vathmologia-euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/basketball/euroleague/2599547/fenermpahtse-parelthon-o-maksbitis-anakoinothike-apo-ti-ritas"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/apochorise-apo-ti-fenermpachtse-o-maksvitis-senaria-epistrofis-sti-lithoyania-gia-tin-ritas-vilnioys-125807"
+    },
+    {
+     "n": "ΕΡΤ Sports",
+     "u": "https://www.ertsports.gr/mpasket/diethni-mpasket/apoxorise-o-maksvitis-apo-ti-fenermpaxtse-analamvanei-ti-ritas-vilnious/"
+    }
+   ],
+   "srcT": [
+    "Φενέρμπαχτσε: Παρελθόν ο Μακσβίτις, ανακοινώθηκε από τη Ρίτας",
+    "Αποχώρησε από τη Φενέρμπαχτσε ο Μακσβίτις - Σενάρια επιστροφής στη Λιθουανία για την Ρίτας Βίλνιους",
+    "Αποχώρησε ο Μακσβίτις από τη Φενέρμπαχτσε, αναλαμβάνει τη Ρίτας Βίλνιους"
+   ],
+   "teams": [
+    "Φενέρμπαχτσε",
+    "Φενέρμπαχτσε"
+   ],
+   "keys": [
+    "bk_eu",
+    "tr"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798895040000,
+   "up": 1798839470159,
+   "mod": 1798900777648,
+   "pr": 3,
+   "checked": 1798900777648
+  },
+  {
+   "slug": "senario-epistrofis-kouesta-kalamata",
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Σενάριο για Κουέστα και Καλαμάτα",
+   "te": "Rumor for Cuesta and Kalamata",
+   "x": "Σύμφωνα με πληροφορίες, η Καλαμάτα εξετάζει την περίπτωση απόκτησης του πρώην τερματοφύλακα του Άρη, Χουλιάν Κουέστα.",
+   "xe": "According to reports, Kalamata is considering the acquisition of former Aris goalkeeper Julian Cuesta.",
+   "kw": [
+    "Κουέστα",
+    "Καλαμάτα",
+    "ΑΕΚ",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "Καλαμάτα",
+     "ne": "Kalamata",
+     "h": "/prognostika/metagrafes-super-league#t-καλαματα",
+     "he": "/prognostika/metagrafes-super-league#t-καλαματα"
+    },
+    {
+     "n": "ΑΕΚ",
+     "ne": "AEK",
+     "h": "/prognostika/metagrafes-super-league#t-αεκ",
+     "he": "/prognostika/metagrafes-super-league#t-αεκ"
+    },
+    {
+     "n": "Καλαμάτα",
+     "ne": "Kalamata",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899165/podosfairo/senario-epistrofis-tou-kouesta-stin-ellada-gia-tin-kalamata.html"
+    }
+   ],
+   "srcT": [
+    "Σενάριο επιστροφής του Κουέστα στην Ελλάδα για την Καλαμάτα"
+   ],
+   "teams": [
+    "ΑΕΚ",
+    "ΑΕΚ",
+    "Καλαμάτα",
+    "Φιλαδέλφεια Σίξερς"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl",
+    "bk_nbae"
+   ],
+   "lg": "Basket League",
+   "d": 1798889458000,
+   "up": 1798900777648,
+   "pr": 1,
+   "checked": 1798900777648
+  },
+  {
+   "slug": "alperen-sengun-rokers-maveriks-114-104",
+   "img": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Toyota_Center_Downtown_Houston_TX_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "Chanilim714",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Toyota_Center_Downtown_Houston_TX_-_panoramio.jpg",
+    "what": "Toyota Center"
+   },
+   "sp": "bk",
+   "tag": "res",
+   "t": "Αλπερέν Σενγκούν: «Πρέπει να μεγαλώσουμε» μετά από τέσσερις σερί ήττες",
+   "te": "Alperen Sengun urges Rockets to grow up after fourth consecutive defeat",
+   "x": "Οι Χιούστον Ρόκετς ηττήθηκαν με 114-104 από τους Ντάλας Μάβερικς και ο Αλπερέν Σενγκούν ζήτησε από την ομάδα του να σοβαρευτεί.",
+   "xe": "The Houston Rockets suffered a 114-104 defeat against the Dallas Mavericks, with Alperen Sengun urging his team to grow up.",
+   "kw": [
+    "Αλπερέν Σενγκούν",
+    "Χιούστον Ρόκετς",
+    "Ντάλας Μάβερικς",
+    "NBA"
+   ],
+   "sc": "114-104",
+   "h": "Ντάλας Μάβερικς",
+   "a": "Χιούστον Ρόκετς",
+   "lk": [
+    {
+     "n": "Χιούστον Ρόκετς",
+     "ne": "Houston Rockets",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    },
+    {
+     "n": "Ντάλας Μάβερικς",
+     "ne": "Dallas Mavericks",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    },
+    {
+     "n": "Ρόκετς",
+     "ne": "Rockets",
+     "h": "/prognostika/vathmologia-nba",
+     "he": "/prognostika/vathmologia-nba"
+    }
+   ],
+   "src": [
+    {
+     "n": "Eurohoops",
+     "u": "https://www.eurohoops.net/en/nba-news/2058370/alperen-sengun-urges-rockets-to-grow-up-after-fourth-straight-loss/"
+    }
+   ],
+   "srcT": [
+    "Alperen Sengun urges Rockets to “grow up” after fourth straight loss"
+   ],
+   "teams": [
+    "Χιούστον Ρόκετς",
+    "Ντάλας Μάβερικς"
+   ],
+   "keys": [
+    "bk_nbae",
+    "bk_nbaw"
+   ],
+   "lg": "NBA",
+   "d": 1798892482000,
+   "up": 1798900777648,
+   "pr": 1,
+   "checked": 1798900777648
+  },
+  {
+   "slug": "polemos-sto-iran-kai-metagrafes-super-league",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_stand_of_Municipal_Stadium_of_Kaminades_Karditsa.jpg/1280px-The_stand_of_Municipal_Stadium_of_Kaminades_Karditsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Znickos",
+    "lic": "CC0",
+    "src": "https://commons.wikimedia.org/wiki/File:The_stand_of_Municipal_Stadium_of_Kaminades_Karditsa.jpg",
+    "what": ""
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Πώς ο πόλεμος στο Ιράν μπορεί να επηρεάσει τις μεταγραφές",
+   "te": "How the war in Iran could affect transfers",
+   "x": "Οι εξελίξεις στη Μέση Ανατολή και ο πόλεμος στο Ιράν ενδέχεται να φέρουν αλλαγές στη χειμερινή μεταγραφική περίοδο για τις ομάδες της Σούπερ Λίγκας.",
+   "xe": "Middle East developments and the war in Iran may bring changes to the winter transfer window for Super League teams.",
+   "kw": [
+    "πόλεμος",
+    "Ιράν",
+    "μεταγραφές",
+    "Σούπερ Λίγκας"
+   ],
+   "lk": [
+    {
+     "n": "Σούπερ Λίγκας",
+     "ne": "Super League",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    },
+    {
+     "n": "μεταγραφές",
+     "ne": "transfers",
+     "h": "/prognostika/metagrafes-super-league",
+     "he": "/prognostika/metagrafes-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/podosfairo/article/pos-o-polemos-sto-iran-borei-na-allaxei-ta-metagrafika-dedomena-sti-super-league"
+    }
+   ],
+   "srcT": [
+    "Πώς ο πόλεμος στο Ιράν μπορεί να αλλάξει τα μεταγραφικά δεδομένα στη Super League"
+   ],
+   "teams": [],
+   "keys": [
+    "sl"
+   ],
+   "lg": "Super League",
+   "d": 1798889621000,
+   "up": 1798900777648,
+   "pr": 1,
+   "checked": 1798900777648
+  },
+  {
    "slug": "pari-xerei-gia-gildiz-120-ekat-giouventous",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tribuna_%22sud%22_Juventus_Stadium.JPG/1280px-Tribuna_%22sud%22_Juventus_Stadium.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1782,69 +2115,6 @@
    "checked": 1798839470159
   },
   {
-   "slug": "fenerbahce-maksvytis-rytas-apochorisi",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fenerbahce_%C3%9Clker_Arena.jpg/1280px-Fenerbahce_%C3%9Clker_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "https://www.flickr.com/photos/davidcjones/",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Fenerbahce_%C3%9Clker_Arena.jpg",
-    "what": "Αρένα Ούλκερ Σπορτς"
-   },
-   "sp": "bk",
-   "tag": "gen",
-   "t": "Τέλος συνεργασίας της Φενέρμπαχτσε με τον Μακσβίτις",
-   "te": "Maksvytis leaves Fenerbahce for Rytas",
-   "x": "Παρελθόν αποτελεί από την τεχνική ηγεσία της Φενέρμπαχτσε ο Κάζις Μακσβίτις, με τον Λιθουανό προπονητή να συνεχίζει την καριέρα του στη Ρίτας.",
-   "xe": "Kazys Maksvytis leaves Fenerbahce and joins Rytas.",
-   "kw": [
-    "Φενέρμπαχτσε",
-    "Μακσβίτις",
-    "Ρίτας",
-    "μπάσκετ"
-   ],
-   "lk": [
-    {
-     "n": "Φενέρμπαχτσε",
-     "ne": "Fenerbahce",
-     "h": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε",
-     "he": "/prognostika/metagrafes-euroleague#t-φενερμπαχτσε"
-    },
-    {
-     "n": "Ευρωλίγκα",
-     "ne": "Euroleague",
-     "h": "/prognostika/vathmologia-euroleague",
-     "he": "/prognostika/vathmologia-euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/euroleague/2599547/fenermpahtse-parelthon-o-maksbitis-anakoinothike-apo-ti-ritas"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/apochorise-apo-ti-fenermpachtse-o-maksvitis-senaria-epistrofis-sti-lithoyania-gia-tin-ritas-vilnioys-125807"
-    }
-   ],
-   "srcT": [
-    "Φενέρμπαχτσε: Παρελθόν ο Μακσβίτις, ανακοινώθηκε από τη Ρίτας",
-    "Αποχώρησε από τη Φενέρμπαχτσε ο Μακσβίτις - Σενάρια επιστροφής στη Λιθουανία για την Ρίτας Βίλνιους"
-   ],
-   "teams": [
-    "Φενέρμπαχτσε",
-    "Φενέρμπαχτσε"
-   ],
-   "keys": [
-    "bk_eu",
-    "tr"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798831883000,
-   "up": 1798839470159,
-   "pr": 2,
-   "checked": 1798839470159
-  },
-  {
    "slug": "symfonia-panathinaikou-me-sarleroua-gia-ton-frednti-empeba",
    "sp": "fb",
    "tag": "rum",
@@ -1976,83 +2246,6 @@
    "d": 1798831680000,
    "up": 1798837417430,
    "pr": 1,
-   "checked": 1798837417430
-  },
-  {
-   "slug": "sakil-o-nil-giokis-leikers",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1280px-Crypto.com_Arena_exterior_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Troutfarm27",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg",
-    "what": "Crypto.com Arena"
-   },
-   "sp": "bk",
-   "tag": "rum",
-   "t": "Σακίλ Ο’Νιλ: Φήμες για Γιόκιτς στους Λέικερς με Λούκα",
-   "te": "Shaq: Rumors of Jokic joining Lakers with Luka",
-   "x": "Νέες δηλώσεις έκανε ο Σακίλ Ο’Νιλ σχετικά με τις φήμες που θέλουν τον Νίκολα Γιόκιτς να μετακινείται στους Λος Άντζελες Λέικερς μαζί με τον Λούκα Ντόντσιτς.",
-   "xe": "Shaq made new statements about rumors linking Nikola Jokic to the Los Angeles Lakers with Luka Doncic.",
-   "kw": [
-    "Σακίλ Ο’Νιλ",
-    "Γιόκιτς",
-    "Λος Άντζελες Λέικερς",
-    "NBA",
-    "Λούκα"
-   ],
-   "lk": [
-    {
-     "n": "NBA",
-     "ne": "NBA",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    },
-    {
-     "n": "Μεταγραφές NBA",
-     "ne": "NBA Transfers",
-     "h": "/prognostika/metagrafes-nba",
-     "he": "/prognostika/metagrafes-nba"
-    },
-    {
-     "n": "Βαθμολογία NBA",
-     "ne": "NBA Standings",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/basketball/nba/2599544/sakil-o-nil-eho-akoysei-fimes-pos-o-giokits-tha-paei-sto-los-antzeles"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1899093/basket/o-sakil-o-nil-anapse-foties-akougetai-oti-o-giokits-tha-paei-stous-leikers.html"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/o-sakil-o-nil-anapse-foties-akoygetai-oti-o-giokits-tha-paei-stoys-leikers-me-ton-ntontsits-125800"
-    },
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/mpasket/event/nba/article/15320168/sakil-o-nil-akouo-fimes-gia-giokits-stous-leikers-me-ton-louka-tha-einai-tromaktiko/"
-    }
-   ],
-   "srcT": [
-    "Σακίλ Ο’Νιλ: «Ακούω φήμες για Γιόκιτς στους Λέικερς με τον Λούκα – Θα είναι τρομακτικό»"
-   ],
-   "teams": [
-    "Λος Άντζελες Λέικερς"
-   ],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798833551000,
-   "up": 1798832887577,
-   "mod": 1798837417430,
-   "pr": 4,
    "checked": 1798837417430
   },
   {
@@ -3787,225 +3980,7 @@
    "up": 1798746127772,
    "pr": 2,
    "checked": 1798746127772
-  },
-  {
-   "slug": "lints-ananeose-o-ntaniel-farke-eos-to-2029",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/East_Stand%2C_Elland_Road_%2820th_February_2013%29_008.JPG/1280px-East_Stand%2C_Elland_Road_%2820th_February_2013%29_008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Mtaylor848",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:East_Stand,_Elland_Road_(20th_February_2013)_008.JPG",
-    "what": "Έλαντ Ρόουντ"
-   },
-   "sp": "fb",
-   "tag": "con",
-   "t": "Λιντς: Ανανέωσε ο Ντάνιελ Φάρκε έως το 2029",
-   "te": "Leeds: Daniel Farke extends contract until 2029",
-   "x": "Ο Ντάνιελ Φάρκε συμφώνησε σε νέο συμβόλαιο με τη Λιντς έως τον Ιούνιο του 2029. Η διοίκηση των «παγωνιών» ανακοίνωσε την παραμονή του 50χρονου Γερμανού τεχνικού ως πρωτοχρονιάτικο δώρο στους φιλάθλους της.",
-   "xe": "Daniel Farke agreed to a new contract with Leeds United until June 2029. The club's board announced the stay of the 50-year-old German manager as a New Year's gift to the fans.",
-   "kw": [
-    "Λιντς",
-    "Ντάνιελ Φάρκε",
-    "Premier League",
-    "ανανέωση συμβολαίου"
-   ],
-   "lk": [
-    {
-     "n": "Premier League",
-     "ne": "Premier League",
-     "h": "/prognostika/premier-league",
-     "he": "/prognostika/premier-league"
-    },
-    {
-     "n": "Μεταγραφές Λιντς",
-     "ne": "Leeds Transfers",
-     "h": "/prognostika/metagrafes-premier-league#t-λιντς",
-     "he": "/prognostika/metagrafes-premier-league#t-λιντς"
-    },
-    {
-     "n": "Βαθμολογία Premier League",
-     "ne": "Premier League Standings",
-     "h": "/prognostika/vathmologia-premier-league",
-     "he": "/prognostika/vathmologia-premier-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/podosfairo/premier-league/stin-texniki-igesia-tis-lints-eos-to-2029-o-ntaniel-farke/"
-    }
-   ],
-   "srcT": [
-    "Στην τεχνική ηγεσία της Λιντς έως το 2029 ο Ντάνιελ Φάρκε"
-   ],
-   "teams": [
-    "Λιντς"
-   ],
-   "keys": [
-    "pl"
-   ],
-   "lg": "Premier League",
-   "d": 1798730100000,
-   "up": 1798743898611,
-   "pr": 1,
-   "checked": 1798743898611
-  },
-  {
-   "slug": "taison-anakoinose-to-telos-tis-karieras-tou-to-2027",
-   "sp": "fb",
-   "tag": "gen",
-   "t": "Τάισον: «Το 2027 θα είναι η τελευταία μου χρονιά ως ποδοσφαιριστής»",
-   "te": "Taison: '2027 will be my last year as a professional footballer'",
-   "x": "Ο Τάισον ανακοίνωσε μέσω ανάρτησης στα μέσα κοινωνικής δικτύωσης ότι το 2027 θα είναι η τελευταία σεζόν της ποδοσφαιρικής του καριέρας.",
-   "xe": "Taison announced via social media that 2027 will mark the final season of his football career.",
-   "kw": [
-    "Τάισον",
-    "ΠΑΟΚ",
-    "Super League",
-    "αποχώρηση"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές ΠΑΟΚ",
-     "ne": "PAOK Transfers",
-     "h": "/prognostika/metagrafes-super-league#t-παοκ",
-     "he": "/prognostika/metagrafes-super-league#t-παοκ"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "Βαθμολογία Super League",
-     "ne": "Super League Standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Athletic.gr",
-     "u": "https://www.athletic.gr/superleague-1/1071986-taison-tha-einai-i-teleutaia-mou-chronia-os-podosfairistis-kai-thelo-na-ti/"
-    },
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/podosfero/superleague/4531741/taison-thelo-na-zisoume-mia-apistefti-chronia-tha-ine-i-teleftea-mou-pic/"
-    },
-    {
-     "n": "Metrosport",
-     "u": "https://www.metrosport.gr/paok-taison-the-last-dance-o-teleytaios-choros-to-2027-1338836"
-    },
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/omades/paok/taison-tha-einai-i-teleytaia-mou-xronia-os-podosfairistis-kai-thelo-na-ti-moirasto-mazi-sas/"
-    }
-   ],
-   "srcT": [
-    "Τάισον: «Θα είναι η τελευταία μου χρονιά ως ποδοσφαιριστής και θέλω να τη μοιραστώ μαζί σας»",
-    "Τάισον: «Θέλω να ζήσουμε μια απίστευτη χρονιά, θα είναι η τελευταία μου» (pic)",
-    "Τάϊσον: «Θα είναι η τελευταία μου χρονιά ως επαγγελματίας ποδοσφαιριστής και θέλω να τη μοιραστώ μαζί σας, οπαδοί του ΠΑΟΚ»",
-    "Τάισον: «Θα είναι η τελευταία μου χρονιά ως ποδοσφαιριστής και θέλω να τη μοιραστώ μαζί σας»"
-   ],
-   "teams": [
-    "ΠΑΟΚ",
-    "ΠΑΟΚ"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl",
-    "br"
-   ],
-   "lg": "Basket League",
-   "d": 1798738976000,
-   "up": 1798743898611,
-   "pr": 4,
-   "checked": 1798743898611,
-   "img": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/42/Paok_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "Sascha H.",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Paok_stadium.jpg",
-    "what": "Γήπεδο Τούμπας"
-   }
-  },
-  {
-   "slug": "paok-protasi-luka-stojkovic-dinamo-zagreb",
-   "sp": "fb",
-   "tag": "rum",
-   "t": "ΠΑΟΚ: Σενάρια για πρόταση απόκτησης του Λούκα Στοϊκόβιτς της Ντιναμό Ζάγκρεμπ",
-   "te": "PAOK: Reports of an official bid for Dinamo Zagreb's Luka Stojkovic",
-   "x": "Δημοσιεύματα του εξωτερικού φέρνουν τον ΠΑΟΚ να έχει καταθέσει επίσημη πρόταση για την απόκτηση του Λούκα Στοϊκόβιτς από την Ντιναμό Ζάγκρεμπ.",
-   "xe": "Foreign reports claim PAOK have submitted an official bid to sign Luka Stojkovic from Dinamo Zagreb.",
-   "kw": [
-    "ΠΑΟΚ",
-    "Λούκα Στοϊκοβιτς",
-    "Ντιναμό Ζάγκρεμπ",
-    "Φούλαμ",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές ΠΑΟΚ",
-     "ne": "PAOK Transfers",
-     "h": "/prognostika/metagrafes-super-league#t-παοκ",
-     "he": "/en/predictions/super-league-transfers#t-paok"
-    },
-    {
-     "n": "Βαθμολογία Super League",
-     "ne": "Super League Standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/en/predictions/super-league-standings"
-    },
-    {
-     "n": "Βαθμολογία Premier League",
-     "ne": "Premier League Standings",
-     "h": "/prognostika/vathmologia-premier-league",
-     "he": "/en/predictions/premier-league-standings"
-    }
-   ],
-   "src": [
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/podosfero/superleague/4531660/protasi-tou-paok-gia-ton-sto%ce%90kovits-tis-ntinamo-zagkreb-pic/"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2599403/loyka-stoikobits-o-paok-katethese-prosfora-gia-asteri-tis-ntinamo"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/o-paok-ekane-protasi-gia-ton-stoikovits-125705"
-    },
-    {
-     "n": "inPAOK",
-     "u": "https://inpaok.com/928567/ekane-protasi-gia-ton-stoikovits-o-paok/"
-    }
-   ],
-   "srcT": [
-    "«Πρόταση του ΠΑΟΚ για τον Στοΐκοβιτς της Ντιναμό Ζάγκρεμπ» (pic)",
-    "Λούκα Στοϊκοβιτς: «Ο ΠΑΟΚ κατέθεσε προσφορά για το αστέρι της Ντιναμό Ζάγκρεμπ»",
-    "«Ο ΠΑΟΚ έκανε πρόταση για τον Στοΐκοβιτς»",
-    "«Έκανε πρόταση για τον Στοϊκοβιτς ο ΠΑΟΚ»"
-   ],
-   "teams": [
-    "ΠΑΟΚ",
-    "ΠΑΟΚ",
-    "Φούλαμ",
-    "Λάτσιο"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl",
-    "pl"
-   ],
-   "lg": "Basket League",
-   "d": 1798734609000,
-   "up": 1798740398582,
-   "pr": 4,
-   "checked": 1798740398582
   }
  ],
- "at": 1798898475170
+ "at": 1798900777648
 }

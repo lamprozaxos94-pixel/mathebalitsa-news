@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798900777648,
+   "m": "write",
+   "w": 9,
+   "s": 8,
+   "e": 23
+  },
+  {
    "at": 1798898475170,
    "m": "write",
    "w": 4,
@@ -692,113 +699,157 @@
    "w": 7,
    "s": 5,
    "e": 6
-  },
-  {
-   "at": 1798632078420,
-   "m": "write",
-   "w": 4,
-   "s": 1,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798898475170,
+  "at": 1798900777648,
   "feeds": {
    "Gazzetta": 47,
-   "Metrosport": 50,
-   "Athletiko": 50,
-   "Sportime": 50,
-   "Novasports": 50,
    "Sportal": 20,
+   "Metrosport": 50,
    "to10": 20,
-   "Athletic.gr": 20,
+   "Athletiko": 50,
+   "Novasports": 50,
+   "Sportime": 50,
    "Eurohoops (en)": 20,
-   "Sky Sports (en)": 12,
    "BasketNews (en)": 10,
-   "ESPN NBA (en)": 0,
-   "90min (en)": 90,
-   "RealGM (en)": 31,
-   "BBC Sport (en)": 67,
+   "Sky Sports (en)": 14,
+   "Athletic.gr": 20,
    "Enwsi": 20,
-   "inPAOK": 20,
+   "RealGM (en)": 31,
+   "90min (en)": 90,
+   "ESPN NBA (en)": 0,
    "Eurohoops": 20,
-   "Ola Prasina 1908": 10,
+   "BBC Sport (en)": 68,
    "ΕΡΤ Sports": 35,
+   "Ola Prasina 1908": 10,
+   "inPAOK": 20,
    "Kingsport": 20
   },
-  "picked": 22,
+  "picked": 30,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Με γεμάτο PAOK Sports Arena και στόχο την επιστροφή στις νίκες κάνει ποδαρικό στο 2027 ο ΠΑΟΚ",
-    "src": "Metrosport"
+    "t": "Έξι ευρωπαϊκοί σύλλογοι στο «κυνήγι» του Τετέι!",
+    "src": "Ola Prasina 1908, BasketNews"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Μασταντουόνο: Εκτός βασικής ενδεκάδας στη Φιορεντίνα – Τι ισχύει με το σενάριο επιστροφής στη Ρεάλ Μαδρίτης",
-    "src": "Novasports"
+    "t": "Σκαριόλο: «Μπαίνουμε και βγαίνουμε από το καταφύγιο – Φεύγουμε από το Ισραήλ»",
+    "src": "Novasports, Gazzetta"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "ΑΕΚ: Εκτός μάχης τρεις ενόψει Καρδίτσας",
-    "src": "Gazzetta"
+    "t": "Ο Σκαριόλο αποκάλυψε το σχέδιο απομάκρυνσης της Χάποελ Τελ Αβίβ από την εμπόλεμη ζώνη",
+    "src": "Sportal, Athletiko"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "LIVE: Φιορεντίνα - Λάτσιο",
-    "src": "Gazzetta, to10"
+    "t": "Μακάμπι Τελ Αβίβ: «Όλοι οι παίκτες και το σταφ βρίσκονται στα σπίτια τους σε προστατευμένους χώρους»",
+    "src": "ΕΡΤ Sports, Sportal"
+   },
+   {
+    "slug": "polemos-sto-iran-kai-metagrafes-super-league",
+    "t": "Πώς ο πόλεμος στο Ιράν μπορεί να επηρεάσει τις μεταγραφές",
+    "src": "Sportal"
+   },
+   {
+    "slug": "alperen-sengun-rokers-maveriks-114-104",
+    "t": "Αλπερέν Σενγκούν: «Πρέπει να μεγαλώσουμε» μετά από τέσσερις σερί ήττες",
+    "src": "Eurohoops"
+   },
+   {
+    "slug": "senario-epistrofis-kouesta-kalamata",
+    "t": "Σενάριο για Κουέστα και Καλαμάτα",
+    "src": "Enwsi"
+   },
+   {
+    "slug": "fenerbahce-maksvytis-rytas-apochorisi",
+    "t": "Τέλος συνεργασίας της Φενέρμπαχτσε με τον Μακσβίτις (ενημέρωση)",
+    "src": "Gazzetta, Athletiko, ΕΡΤ Sports"
+   },
+   {
+    "slug": "sakil-o-nil-giokis-leikers",
+    "t": "Σακίλ Ο’Νιλ: «Έχω ακούσει φήμες για Γιόκιτς στους Λέικερς με Ντόντσιτς» (ενημέρωση)",
+    "src": "Gazzetta, Enwsi, Athletiko, Novasports, Eurohoops"
    }
   ],
   "skipped": [
    {
-    "t": "Ράζβαν Λουτσέσκου: «Έχω αλλάξει ως άνθρωπος μετά τον θάνατο του πατέρα μου – Υπέφερα φεύγοντας από τον ΠΑΟΚ»",
+    "t": "Με γεμάτο PAOK Sports Arena και στόχο την επιστροφή στις νίκες κάνει ποδαρικό στο 2027 ο ΠΑΟΚ",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
+   },
+   {
+    "t": "Επίσημο: Εποχή Γκαλμπιάτι στον πάγκο της Μπαρτσελόνα",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Η Μπαρτσελόνα ανακοίνωσε την πρόσληψη του Πάολο Γκαλμπιάτι",
+    "t": "Ποδαρικό στο 2027 με τριπλό Goal/Goal και Ενισχυμένο Παρολί στο 5.70 στη Superbet!",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Ο Άρης εξετάζει την περίπτωση του Τόμας Σατοράνσκι",
+    "t": "Μαρινάκης: «Πιο ισχυρή από ποτέ η δέσμευση για μία ανταγωνιστική Νότιγχαμ σε Αγγλία και Ευρώπη» (pic)",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Νίκολιτς: «Δεν είμαι συνωμοσιολόγος, αλλά έχω σοβαρές υποψίες για τις διοικητικές εξελίξεις στην Παρτίζαν»",
+    "t": "Άρης: Με επιστροφές και ερωτηματικά η προετοιμασία για το ντέρμπι με τον Ηρακλή",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Ο Σακίλ στέλνει Γιόκιτς… στους Λέικερς: “Θα είναι τρομακτικό”",
-    "why": "δέθηκε με το θέμα «Σακίλ Ο’Νιλ: Φήμες για Γιόκιτς στους Λέικερς με Λούκα» (+2 πηγές)"
+    "t": "Ακυρώσεις πτήσεων από Αθήνα προς Μέση Ανατολή!",
+    "why": "δέθηκε με το θέμα «EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή» (+2 πηγές)"
    },
    {
-    "t": "Επιστροφή στην Premier League για τον Μπενίτεθ – Ανακοινώθηκε από την Ίπσουιτς",
-    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+1 πηγές)"
+    "t": "Από τον Παναθηναϊκό στην Premier League ο Μπενίτεθ, με συμβόλαιο ως το 2029!",
+    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+2 πηγές)"
+   },
+   {
+    "t": "Alperen Sengun urges Rockets to “grow up” after fourth straight loss",
+    "why": "ο επιμελητής διόρθωσε: Λάθη ελληνικών/τυπογραφικά: 'Κაίρι Ίρβινγκ' (ελληνικό/λατινικό 'a'), 'ῥιμπάουντ' (αρχαία δασεία). · Αντιγραμμένες φράσεις από τις πηγές και μη φυσιολογική απόδοση στα ελληνικά."
    }
   ],
   "errors": [
    "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
    "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: The operation was aborted due to timeout",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "github openai/gpt-4.1: 200 {}",
-   "github openai/gpt-4o: 200 {}",
-   "github openai/gpt-4.1-mini: 200 {}",
-   "κειμενογράφος: δεν απάντησε — ξανά στον επόμενο έλεγχο"
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
   ],
-  "foreignJoined": 3,
-  "notSerious": 103,
+  "foreignJoined": 5,
+  "notSerious": 114,
   "foreignOnly": {
-   "candidates": 3,
+   "candidates": 2,
    "kept": 0
   },
+  "wby": {
+   "gemini-flash-lite-latest": 9,
+   "gemini-3.5-flash": 1
+  },
   "mode": "write",
-  "queue": 80
+  "queue": 74
  },
  "lastReview": {
-  "at": 1798897109813,
+  "at": 1798900777648,
   "pub": 3,
-  "upd": 1,
-  "q": 79
+  "upd": 2,
+  "q": 74
  }
 }
