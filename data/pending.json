@@ -1,5 +1,5 @@
 {
- "at": 1798886327293,
+ "at": 1798887673105,
  "apprOk": true,
  "items": [
   {
@@ -964,13 +964,11 @@
    "slug": "",
    "src": [
     "Athletic.gr",
-    "Novasports",
-    "BasketNews"
+    "Novasports"
    ],
    "urls": [
     "https://www.athletic.gr/ofi/1072113-ofi-ennea-chronia-choris-ton-eugenio-gkerarnt/",
-    "https://www.novasports.gr/category/san-simera/article/15316926/san-simera-2-ianouariou-2018-to-teleytaio-antio-ston-eygenio-gkerarnt/",
-    "https://basketnews.com/news-262272-euroleague-return-israel-games-in-jeopardy-iran-conflict.html"
+    "https://www.novasports.gr/category/san-simera/article/15316926/san-simera-2-ianouariou-2018-to-teleytaio-antio-ston-eygenio-gkerarnt/"
    ],
    "at": 1798886327293
   },
@@ -984,7 +982,7 @@
     "Athletiko"
    ],
    "urls": [
-    "https://sportime.gr/podosfairo/olimpiakos-o-pio-krisimos-minas-tis-sezon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://sportime.gr/podosfairo/olimpiakos-o-pio-krisimos-minas-tis-sezon",
     "https://www.athletiko.gr/enas-minas-misi-sezon-o-krisimos-ianoyarios-toy-olympiakoy-125867"
    ],
    "at": 1798886327293
@@ -1011,9 +1009,65 @@
     "Sportime"
    ],
    "urls": [
-    "https://sportime.gr/podosfairo/panathinaikos-metagrafes-o-alafouzos-etimos-na-chosi-mia-20ara?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+    "https://sportime.gr/podosfairo/panathinaikos-metagrafes-o-alafouzos-etimos-na-chosi-mia-20ara"
    ],
    "at": 1798886327293
+  },
+  {
+   "id": "1cbkfe5",
+   "kind": "new",
+   "t": "Άρσεναλ-Το AFTV αποθεώνει τον Τζόλη: «Μήπως τώρα βλέπουμε τον καλύτερό του εαυτό;»",
+   "slug": "",
+   "src": [
+    "Metrosport",
+    "Enwsi",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/arsenal-to-aftv-apotheonei-ton-tzoli-kai-perimenei-akomi-perissotera-apo-ton-ellina-aso-1338937",
+    "https://www.enwsi.gr/1899149/podosfairo/apotheosi-gia-ton-tzoli-stin-anglia-mipos-molis-tora-archizoume-na-vlepoume-ton-kalytero-tzoli-stin-arsenal.html",
+    "https://www.athletiko.gr/apotheosi-gia-ton-tzoli-mipos-tora-archizoyme-na-vlepoyme-ton-kalytero-toy-eayto-stin-arsenal-125864"
+   ],
+   "at": 1798887673105
+  },
+  {
+   "id": "9iltv1",
+   "kind": "new",
+   "t": "Καλαμάτα: Στο στόχαστρο πρώην γκολκίπερ του Άρη!",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320871/kalamata-sto-stoxastro-proin-gkolkiper-tou-ari/"
+   ],
+   "at": 1798887673105
+  },
+  {
+   "id": "jpbl2j",
+   "kind": "new",
+   "t": "Ολυμπιακός μεταγραφές: Το μετάνιωσαν για Μπέιλι…",
+   "slug": "",
+   "src": [
+    "Sportime"
+   ],
+   "urls": [
+    "https://sportime.gr/podosfairo/olimpiakos-metagrafes-to-metaniosan-gia-beili?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+   ],
+   "at": 1798887673105
+  },
+  {
+   "id": "a9ks7y",
+   "kind": "new",
+   "t": "Απομάκρυνε εσπευσμένα την ομάδα από το Τελ Αβίβ η Χάποελ - Εμειναν σε ξενοδοχείο εκτός πόλης",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/apomakryne-espeysmena-tin-omada-apo-to-tel-aviv-i-chapoel-emeinan-se-xenodocheio-ektos-polis-125878"
+   ],
+   "at": 1798887673105
   }
  ]
 }
