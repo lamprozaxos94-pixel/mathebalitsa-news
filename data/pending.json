@@ -1,5 +1,5 @@
 {
- "at": 1798869671803,
+ "at": 1798873269746,
  "apprOk": true,
  "items": [
   {
@@ -54,11 +54,16 @@
    "slug": "",
    "src": [
     "Novasports",
-    "Gazzetta"
+    "Gazzetta",
+    "Athletic.gr",
+    "BasketNews",
+    "RealGM",
+    "BBC Sport"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319545/ta-apotelesmata-tou-nba-28/",
-    "https://www.gazzetta.gr/basketball/nba/2599366/nba-live-sto-gazzetta"
+    "https://www.gazzetta.gr/basketball/nba/2599366/nba-live-sto-gazzetta",
+    "https://www.athletic.gr/basket/1072081-ta-apotelesmata-tou-nba-treno-oi-spers-nikites-sto-ntermpi-oi-maberiks/"
    ],
    "at": 1798786879327
   },
@@ -795,7 +800,8 @@
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
     "Novasports",
-    "ΕΡΤ Sports"
+    "ΕΡΤ Sports",
+    "Gazzetta"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
@@ -965,12 +971,10 @@
    "t": "Ο Τσούμπα Άκπομ χρειάστηκε 4.855 μέρες για να παίξει βασικός στην Premier League",
    "slug": "",
    "src": [
-    "ΕΡΤ Sports",
-    "BBC Sport"
+    "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://www.ertsports.gr/podosfairo/diethni-podosfairo/o-tsoumpa-akpom-xreiastike-4-855-meres-gia-na-paiksei-vasikos-stin-premier-league/",
-    "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+    "https://www.ertsports.gr/podosfairo/diethni-podosfairo/o-tsoumpa-akpom-xreiastike-4-855-meres-gia-na-paiksei-vasikos-stin-premier-league/"
    ],
    "at": 1798869671803
   },
@@ -1010,14 +1014,79 @@
    "t": "NBA: Άνετες νίκες για Σπερς και Ράπτορς, πέρασαν από τη Γιούτα οι Σέλτικς",
    "slug": "",
    "src": [
-    "to10",
-    "BasketNews"
+    "to10"
    ],
    "urls": [
-    "https://www.to10.gr/basket/nba/4532812/nba-anetes-nikes-gia-spers-ke-raptors-perasan-apo-ti-giouta-i-seltiks/",
-    "https://basketnews.com/news-262263-paul-george-injury-update-celtics-jazz-elbow-funny-bone.html"
+    "https://www.to10.gr/basket/nba/4532812/nba-anetes-nikes-gia-spers-ke-raptors-perasan-apo-ti-giouta-i-seltiks/"
    ],
    "at": 1798869671803
+  },
+  {
+   "id": "16odstr",
+   "kind": "upd",
+   "t": "Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα, τι ζητά η Σπόρτινγκ",
+   "slug": "paok-thelei-daneiko-ton-roui-silva",
+   "src": [
+    "Metrosport",
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/a-bola-to-poso-poy-axiwnei-h-sportingk-gia-na-dwsei-ton-royi-silva-ston-paok-1338925",
+    "https://www.sportal.gr/podosfairo/article/ti-anaferoun-oi-portogaloi-gia-paok-kai-roui-silva"
+   ],
+   "at": 1798873269746
+  },
+  {
+   "id": "mudz96",
+   "kind": "new",
+   "t": "EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/omades/panathinaikos/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-ekselikseis-sti-mesi-anatoli/"
+   ],
+   "at": 1798873269746
+  },
+  {
+   "id": "51iju7",
+   "kind": "new",
+   "t": "Λεβάντε - Βαλένθια Live 02-01-27",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/levante-valenthia-live-02-01-27-125839"
+   ],
+   "at": 1798873269746
+  },
+  {
+   "id": "1jzabn1",
+   "kind": "new",
+   "t": "Ρεάλ Μαδρίτης - Κανάριας Live 02-01-27",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/real-madritis-kanarias-live-02-01-27-125836"
+   ],
+   "at": 1798873269746
+  },
+  {
+   "id": "pn282u",
+   "kind": "new",
+   "t": "Εσπανιόλ - Μπαρτσελόνα Live 02-01-27",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/espaniol-mpartselona-live-02-01-27-125829"
+   ],
+   "at": 1798873269746
   }
  ]
 }
