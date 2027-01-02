@@ -1,5 +1,5 @@
 {
- "at": 1798876873345,
+ "at": 1798878067683,
  "apprOk": true,
  "items": [
   {
@@ -691,9 +691,7 @@
    "slug": "gkorint-gkouriors-aposirsi-fanelas-23",
    "src": [
     "Novasports",
-    "ΕΡΤ Sports",
-    "Metrosport",
-    "BasketNews"
+    "ΕΡΤ Sports"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
@@ -750,11 +748,15 @@
    "slug": "",
    "src": [
     "Athletic.gr",
-    "ΕΡΤ Sports"
+    "ΕΡΤ Sports",
+    "Sportal",
+    "Enwsi",
+    "Athletiko"
    ],
    "urls": [
     "https://www.athletic.gr/europe-football/1072055-liberpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/",
-    "https://www.ertsports.gr/podosfairo/premier-league/liverpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/"
+    "https://www.ertsports.gr/podosfairo/premier-league/liverpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/",
+    "https://www.sportal.gr/podosfairo/article/neo-provlima-me-fan-ntaik-sti-liverpoul"
    ],
    "at": 1798828926450
   },
@@ -914,21 +916,6 @@
    "at": 1798869671803
   },
   {
-   "id": "16odstr",
-   "kind": "upd",
-   "t": "Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα, τι ζητά η Σπόρτινγκ",
-   "slug": "paok-thelei-daneiko-ton-roui-silva",
-   "src": [
-    "Metrosport",
-    "Sportal"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/a-bola-to-poso-poy-axiwnei-h-sportingk-gia-na-dwsei-ton-royi-silva-ston-paok-1338925",
-    "https://www.sportal.gr/podosfairo/article/ti-anaferoun-oi-portogaloi-gia-paok-kai-roui-silva"
-   ],
-   "at": 1798873269746
-  },
-  {
    "id": "mudz96",
    "kind": "new",
    "t": "EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή",
@@ -937,7 +924,8 @@
     "ΕΡΤ Sports",
     "to10",
     "Novasports",
-    "Athletiko"
+    "Athletiko",
+    "Sportal"
    ],
    "urls": [
     "https://www.ertsports.gr/omades/panathinaikos/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-ekselikseis-sti-mesi-anatoli/",
@@ -1059,6 +1047,70 @@
     "https://www.enwsi.gr/1899136/aek/aek-podosfairo/epistrofi-sta-spata-gia-tin-aek-sikonei-manikia-gia-to-2027.html"
    ],
    "at": 1798876873345
+  },
+  {
+   "id": "wevj69",
+   "kind": "new",
+   "t": "NBA: Ο GM των Γουόριορς σχολίασε αρνητικά τη συμπεριφορά του Πορζίνγκις - Τι απάντησε ο Λετονός",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Athletiko",
+    "RealGM"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/nba/2599609/nba-o-gm-ton-goyoriors-sholiase-arnitika-ti-symperifora-toy-porzingkis-ti",
+    "https://www.athletiko.gr/apantise-stin-epithesi-toy-gm-ton-goyoriors-o-porzingkis-eprepe-na-valo-tin-ygeia-moy-pano-ap-ola-125870",
+    "https://basketball.realgm.com/wiretap/289184/Jimmy-Butler-Return-Expected-In-Next-Few-Weeks-Warriors-Plan-To-Keep-Him-Past-Deadline"
+   ],
+   "at": 1798878067683
+  },
+  {
+   "id": "asl76e",
+   "kind": "new",
+   "t": "Μάβερικς: Στην 3η θέση με ισπανική υπογραφή και χωρίς κανένα βασικό, το μεγάλο “διπλό” κατά των Ρόκετς",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "Gazzetta",
+    "RealGM"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/nba-news-el/2058298/maveriks-stin-3i-thesi-me-ispaniki-ipografi-ke-choris-kanena-vasiko-to-megalo-diplo-kata-ton-rokets/",
+    "https://www.gazzetta.gr/basketball/nba/live-chioyston-rokets-ntalas-maveriks-perigrafi-02-01-2027",
+    "https://basketball.realgm.com/wiretap/289185/Cooper-Flagg-Sits-Mavs-Win-Over-Rockets-With-Arm-Contusion"
+   ],
+   "at": 1798878067683
+  },
+  {
+   "id": "1sry62n",
+   "kind": "new",
+   "t": "Κάλβερτ-Λιούιν: «Η οικογένειά μου δέχθηκε απειλές για τη ζωή της»",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Sportal",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899138/podosfairo/kalvert-liouin-i-oikogeneia-mou-dechthike-apeiles-gia-ti-zoi-tis.html",
+    "https://www.sportal.gr/podosfairo/article/kalvert-louin-i-oikogeneia-mou-dechthike-apeiles-gia-ti-zoi-tis",
+    "https://www.athletiko.gr/kalvert-lioyin-i-oikogeneia-moy-dechthike-apeiles-gia-ti-zoi-tis-otan-efyga-apo-tin-everton-125848"
+   ],
+   "at": 1798878067683
+  },
+  {
+   "id": "ghn0pa",
+   "kind": "new",
+   "t": "Παναθηναϊκός μεταγραφές: Χρυσώνει τον Μπεμπά, αλλά υπάρχει ένα μεγάλο «αλλά»!",
+   "slug": "",
+   "src": [
+    "Sportime"
+   ],
+   "urls": [
+    "https://sportime.gr/podosfairo/panathinaikos-metagrafes-chrisoni-ton-bempa-alla-iparchi-ena-megalo-alla?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+   ],
+   "at": 1798878067683
   }
  ]
 }
