@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798922275734,
+   "m": "write",
+   "w": 5,
+   "s": 7,
+   "e": 4
+  },
+  {
    "at": 1798920073279,
    "m": "write",
    "w": 4,
@@ -692,119 +699,113 @@
    "w": 5,
    "s": 6,
    "e": 8
-  },
-  {
-   "at": 1798657279361,
-   "m": "write",
-   "w": 4,
-   "s": 11,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798920073279,
+  "at": 1798922275734,
   "feeds": {
-   "Gazzetta": 49,
-   "Sportime": 50,
+   "Gazzetta": 48,
    "Metrosport": 50,
+   "Sportime": 50,
    "Athletiko": 50,
-   "Eurohoops (en)": 20,
    "Sportal": 20,
-   "BasketNews (en)": 10,
    "to10": 20,
-   "Sky Sports (en)": 11,
    "Novasports": 50,
+   "Eurohoops": 20,
+   "Sky Sports (en)": 11,
+   "Athletic.gr": 20,
+   "90min (en)": 90,
    "ESPN NBA (en)": 0,
    "RealGM (en)": 31,
-   "BBC Sport (en)": 65,
-   "90min (en)": 90,
-   "Eurohoops": 20,
+   "Eurohoops (en)": 20,
+   "BBC Sport (en)": 72,
    "Enwsi": 20,
+   "BasketNews (en)": 10,
    "Ola Prasina 1908": 10,
-   "ΕΡΤ Sports": 35,
    "Kingsport": 20,
    "inPAOK": 20,
-   "Athletic.gr": 20
+   "ΕΡΤ Sports": 35
   },
-  "picked": 44,
+  "picked": 43,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ομπραντόιρο-Βαλένθια 101-99: Χωρίς Σορτς λύγισε με buzzer beater",
-    "src": "Eurohoops, Novasports"
+    "t": "Κοντά στον Ντέβιν Ρόμπινσον η ΑΕΚ",
+    "src": "to10, Eurohoops, ΕΡΤ Sports, Athletiko"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Μπόρνμουθ - Άστον Βίλα 1-1: Ο ΜακΓκίν απάντησε στον Ράιαν και έδωσε τον βαθμό στους φιλοξενούμενους",
-    "src": "Gazzetta, Sky Sports, BBC Sport"
+    "t": "Odegaard scores direct from corner as Arsenal beat Ipswich",
+    "src": "BBC Sport"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Επέστρεψε στις νίκες με ανατροπή η Ρόμα",
-    "src": "ΕΡΤ Sports"
+    "t": "Ολυμπιακός: Το δύσκολο σενάριο των Ιταλών για Εστουπινιάν και η… Νότιγχαμ",
+    "src": "Sportal, Eurohoops"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Κλείνει Ρόμπινσον η ΑΕΚ και βάζει στο στόχαστρο τον Μιντζ",
+    "t": "Ντουμπάι BC: Αβέβαιο το ευρωπαϊκό της μέλλον – Στο τραπέζι η επιστροφή στη Βοσνία",
+    "src": "Metrosport"
+   },
+   {
+    "slug": "kleinei-robinson-kai-thelei-mintz-h-aek",
+    "t": "Κοντά σε Ντέβιν Ρόμπινσον και στο στόχαστρο ο Ντέβιον Μιντζ η ΑΕΚ",
     "src": "Sportal"
    }
   ],
   "skipped": [
    {
-    "t": "Χάποελ Τελ Αβίβ: Φυγάδευσαν τους παίκτες εν μέσω βομβαρδισμών",
+    "t": "Ομπραντόιρο-Βαλένθια 101-99: Χωρίς Σορτς λύγισε με buzzer beater",
     "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Χάνει το υπόλοιπο της σεζόν ο Έντρικ",
+    "t": "Μπόρνμουθ - Άστον Βίλα 1-1: Ο ΜακΓκίν απάντησε στον Ράιαν και έδωσε τον βαθμό στους φιλοξενούμενους",
     "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Αγωνία για Ράιτ!",
+    "t": "Επέστρεψε στις νίκες με ανατροπή η Ρόμα",
     "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Ομπραντόιρο - Βαλένθια 101-99: Ήττα για τις «Νυχτερίδες»",
-    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
-   },
-   {
-    "t": "Knicks reportedly enter trade talks for long-time Lakers target",
-    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
-   },
-   {
-    "t": "Αντίπαλοι ΑΕΚ: Με ανατροπή μπήκε στο 2027 η Ρόμα – Λύγισε τη Φροζινόνε και πλησίασε τη Λάτσιο!",
-    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
-   },
-   {
-    "t": "Κουτλουάι: «Ο Φρανσίσκο ήταν σαν φάντασμα στο παρκέ, η αντίδραση του Ομπράντοβιτς ήταν φυσιολογική»",
+    "t": "Ολυμπιακός: Η ουσία για τις μεταγραφές και η συνθήκη των εξτρέμ",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Παναθηναϊκός: Μια ανάσα από τη συμφωνία με τον Φρέντι Εμπεμπά",
+    "t": "Σισκάουσκας για τον χαμένο τελικό κόντρα στον Ολυμπιακό το 2012: «Άφησέ με να παίξω και ίσως να μη χρειάζονταν οι τελευταίες βολές»",
     "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Χάποελ Ιερουσαλήμ: Βρήκε τρόπο να ταξιδέψει στη Θεσσαλονίκη",
-    "why": "δέθηκε με το θέμα «Χάποελ Ιερουσαλήμ: Αγώνας δρόμους για την άφιξη στη Θεσσαλονίκη εν όψει Άρη» (+2 πηγές)"
+    "t": "Παναθηναϊκός: Η πτήση της Σαρλερουά για Τουρκία κρίνει τις εξελίξεις με Εμπεμπά – Στο χέρι του παίκτη η μεταγραφή",
+    "why": "δέθηκε με το θέμα «Συμφωνία Παναθηναϊκού με Σαρλερουά για τον Φρέντι Εμπεμπά» (+1 πηγές)"
    },
    {
-    "t": "LIVE: Εσπανιόλ – Μπαρτσελόνα",
-    "why": "δέθηκε με το θέμα «Εσπανιόλ - Μπαρτσελόνα Live 02-01-27» (+2 πηγές)"
+    "t": "Με “ήρωα” τον Πέτροβιτς η Μπόρνμουθ πήρε βαθμό από την Άστον Βίλα",
+    "why": "δέθηκε με το θέμα «Odegaard scores direct from corner as Arsenal beat Ipswich» (+2 πηγές)"
    }
   ],
-  "errors": [],
-  "foreignJoined": 10,
-  "notSerious": 99,
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
+  ],
+  "foreignJoined": 11,
+  "notSerious": 104,
   "foreignOnly": {
-   "candidates": 5,
-   "kept": 0
+   "candidates": 4,
+   "kept": 1
+  },
+  "wby": {
+   "gemini-flash-lite-latest": 2
   },
   "mode": "write",
-  "queue": 63
+  "queue": 62
  },
  "lastReview": {
-  "at": 1798912993355,
+  "at": 1798922275734,
   "pub": 1,
   "upd": 0,
-  "q": 63
+  "q": 62
  }
 }

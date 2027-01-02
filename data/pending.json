@@ -1,5 +1,5 @@
 {
- "at": 1798920073279,
+ "at": 1798922275734,
  "apprOk": true,
  "items": [
   {
@@ -17,32 +17,6 @@
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15320135/kari-se-ntreimont-gkrin-to-no-23-ton-ouoriors-tha-einai-athanato/"
    ],
    "at": 1798826473444
-  },
-  {
-   "id": "1qsda8",
-   "kind": "new",
-   "t": "Ολυμπιακός: Η ουσία για τις μεταγραφές και η συνθήκη των εξτρέμ",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/superleague/2598918/olympiakos-i-oysia-gia-tis-metagrafes-kai-i-synthiki-ton-extrem"
-   ],
-   "at": 1798833698446
-  },
-  {
-   "id": "svbscv",
-   "kind": "new",
-   "t": "Σισκάουσκας για τον χαμένο τελικό κόντρα στον Ολυμπιακό το 2012: «Άφησέ με να παίξω και ίσως να μη χρειάζονταν οι τελευταίες βολές»",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320131/siskaouskas-gia-ton-xameno-teliko-kontra-ston-olympiako-to-2012-afise-me-na-paikso-kai-isos-na-mi-xreiazontan-oi-teleytaies-voles/"
-   ],
-   "at": 1798833698446
   },
   {
    "id": "144ud1p",
@@ -867,62 +841,79 @@
    "at": 1798916511420
   },
   {
-   "id": "iz9fxf",
+   "id": "1wb7947",
    "kind": "new",
-   "t": "Ομπραντόιρο-Βαλένθια 101-99: Χωρίς Σορτς λύγισε με buzzer beater",
+   "t": "Κοντά στον Ντέβιν Ρόμπινσον η ΑΕΚ",
    "slug": "",
    "src": [
+    "to10",
     "Eurohoops",
-    "Novasports"
+    "ΕΡΤ Sports",
+    "Athletiko"
    ],
    "urls": [
-    "https://www.eurohoops.net/el/acb-el/2058479/omprantoiro-valenthia-101-99-choris-sorts-ligise-me-buzzer-beater/",
-    "https://www.novasports.gr/sport/mpasket/event/spagnola-acb/article/15321725/itta-xoris-sorts-gia-ti-valenthia/"
+    "https://www.to10.gr/basket/basket-league/4533940/konta-ston-ntevin-robinson-i-aek/",
+    "https://www.eurohoops.net/el/heba-el/2058447/aek-plisiazi-se-ntevin-rompinson/",
+    "https://www.ertsports.gr/omades/aek/mia-anasa-apo-ton-ntevin-rompinson-i-aek/"
    ],
-   "at": 1798920073279
+   "at": 1798922275734
   },
   {
-   "id": "guz4gt",
+   "id": "1hg11cu",
    "kind": "new",
-   "t": "Μπόρνμουθ - Άστον Βίλα 1-1: Ο ΜακΓκίν απάντησε στον Ράιαν και έδωσε τον βαθμό στους φιλοξενούμενους",
+   "t": "Odegaard scores direct from corner as Arsenal beat Ipswich",
    "slug": "",
    "src": [
-    "Gazzetta",
-    "Sky Sports",
-    "BBC Sport"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/premier-league/2599738/mpornmoyth-aston-bila-1-1-o-makgkin-apantise-ston-raian-kai-edose",
-    "https://www.skysports.com/football/bournemouth-vs-aston-villa/report/559625",
-    "https://www.bbc.co.uk/sport/football/videos/cmp3393dy24go?at_medium=RSS&at_campaign=rss"
-   ],
-   "at": 1798920073279
-  },
-  {
-   "id": "13swe7",
-   "kind": "new",
-   "t": "Επέστρεψε στις νίκες με ανατροπή η Ρόμα",
-   "slug": "",
-   "src": [
+    "BBC Sport",
     "ΕΡΤ Sports"
    ],
    "urls": [
-    "https://www.ertsports.gr/podosfairo/serie-a/epestrepse-stis-nikes-me-anatropi-i-roma/"
+    "https://www.bbc.co.uk/sport/football/videos/cm9wwk4e82rpo?at_medium=RSS&at_campaign=rss",
+    "https://www.ertsports.gr/podosfairo/premier-league/me-iroa-ton-petrovits-i-mpornmouth-pire-vathmo-apo-tin-aston-vila/",
+    "https://www.bbc.co.uk/sport/football/videos/cwm228jk2y6go?at_medium=RSS&at_campaign=rss"
    ],
-   "at": 1798920073279
+   "at": 1798922275734
   },
   {
-   "id": "1o1y378",
+   "id": "17z391r",
    "kind": "new",
-   "t": "Κλείνει Ρόμπινσον η ΑΕΚ και βάζει στο στόχαστρο τον Μιντζ",
+   "t": "Ολυμπιακός: Το δύσκολο σενάριο των Ιταλών για Εστουπινιάν και η… Νότιγχαμ",
    "slug": "",
    "src": [
-    "Sportal"
+    "Sportal",
+    "Eurohoops"
    ],
    "urls": [
-    "https://www.sportal.gr/basket/article/kleinei-robinson-i-aek-kai-vazei-sto-stochastro-ton-mintz"
+    "https://www.sportal.gr/podosfairo/article/olybiakos-to-dyskolo-senario-ton-italon-gia-estoupinian-kai-i-notigcham",
+    "https://www.eurohoops.net/en/legabasket/2058463/milan-edges-varese-but-loses-moses-wright-to-injury/"
    ],
-   "at": 1798920073279
+   "at": 1798922275734
+  },
+  {
+   "id": "1pr9erh",
+   "kind": "new",
+   "t": "Ντουμπάι BC: Αβέβαιο το ευρωπαϊκό της μέλλον – Στο τραπέζι η επιστροφή στη Βοσνία",
+   "slug": "",
+   "src": [
+    "Metrosport"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/ntoympai-bc-avevaio-to-eyropaiko-tis-mellon-sto-trapezi-i-epistrofi-sti-vosnia-1338954"
+   ],
+   "at": 1798922275734
+  },
+  {
+   "id": "1mz3r88",
+   "kind": "upd",
+   "t": "Συμφωνία Παναθηναϊκού με Σαρλερουά για τον Φρέντι Εμπεμπά",
+   "slug": "symfonia-panathinaikou-me-sarleroua-gia-ton-frednti-empeba",
+   "src": [
+    "Enwsi"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899292/podosfairo/panathinaikos-i-ptisi-tis-sarleroua-gia-tourkia-krinei-tis-exelixeis-me-ebeba-sto-cheri-tou-paikti-i-metagrafi.html"
+   ],
+   "at": 1798922275734
   }
  ]
 }

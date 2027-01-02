@@ -1,6 +1,59 @@
 {
  "items": [
   {
+   "slug": "kleinei-robinson-kai-thelei-mintz-h-aek",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/AnoLiosiaOlympicHall_05.jpg/1280px-AnoLiosiaOlympicHall_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Auroraps",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:AnoLiosiaOlympicHall_05.jpg",
+    "what": "Ολυμπιακό Γυμναστήριο Άνω Λιοσίων"
+   },
+   "sp": "bk",
+   "tag": "rum",
+   "t": "Κοντά σε Ντέβιν Ρόμπινσον και στο στόχαστρο ο Ντέβιον Μιντζ η ΑΕΚ",
+   "te": "AEK close to Devin Robinson and targeting Devion Mintz",
+   "x": "Σε τροχιά μεταγραφικής ενίσχυσης βρίσκεται η ΑΕΚ, η οποία κινείται για την απόκτηση του Ντέβιν Ρόμπινσον και εξετάζει την περίπτωση του Ντέβιον Μιντζ.",
+   "xe": "AEK is on track for transfer reinforcement, moving to acquire Devin Robinson and examining the case of Devion Mintz.",
+   "kw": [
+    "ΑΕΚ",
+    "Ντέβιν Ρόμπινσον",
+    "Ντέβιον Μιντζ",
+    "μεταγραφές",
+    "μπάσκετ"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές ΑΕΚ",
+     "ne": "AEK Transfers",
+     "h": "/prognostika/metagrafes-basket-league#t-αεκ",
+     "he": "/prognostika/metagrafes-basket-league#t-αεκ"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/basket/article/kleinei-robinson-i-aek-kai-vazei-sto-stochastro-ton-mintz"
+    }
+   ],
+   "srcT": [
+    "Κλείνει Ρόμπινσον η ΑΕΚ και βάζει στο στόχαστρο τον Μιντζ"
+   ],
+   "teams": [
+    "ΑΕΚ",
+    "ΑΕΚ"
+   ],
+   "keys": [
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Basket League",
+   "d": 1798908734000,
+   "up": 1798922275734,
+   "pr": 1,
+   "checked": 1798922275734
+  },
+  {
    "slug": "panetolikos-leandro-suhr-metagrafi",
    "sp": "fb",
    "tag": "tr",
@@ -3895,77 +3948,7 @@
    "up": 1798763067576,
    "pr": 2,
    "checked": 1798763067576
-  },
-  {
-   "slug": "taison-aposyrsi-paok-2027",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/PAOKscores.JPG/1280px-PAOKscores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Psycostas at English Wikipedia",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:PAOKscores.JPG",
-    "what": "Γήπεδο Τούμπας"
-   },
-   "sp": "fb",
-   "tag": "con",
-   "t": "Τάισον: Ανακοίνωσε ότι αποσύρεται από το ποδόσφαιρο με τον ΠΑΟΚ το 2027",
-   "te": "Taison: Announced retirement from football with PAOK in 2027",
-   "x": "Ο Τάισον γνωστοποίησε πως το 2027 θα βάλει τέλος στην ποδοσφαιρική του καριέρα, φορώντας τη φανέλα του ΠΑΟΚ.",
-   "xe": "Taison announced that he will end his football career in 2027, wearing the shirt of PAOK.",
-   "kw": [
-    "Τάισον",
-    "ΠΑΟΚ",
-    "Super League",
-    "αποσύρεται",
-    "2027"
-   ],
-   "lk": [
-    {
-     "n": "ΠΑΟΚ",
-     "ne": "PAOK",
-     "h": "/prognostika/metagrafes-super-league#t-παοκ",
-     "he": "/prognostika/metagrafes-super-league#t-παοκ"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "βαθμολογία Super League",
-     "ne": "Super League standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportime",
-     "u": "https://sportime.gr/podosfairo/paok-o-telefteos-choros-tou-taison-me-tin-aspromavri-fanela"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2599416/taison-me-ton-paok-o-teleytaios-horos"
-    }
-   ],
-   "srcT": [
-    "ΠΑΟΚ: Ο τελευταίος χορός του Τάισον με την ασπρόμαυρη φανέλα",
-    "Τάισον: «Με τον ΠΑΟΚ ο τελευταίος χορός»"
-   ],
-   "teams": [
-    "ΠΑΟΚ",
-    "ΠΑΟΚ"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Basket League",
-   "d": 1798746642000,
-   "up": 1798757315371,
-   "pr": 2,
-   "checked": 1798757315371
   }
  ],
- "at": 1798920073279
+ "at": 1798922275734
 }
