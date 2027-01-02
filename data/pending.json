@@ -1,72 +1,7 @@
 {
- "at": 1798897934328,
+ "at": 1798898475170,
  "apprOk": true,
  "items": [
-  {
-   "id": "1nh0pjm",
-   "kind": "new",
-   "t": "Ράζβαν Λουτσέσκου: «Έχω αλλάξει ως άνθρωπος μετά τον θάνατο του πατέρα μου – Υπέφερα φεύγοντας από τον ΠΑΟΚ»",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "to10",
-    "Sportal",
-    "Metrosport",
-    "Athletiko",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899028/podosfairo/razvan-loutseskou-echo-allaxei-os-anthropos-meta-ton-thanato-tou-patera-mou-ypefera-fevgodas-apo-ton-paok.html",
-    "https://www.to10.gr/podosfero/superleague/4532236/sygklonistikos-loutseskou-i-chiroteri-chronia-pou-echo-zisi-ypefera-otan-efyga-apo-ton-paok/",
-    "https://www.sportal.gr/podosfairo/article/sygklonizei-o-loutseskou-to-2026-itan-i-cheiroteri-chronia-tis-zois-mou-ypefera-otan-efyga-apo-ton-paok"
-   ],
-   "at": 1798812071977
-  },
-  {
-   "id": "12zd8ng",
-   "kind": "new",
-   "t": "Η Μπαρτσελόνα ανακοίνωσε την πρόσληψη του Πάολο Γκαλμπιάτι",
-   "slug": "",
-   "src": [
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/i-mpartselona-anakoinose-tin-proslipsi-toy-paolo-gkalmpiati-125781"
-   ],
-   "at": 1798812071977
-  },
-  {
-   "id": "1bgvb69",
-   "kind": "new",
-   "t": "Ο Άρης εξετάζει την περίπτωση του Τόμας Σατοράνσκι",
-   "slug": "",
-   "src": [
-    "to10",
-    "Athletiko",
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.to10.gr/basket/eurocup/4532245/o-aris-exetazi-tin-periptosi-tou-tomas-satoranski/",
-    "https://www.athletiko.gr/psachnetai-o-aris-stin-agora-sti-lista-i-periptosi-satoranski-125774",
-    "https://www.enwsi.gr/1899053/basket/aris-sto-stochastro-o-tomas-satoranski-ta-dedomena-gia-ton-tsecho-gkard.html"
-   ],
-   "at": 1798812071977
-  },
-  {
-   "id": "lz86sh",
-   "kind": "new",
-   "t": "Νίκολιτς: «Δεν είμαι συνωμοσιολόγος, αλλά έχω σοβαρές υποψίες για τις διοικητικές εξελίξεις στην Παρτίζαν»",
-   "slug": "",
-   "src": [
-    "ΕΡΤ Sports",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.ertsports.gr/podosfairo/diethni-podosfairo/nikolits-den-eimai-synomosiologos-alla-exo-sovares-ypopsies-gia-tis-dioikitikes-ekselikseis-stin-partizan/",
-    "https://www.athletiko.gr/nikolits-den-eimai-synomosiologos-alla-echo-sovares-ypopsies-gia-tis-dioikitikes-exelixeis-stin-partizan-125751"
-   ],
-   "at": 1798812071977
-  },
   {
    "id": "uk8puf",
    "kind": "new",
@@ -891,17 +826,17 @@
    "t": "Στην Ίπσουιτς ο Ράφα Μπενίτεθ",
    "slug": "",
    "src": [
-    "ΕΡΤ Sports",
     "Sportal",
     "Novasports",
     "Athletiko",
     "Gazzetta",
-    "Metrosport"
+    "Metrosport",
+    "Enwsi"
    ],
    "urls": [
-    "https://www.ertsports.gr/podosfairo/premier-league/stin-ipsouits-o-rafa-mpeniteth/",
     "https://www.sportal.gr/podosfairo/article/rafa-beniteth-epistrofi-se-omada-ekplixi-stin-premier-league-pic",
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320901/ipsouits-anelave-ta-inia-o-rafa-mpeniteth/"
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320901/ipsouits-anelave-ta-inia-o-rafa-mpeniteth/",
+    "https://www.athletiko.gr/epestrepse-stin-premier-league-o-mpeniteth-anelave-tin-ipsoyits-125896"
    ],
    "at": 1798890930242
   },
@@ -1093,6 +1028,75 @@
     "https://www.ertsports.gr/mpasket/diethni-mpasket/apoxorise-o-maksvitis-apo-ti-fenermpaxtse-analamvanei-ti-ritas-vilnious/"
    ],
    "at": 1798897109813
+  },
+  {
+   "id": "z45748",
+   "kind": "new",
+   "t": "Με γεμάτο PAOK Sports Arena και στόχο την επιστροφή στις νίκες κάνει ποδαρικό στο 2027 ο ΠΑΟΚ",
+   "slug": "",
+   "src": [
+    "Metrosport"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/me-gemato-paok-sports-arena-kai-stocho-tin-epistrofi-stis-nikes-kanei-podariko-sto-2027-o-paok-1338964-1338965"
+   ],
+   "at": 1798898475170
+  },
+  {
+   "id": "19mp595",
+   "kind": "new",
+   "t": "Μασταντουόνο: Εκτός βασικής ενδεκάδας στη Φιορεντίνα – Τι ισχύει με το σενάριο επιστροφής στη Ρεάλ Μαδρίτης",
+   "slug": "",
+   "src": [
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15321019/mastantouono-ektos-vasikis-endekadas-sti-fiorentina-ti-isxyei-me-to-senario-epistrofis-sti-real-madritis/"
+   ],
+   "at": 1798898475170
+  },
+  {
+   "id": "6o870w",
+   "kind": "new",
+   "t": "ΑΕΚ: Εκτός μάχης τρεις ενόψει Καρδίτσας",
+   "slug": "",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/basket-league/2599665/aek-ektos-mahis-treis-enopsei-karditsas"
+   ],
+   "at": 1798898475170
+  },
+  {
+   "id": "tdhthm",
+   "kind": "new",
+   "t": "Φιορεντίνα - Λάτσιο Live 02-01-2027 | Serie A",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "to10"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/football/seriea/live-fiorentina-latsio-perigrafi-02-01-2027",
+    "https://www.to10.gr/matchcenter/5749804/"
+   ],
+   "at": 1798898475170
+  },
+  {
+   "id": "qk3kcq",
+   "kind": "upd",
+   "t": "Σακίλ Ο’Νιλ: Φήμες για Γιόκιτς στους Λέικερς με Λούκα",
+   "slug": "sakil-o-nil-giokis-leikers",
+   "src": [
+    "Eurohoops",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/nba-news-el/2058314/o-sakil-stelni-giokits-stous-leikers-tha-ine-tromaktiko/",
+    "https://basketnews.com/news-262276-lakers-nuggets-nikola-jokic-luka-doncic-potential-trade.html"
+   ],
+   "at": 1798898475170
   }
  ]
 }
