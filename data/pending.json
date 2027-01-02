@@ -1,5 +1,5 @@
 {
- "at": 1798890930242,
+ "at": 1798891237906,
  "apprOk": true,
  "items": [
   {
@@ -966,7 +966,7 @@
     "Novasports",
     "Athletiko",
     "Gazzetta",
-    "Sky Sports"
+    "Metrosport"
    ],
    "urls": [
     "https://www.ertsports.gr/podosfairo/premier-league/stin-ipsouits-o-rafa-mpeniteth/",
@@ -983,12 +983,13 @@
    "src": [
     "Novasports",
     "Sportal",
-    "Eurohoops"
+    "Gazzetta",
+    "Athletiko"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15320906/xapoel-ierousalim-agonas-dromous-gia-tin-afiksi-sti-thessaloniki-en-opsei-ari/",
     "https://www.sportal.gr/basket/article/ston-aera-to-mats-tou-ari-me-ti-chapoel-ierousalim-anazitoun-tropo-na-ftasoun-sti-thessaloniki-oi-israilinoi",
-    "https://www.eurohoops.net/en/euroleague/2058355/euroleagues-planned-return-to-israel-in-doubt-amid-renewed-conflict/"
+    "https://www.gazzetta.gr/basketball/eurocup/2599645/hapoel-ieroysalim-psahnei-tropoys-na-paei-sti-thessaloniki-gia-mats-me"
    ],
    "at": 1798890930242
   },
@@ -1015,14 +1016,10 @@
    "t": "Γουίζαρντς – Σπερς με τα βλέμματα στον τρομερό Γουεμπανιαμά",
    "slug": "",
    "src": [
-    "Athletiko",
-    "Eurohoops",
-    "BasketNews"
+    "Athletiko"
    ],
    "urls": [
-    "https://www.athletiko.gr/goyizarnts-spers-me-ta-vlemmata-ston-tromero-goyempaniama-125692",
-    "https://www.eurohoops.net/en/nba-news/2058344/nba-roundup-unstoppable-spurs-and-wembanyama-aldama-pushes-dallas-over-houston/",
-    "https://basketnews.com/news-262268-aj-dybantsa-matches-luka-doncic-historic-nba-record-wizards.html"
+    "https://www.athletiko.gr/goyizarnts-spers-me-ta-vlemmata-ston-tromero-goyempaniama-125692"
    ],
    "at": 1798890930242
   }
