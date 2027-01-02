@@ -1,6 +1,203 @@
 {
  "items": [
   {
+   "slug": "kalamata-xoulian-kouesta-metagrafiko-senario",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Municipal_Football_Stadium_of_Kaminades_Karditsa.jpg/1280px-Municipal_Football_Stadium_of_Kaminades_Karditsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Znickos",
+    "lic": "CC0",
+    "src": "https://commons.wikimedia.org/wiki/File:Municipal_Football_Stadium_of_Kaminades_Karditsa.jpg",
+    "what": ""
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Καλαμάτα: Στο στόχαστρο ο Χούλιαν Κουέστα σύμφωνα με δημοσιεύματα",
+   "te": "Kalamata: Julian Cuesta on the radar according to reports",
+   "x": "Σύμφωνα με ρεπορτάζ από την Τουρκία, η Καλαμάτα εξετάζει την περίπτωση του Χούλιαν Κουέστα για την ενίσχυση στη θέση του τερματοφύλακα.",
+   "xe": "According to reports from Turkey, Kalamata is considering the case of Julian Cuesta to reinforce the goalkeeper position.",
+   "kw": [
+    "Καλαμάτα",
+    "Χούλιαν Κουέστα",
+    "Άρης",
+    "Αντάλιασπορ",
+    "Super League",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Καλαμάτα",
+     "ne": "Kalamata Transfers",
+     "h": "/prognostika/metagrafes-super-league#t-καλαματα",
+     "he": "/prognostika/metagrafes-super-league#t-καλαματα"
+    },
+    {
+     "n": "Süper Lig",
+     "ne": "Süper Lig",
+     "h": "/prognostika/super-lig",
+     "he": "/prognostika/super-lig"
+    },
+    {
+     "n": "Super League",
+     "ne": "Super League",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320871/kalamata-sto-stoxastro-proin-gkolkiper-tou-ari/"
+    }
+   ],
+   "srcT": [
+    "Καλαμάτα: Στο στόχαστρο πρώην γκολκίπερ του Άρη!"
+   ],
+   "teams": [
+    "Καλαμάτα"
+   ],
+   "keys": [
+    "sl",
+    "tr"
+   ],
+   "lg": "Super League",
+   "d": 1798886820000,
+   "up": 1798890930242,
+   "pr": 1,
+   "checked": 1798890930242
+  },
+  {
+   "slug": "arsenal-tzolis-aftv-apotheosi",
+   "sp": "fb",
+   "tag": "gen",
+   "t": "Άρσεναλ: Αποθέωση από το AFTV για τον Χρήστο Τζόλη",
+   "te": "Arsenal: Fan Channel AFTV Heaps Praise on Christos Tzolis",
+   "x": "Ο Χρήστος Τζόλης κερδίζει διαρκώς την εκτίμηση του κοινού της Άρσεναλ, με το οπαδικό κανάλι AFTV να αποθεώνει την ποδοσφαιρική του ευφυΐα.",
+   "xe": "Christos Tzolis continues to earn the appreciation of Arsenal fans, with fan channel AFTV praising his football intelligence.",
+   "kw": [
+    "Άρσεναλ",
+    "Χρήστος Τζόλης",
+    "AFTV",
+    "Premier League"
+   ],
+   "lk": [
+    {
+     "n": "Άρσεναλ",
+     "ne": "Arsenal",
+     "h": "/prognostika/metagrafes-premier-league#t-αρσεναλ",
+     "he": "/prognostika/metagrafes-premier-league#t-αρσεναλ"
+    },
+    {
+     "n": "Premier League",
+     "ne": "Premier League",
+     "h": "/prognostika/premier-league",
+     "he": "/prognostika/premier-league"
+    },
+    {
+     "n": "βαθμολογία Premier League",
+     "ne": "Premier League standings",
+     "h": "/prognostika/vathmologia-premier-league",
+     "he": "/prognostika/vathmologia-premier-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Metrosport",
+     "u": "https://www.metrosport.gr/arsenal-to-aftv-apotheonei-ton-tzoli-kai-perimenei-akomi-perissotera-apo-ton-ellina-aso-1338937"
+    },
+    {
+     "n": "Enwsi",
+     "u": "https://www.enwsi.gr/1899149/podosfairo/apotheosi-gia-ton-tzoli-stin-anglia-mipos-molis-tora-archizoume-na-vlepoume-ton-kalytero-tzoli-stin-arsenal.html"
+    },
+    {
+     "n": "Athletiko",
+     "u": "https://www.athletiko.gr/apotheosi-gia-ton-tzoli-mipos-tora-archizoyme-na-vlepoyme-ton-kalytero-toy-eayto-stin-arsenal-125864"
+    }
+   ],
+   "srcT": [
+    "Άρσεναλ-Το AFTV αποθεώνει τον Τζόλη: «Μήπως τώρα βλέπουμε τον καλύτερό του εαυτό;»",
+    "Αποθέωση για τον Τζόλη στην Αγγλία – «Μήπως μόλις τώρα αρχίζουμε να βλέπουμε τον καλύτερο Τζόλη στην Άρσεναλ;»",
+    "Αποθέωση για τον Τζόλη: «Μήπως τώρα αρχίζουμε να βλέπουμε τον καλύτερό του εαυτό στην Αρσεναλ;»"
+   ],
+   "teams": [
+    "Άρσεναλ"
+   ],
+   "keys": [
+    "pl"
+   ],
+   "lg": "Premier League",
+   "d": 1798886100000,
+   "up": 1798890930242,
+   "pr": 3,
+   "checked": 1798890930242
+  },
+  {
+   "slug": "panathinaikos-alafouzos-20-ekat-evro-metagrafes-ianouariou",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Apostolos-nikolaidis.JPG/1280px-Apostolos-nikolaidis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Jamppa4720",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Apostolos-nikolaidis.JPG",
+    "what": "Γήπεδο Απόστολος Νικολαΐδης"
+   },
+   "sp": "fb",
+   "tag": "rum",
+   "t": "Παναθηναϊκός: Έτοιμος για 20 εκατ. ευρώ στις μεταγραφές Ιανουαρίου ο Αλαφούζος",
+   "te": "Panathinaikos: Alafouzos ready to spend 20 million euros in January transfers",
+   "x": "Σύμφωνα με δημοσιεύματα, ο Γιάννης Αλαφούζος εμφανίζεται διατεθειμένος να διαθέσει έως και 20 εκατ. ευρώ για μεταγραφές τον Ιανουάριο, με στόχο τον τίτλο.",
+   "xe": "According to reports, Giannis Alafouzos is willing to spend up to 20 million euros on transfers in January targeting the title.",
+   "kw": [
+    "Παναθηναϊκός",
+    "Γιάννης Αλαφούζος",
+    "μεταγραφές",
+    "Σούπερ Λίγκα",
+    "20 εκατ. ευρώ"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Παναθηναϊκός",
+     "ne": "Panathinaikos Transfers",
+     "h": "/prognostika/metagrafes-super-league#t-παναθηναικος",
+     "he": "/prognostika/metagrafes-super-league#t-panathinaikos"
+    },
+    {
+     "n": "Προγνωστικά Super League",
+     "ne": "Super League Predictions",
+     "h": "/prognostika/super-league",
+     "he": "/prognostika/super-league"
+    },
+    {
+     "n": "Βαθμολογία Super League",
+     "ne": "Super League Standings",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportime",
+     "u": "https://sportime.gr/podosfairo/panathinaikos-metagrafes-o-alafouzos-etimos-na-chosi-mia-20ara"
+    }
+   ],
+   "srcT": [
+    "Παναθηναϊκός μεταγραφές: Ο Αλαφούζος έτοιμος να χώσει μια 20άρα…"
+   ],
+   "teams": [
+    "Παναθηναϊκός",
+    "Παναθηναϊκός",
+    "Παναθηναϊκός"
+   ],
+   "keys": [
+    "bk_eu",
+    "bk_gr",
+    "sl"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798884015000,
+   "up": 1798890930242,
+   "pr": 1,
+   "checked": 1798890930242
+  },
+  {
    "slug": "synagermossti-hapol-tel-aviv-ektos-polis-paiktes",
    "sp": "bk",
    "tag": "gen",
@@ -3839,208 +4036,7 @@
    "mod": 1798706355908,
    "pr": 5,
    "checked": 1798706355908
-  },
-  {
-   "slug": "parker-o-olympiakos-einai-i-kalyteri-omada",
-   "sp": "bk",
-   "tag": "res",
-   "t": "Πάρκερ: «Ο Ολυμπιακός είναι η καλύτερη ομάδα στην EuroLeague»",
-   "te": "Parker: Olympiacos is the best team in EuroLeague",
-   "x": "Ο Ολυμπιακός επικράτησε εκτός έδρας της Βιλερμπάν με 109-83 για την 20ή αγωνιστική της EuroLeague, με τον Τόνι Πάρκερ να αποθεώνει τους «ερυθρόλευκους».",
-   "xe": "Olympiacos defeated ASVEL away with 109-83 for the 20th round of EuroLeague, with Tony Parker praising the red-and-whites.",
-   "kw": [
-    "Ολυμπιακός",
-    "Βιλερμπάν",
-    "Τόνι Πάρκερ",
-    "EuroLeague"
-   ],
-   "sc": "109-83",
-   "h": "Βιλερμπάν",
-   "a": "Ολυμπιακός",
-   "lk": [
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiacos",
-     "h": "/prognostika/vathmologia-euroleague",
-     "he": "/prognostika/vathmologia-euroleague"
-    },
-    {
-     "n": "Ολυμπιακός",
-     "ne": "Olympiacos",
-     "h": "/prognostika/euroleague",
-     "he": "/prognostika/euroleague"
-    }
-   ],
-   "src": [
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/basket/euroleague/4530841/parker-o-olybiakos-ine-i-kalyteri-omada-tis-euroleague/"
-    },
-    {
-     "n": "ΕΡΤ Sports",
-     "u": "https://www.ertsports.gr/xwris-katigoria/parker-o-olympiakos-einai-i-kalyteri-omada-stin-euroleague/"
-    },
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15317482/parker-o-olympiakos-einai-i-kalyteri-omada-stin-eyropi/"
-    }
-   ],
-   "srcT": [
-    "Πάρκερ: «Ο Ολυμπιακός είναι η καλύτερη ομάδα της Euroleague»",
-    "Πάρκερ: «Ο Ολυμπιακός είναι η καλύτερη ομάδα στην EuroLeague»",
-    "Πάρκερ: «Ο Ολυμπιακός είναι η καλύτερη ομάδα στην Ευρώπη»"
-   ],
-   "teams": [
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Ολυμπιακός",
-    "Βιλερμπάν"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798665696000,
-   "up": 1798673349588,
-   "pr": 3,
-   "checked": 1798673349588
-  },
-  {
-   "slug": "nea-epistoli-tou-fund-stin-ikogenia-karipidi-gia-ton-ari",
-   "img": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kleanthis_Vikelidis_Stadium_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "Sascha H.",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Kleanthis_Vikelidis_Stadium_2011.jpg",
-    "what": "Γήπεδο «Κλεάνθης Βικελίδης»"
-   },
-   "sp": "fb",
-   "tag": "gen",
-   "t": "Νέα επιστολή του fund στην Ειρήνη Καρυπίδη για τον Άρη",
-   "te": "New fund letter to Irini Karipidi about Aris",
-   "x": "Συνεχίζεται η επικοινωνία ανάμεσα στο fund και τη μεγαλομέτοχο της ΠΑΕ Άρης, με νέα επιστολή από το δικηγορικό γραφείο του Σωτήρη Καπετανόπουλου προς την Ειρήνη Καρυπίδη.",
-   "xe": "Communication continues between the fund and the majority shareholder of Aris FC.",
-   "kw": [
-    "Άρης",
-    "Ειρήνη Καρυπίδη",
-    "Σωτήρης Καπετανόπουλος",
-    "fund",
-    "επιστολή"
-   ],
-   "lk": [
-    {
-     "n": "Βαθμολογία Super League",
-     "ne": "Super League standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    },
-    {
-     "n": "Μεταγραφές Άρης",
-     "ne": "Aris transfers",
-     "h": "/prognostika/metagrafes-super-league#t-αρης",
-     "he": "/prognostika/metagrafes-super-league#t-αρης"
-    }
-   ],
-   "src": [
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/aris-nea-epistoli-tou-fund-stin-oikogeneia-karypidi-i-ritra-ebisteftikotitas-kai-i-imerominia-apokalypsis-ton-ependyton"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2599101/aris-ekprosopos-toy-fund-apantise-stin-epistoli-karypidi"
-    },
-    {
-     "n": "to10",
-     "u": "https://www.to10.gr/podosfero/superleague/4530091/aris-nea-epistoli-kapetanopoulou-stin-ikogenia-karypidi/"
-    }
-   ],
-   "srcT": [
-    "Άρης: Νέα επιστολή του fund στην οικογένεια Καρυπίδη – Η ρήτρα εμπιστευτικότητας και η ημερομηνία αποκάλυψης των επενδυτών",
-    "Άρης: Εκπρόσωπος του fund απάντησε στην επιστολή Καρυπίδη",
-    "Άρης: Νέα επιστολή Καπετανόπουλου στην οικογένεια Καρυπίδη"
-   ],
-   "teams": [
-    "Άρης",
-    "Άρης"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Basket League",
-   "d": 1798642147000,
-   "up": 1798661354849,
-   "pr": 3,
-   "checked": 1798661354849
-  },
-  {
-   "slug": "senaria-gia-parma-kai-giorgo-vagiannidi",
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Σενάρια για Πάρμα και Γιώργο Βαγιαννίδη",
-   "te": "Rumors for Parma and Georgios Vagiannidis",
-   "x": "Σύμφωνα με δημοσιεύματα, η Πάρμα εξετάζει την απόκτηση του Γιώργου Βαγιαννίδη από τη Σπόρτινγκ Λισαβόνας με τη μορφή δανεισμού και οψιόν αγοράς.",
-   "xe": "According to reports, Parma is seeking to acquire Georgios Vagiannidis from Sporting CP on a loan with a purchase option.",
-   "kw": [
-    "Γιώργος Βαγιαννίδης",
-    "Πάρμα",
-    "Σπόρτινγκ Λισαβόνας",
-    "Κόβεντρι",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "Σπόρτινγκ Λισαβόνας",
-     "ne": "Sporting CP",
-     "h": "/prognostika/metagrafes-primeira-liga#t-σπορτινγκ-λισαβονας",
-     "he": ""
-    },
-    {
-     "n": "Κόβεντρι",
-     "ne": "Coventry",
-     "h": "/prognostika/metagrafes-premier-league#t-κοβεντρι",
-     "he": ""
-    },
-    {
-     "n": "Πάρμα",
-     "ne": "Parma",
-     "h": "/prognostika/metagrafes-serie-a#t-παρμα",
-     "he": ""
-    }
-   ],
-   "src": [
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1898744/podosfairo/daneismo-me-opsion-agoras-gia-ton-giorgo-vagiannidi-epidiokei-i-parma.html"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/i-parma-kineitai-gia-ton-giorgo-vagiannidi-pic"
-    }
-   ],
-   "srcT": [
-    "«Δανεισμό με οψιόν αγοράς για τον Γιώργο Βαγιαννίδη επιδιώκει η Πάρμα»",
-    "Η Πάρμα κινείται για τον Γιώργο Βαγιαννίδη (pic)"
-   ],
-   "teams": [
-    "Σπόρτινγκ Λισαβόνας",
-    "Πάρμα",
-    "Κόβεντρι"
-   ],
-   "keys": [
-    "pt",
-    "sa",
-    "pl"
-   ],
-   "lg": "Primeira Liga",
-   "d": 1798638347000,
-   "up": 1798661354849,
-   "pr": 2,
-   "checked": 1798661354849
   }
  ],
- "at": 1798887673105
+ "at": 1798890930242
 }

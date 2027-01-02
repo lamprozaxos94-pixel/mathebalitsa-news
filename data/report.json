@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798890930242,
+   "m": "write",
+   "w": 7,
+   "s": 8,
+   "e": 6
+  },
+  {
    "at": 1798887673105,
    "m": "write",
    "w": 4,
@@ -692,77 +699,130 @@
    "w": 4,
    "s": 6,
    "e": 4
-  },
-  {
-   "at": 1798610495053,
-   "m": "write",
-   "w": 4,
-   "s": 13,
-   "e": 0
   }
  ],
  "last": {
-  "at": 1798887673105,
+  "at": 1798890930242,
   "feeds": {
    "Gazzetta": 48,
    "Metrosport": 50,
-   "Athletiko": 50,
-   "to10": 20,
    "Sportime": 50,
-   "Eurohoops": 20,
-   "Eurohoops (en)": 20,
-   "Sky Sports (en)": 9,
+   "to10": 20,
    "Sportal": 20,
-   "BasketNews (en)": 10,
-   "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
-   "Athletic.gr": 20,
-   "BBC Sport (en)": 67,
+   "Athletiko": 50,
    "Novasports": 50,
-   "90min (en)": 90,
+   "Athletic.gr": 20,
+   "Eurohoops (en)": 20,
+   "Eurohoops": 20,
+   "BasketNews (en)": 10,
+   "Sky Sports (en)": 10,
+   "RealGM (en)": 31,
+   "BBC Sport (en)": 69,
+   "ESPN NBA (en)": 0,
    "Enwsi": 20,
+   "90min (en)": 90,
    "ΕΡΤ Sports": 35,
-   "inPAOK": 20,
    "Ola Prasina 1908": 10,
+   "inPAOK": 20,
    "Kingsport": 20
   },
-  "picked": 27,
+  "picked": 30,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Άρσεναλ-Το AFTV αποθεώνει τον Τζόλη: «Μήπως τώρα βλέπουμε τον καλύτερό του εαυτό;»",
-    "src": "Metrosport, Enwsi, Athletiko"
+    "t": "Στην Ίπσουιτς ο Ράφα Μπενίτεθ",
+    "src": "ΕΡΤ Sports, Sportal, Novasports, Athletiko, Gazzetta, Sky Sports, BBC Sport"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Καλαμάτα: Στο στόχαστρο πρώην γκολκίπερ του Άρη!",
-    "src": "Novasports"
+    "t": "Χάποελ Ιερουσαλήμ: Αγώνας δρόμους για την άφιξη στη Θεσσαλονίκη εν όψει Άρη",
+    "src": "Novasports, Sportal, Eurohoops"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ολυμπιακός μεταγραφές: Το μετάνιωσαν για Μπέιλι…",
+    "t": "Χάποελ Τελ Αβίβ: «Ο σύλλογος εργάζεται ώστε η ομάδα να ταξιδέψει στη Σόφια το συντομότερο δυνατό»",
+    "src": "ΕΡΤ Sports, Novasports, Eurohoops"
+   },
+   {
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Γουίζαρντς – Σπερς με τα βλέμματα στον τρομερό Γουεμπανιαμά",
+    "src": "Athletiko, Eurohoops, BasketNews"
+   },
+   {
+    "slug": "panathinaikos-alafouzos-20-ekat-evro-metagrafes-ianouariou",
+    "t": "Παναθηναϊκός: Έτοιμος για 20 εκατ. ευρώ στις μεταγραφές Ιανουαρίου ο Αλαφούζος",
     "src": "Sportime"
    },
    {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Απομάκρυνε εσπευσμένα την ομάδα από το Τελ Αβίβ η Χάποελ - Εμειναν σε ξενοδοχείο εκτός πόλης",
-    "src": "Athletiko"
+    "slug": "arsenal-tzolis-aftv-apotheosi",
+    "t": "Άρσεναλ: Αποθέωση από το AFTV για τον Χρήστο Τζόλη",
+    "src": "Metrosport, Enwsi, Athletiko"
+   },
+   {
+    "slug": "kalamata-xoulian-kouesta-metagrafiko-senario",
+    "t": "Καλαμάτα: Στο στόχαστρο ο Χούλιαν Κουέστα σύμφωνα με δημοσιεύματα",
+    "src": "Novasports"
    }
   ],
-  "skipped": [],
-  "errors": [],
-  "foreignJoined": 3,
-  "notSerious": 77,
+  "skipped": [
+   {
+    "t": "Χαμός στη Χάποελ: Οι αποδοκιμασίες που έκαναν έξαλλο τον Γιανάι και η απειλή μήνυσης (pic)",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "ΠΑΟΚ: Καλή χρονιά σε κάθε γλώσσα από τους παίκτες του Δικεφάλου",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "ΟΦΗ: Η χρονιά των δύο τίτλων, η κόπωση και η ανάγκη ενίσχυσης για το 2027",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Εντζάι: «Στην αρχή έλεγαν “ποιος είναι αυτός”, τώρα, όμως, όλοι με αγαπούν»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "ΚΑΕ Άρης-Το «ευχαριστώ» και η υπόσχεση για το 2027: «Ό,τι πρέπει θα γίνει!»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Το 2027 μπαίνει με… Over και Ενισχυμένο Παρολί στο 4.00 στη Superbet!",
+    "why": "δέθηκε με το θέμα «Ποδαρικό στο 2027 με τριπλό Goal/Goal και Ενισχυμένο Παρολί στο 5.70 στη Superbet!» (+2 πηγές)"
+   },
+   {
+    "t": "Συναγερμός στη Χάποελ Τελ Αβίβ: Μεταμεσονύκτια επιχείρηση απομάκρυνσης λόγω της κρίσης στη Μέση Ανατολή",
+    "why": "δέθηκε με το θέμα «EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή» (+2 πηγές)"
+   },
+   {
+    "t": "Παναθηναϊκός μεταγραφές: Ο Αλαφούζος έτοιμος να χώσει μια 20άρα…",
+    "why": "ο επιμελητής διόρθωσε: Περιλαμβάνονται στοιχεία για το τμήμα μπάσκετ (Euroleague, Basket League) που είναι άσχετα με τις ποδοσφαιρικές μεταγραφές της ΠΑΕ Παναθηναϊκός."
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
+  ],
+  "foreignJoined": 6,
+  "notSerious": 87,
   "foreignOnly": {
    "candidates": 2,
    "kept": 0
   },
+  "wby": {
+   "gemini-3.5-flash": 3,
+   "gemini-flash-latest": 2,
+   "gemini-flash-lite-latest": 1
+  },
   "mode": "write",
-  "queue": 75
+  "queue": 71
  },
  "lastReview": {
-  "at": 1798886327293,
-  "pub": 4,
+  "at": 1798890930242,
+  "pub": 3,
   "upd": 0,
   "q": 71
  }
