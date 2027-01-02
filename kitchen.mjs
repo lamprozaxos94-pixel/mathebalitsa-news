@@ -171,7 +171,8 @@ function check(A, srcText, ourText, allowed) {
 
 // ---------- 5β) 🖼 εικόνα θέματος (26/12): γήπεδο/κλειστό της ομάδας από Wikimedia Commons, ΜΟΝΟ ελεύθερη άδεια, με δημιουργό + άδεια ----------
 // (ΟΧΙ πρόσωπα — μόνο χώροι/γήπεδα). Κρυφή μνήμη στο data/img-cache.json ώστε να μη ρωτάμε ξανά τα ίδια.
-const IMGC = Object.fromEntries(Object.entries(rd("data/img-cache.json", {})).filter(([k, v]) => v && !/^(fb|bk):/.test(k))), WUA = { "user-agent": "MatheBalitsaNews/1.0 (https://mathebalitsa.gr; info.mathebalitsa@gmail.com)" };
+function NOPE_LATE(x) { return /graffit|mural|ultra[s ]|hooligan|tifo|pyro|flare|choreo|street[ _-]?art|gate[ _-]?\d|entrance|θύρα|supporters|vandal|riot/i.test(decodeURIComponent(String((x && (x.src || x.u)) || ""))); } // 2/1: όχι οπαδικά/γκράφιτι
+const IMGC = Object.fromEntries(Object.entries(rd("data/img-cache.json", {})).filter(([k, v]) => v && !/^(fb|bk):/.test(k)).map(([k, v]) => [k, Array.isArray(v) ? v.filter((x) => !NOPE_LATE(x)) : v])), WUA = { "user-agent": "MatheBalitsaNews/1.0 (https://mathebalitsa.gr; info.mathebalitsa@gmail.com)" };
 const WST = {}; // μετρητής απαντήσεων Wikimedia (για το report)
 const WJ = async (u) => { for (let i = 0; i < 4; i++) { try { const r = await fetch(u, { headers: WUA, signal: AbortSignal.timeout(15000) }); WST[r.status] = (WST[r.status] || 0) + 1;
     if (r.ok) return await r.json(); if (r.status !== 429 && r.status < 500) return null; } catch { WST.err = (WST.err || 0) + 1; }
@@ -180,10 +181,10 @@ const FREE = /^(cc[ -]?by|cc[ -]?by[ -]?sa|cc0|public domain|pd|attribution|gfdl
 // 🖼 26/12 (β): ΕΝΑΛΛΑΓΕΣ. Για κάθε ομάδα κρατάμε ΠΟΛΛΕΣ φωτογραφίες του γηπέδου/κλειστού της (από μακριά, από ψηλά, μέσα, ώρα αγώνα)
 // + γενικές φωτογραφίες αγωνιστικών χώρων ανά άθλημα. Η ίδια φωτογραφία δεν ξαναμπαίνει σε πρόσφατο άρθρο· κάποια άρθρα βγαίνουν ΧΩΡΙΣ φωτογραφία
 // (μόνο τα χρώματά μας). ΟΧΙ κοντινά πορτρέτα, σήματα, χάρτες, φανέλες.
-const NOPE = /volleyball|handball|rugby|portrait|headshot|selfie|close[- ]?up|signing|autograph|press[ _]conference|logo|crest|badge|emblem|wappen|escudo|\bkit\b|jersey|shirt|\bmap\b|diagram|plan\b|ticket|\.svg$|\.png$|\.gif$|\.tiff?$/i;
+const NOPE = /graffit|mural|ultra[s ]|hooligan|tifo|pyro|flare|choreo|street[ _-]?art|gate[ _-]?\d|entrance|θύρα|supporters|fans?[ _]|banner|sticker|vandal|riot|volleyball|handball|rugby|portrait|headshot|selfie|close[- ]?up|signing|autograph|press[ _]conference|logo|crest|badge|emblem|wappen|escudo|\bkit\b|jersey|shirt|\bmap\b|diagram|plan\b|ticket|\.svg$|\.png$|\.gif$|\.tiff?$/i;
 const fileInfo = (ii, title, what) => { if (!/\.(jpe?g|png|webp)$/i.test(String(title || ""))) return null; /* 1/1: μόνο φωτογραφίες (όχι ήχος .ogg, βίντεο, pdf, svg) */ const md = ii?.extmetadata || {}, lic = String(md.LicenseShortName?.value || "").trim();
   let by = String(md.Artist?.value || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(); const am = by.match(/No machine-readable author provided\.?\s*(\S+)\s+assumed/i); if (am) by = am[1]; by = by.replace(/\s*\(.*$/, "").slice(0, 50).trim(); // καθαρό όνομα δημιουργού
-  if (!ii?.thumburl || !FREE.test(lic) || /fair use|non-free/i.test(lic) || NOPE.test(title) || (ii.width && ii.height && (ii.width < 1000 || ii.height > ii.width * 1.05))) return null;
+  if (!ii?.thumburl || !FREE.test(lic) || /fair use|non-free/i.test(lic) || NOPE.test(title) || NOPE.test(String(md.ImageDescription?.value || "").replace(/<[^>]+>/g, " ")) || (ii.width && ii.height && (ii.width < 1000 || ii.height > ii.width * 1.05))) return null;
   return { u: ii.thumburl, by: by || "Wikimedia Commons", lic, src: ii.descriptionurl, what }; };
 async function catFiles(cat, what, n = 15) { // αρχεία μιας κατηγορίας του Commons, μόνο ελεύθερα & οριζόντια
   const R = await WJ(`https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=${encodeURIComponent("Category:" + cat)}&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1200`);
@@ -361,6 +362,7 @@ if ((MODE === "review" || (MODE === "write" && Q.items.some((x) => x.ap === "ok"
     { const us = srcAll.map((x) => String(x.u || "").toLowerCase()), FB = /\/(football|podosfairo|soccer|superleague|premier-league)\b/, BK = /\/(basket|basketball|mpasket|nba|euroleague)\b/;
       if (us.length && us.every((u) => FB.test(u) && !BK.test(u))) A.sp = "fb"; else if (us.length && us.every((u) => BK.test(u) && !FB.test(u))) A.sp = "bk"; }
     let img = old ? old.img || null : await pickImage((q.teams || []).filter(inT), A.sp === "bk" ? "bk" : "fb", slug);
+    const plainMd = (v) => (v == null ? v : String(v).replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")); A.x = plainMd(A.x); A.xe = plainMd(A.xe); A.t = plainMd(A.t); A.te = plainMd(A.te); // 2/1: η εισαγωγή/τίτλος είναι σκέτο κείμενο (οι σύνδεσμοι μόνο στο σώμα)
     const art = { slug, ...(img ? { img } : {}), sp: A.sp === "bk" ? "bk" : "fb", tag: A.tag || "gen", t: A.t, te: A.te, x: A.x, xe: A.xe, body: A.body, bodyEn: A.bodyEn, kw: (A.kw || []).slice(0, 6),
       ...(A.sc ? { sc: A.sc, h: A.h, a: A.a } : {}), lk: (A.lk || []).filter((l) => allowed.some((x) => x.h === l.h)).slice(0, 3), src: srcAll, srcT: [...(q.srcT || [])].slice(-8), teams: q.teams || [], keys, lg: keys[0] && LG[keys[0]] ? LG[keys[0]][0].replace(/ (Ανατολή|Δύση)$/, "").replace("NBA", "NBA") : (A.sp === "bk" ? "Basket League" : ""),
       d: Math.max(...S.map((o) => o.d), old ? old.d : 0), up: old ? old.up : NOW, ...(old ? { mod: NOW } : {}), pr: srcAll.length, checked: NOW };
@@ -389,6 +391,10 @@ for (const [u, t] of Object.entries(seen)) if (NOW - t > 7 * 864e5) delete seen[
 // 📣 26/12: για κάθε δημοσιευμένο άρθρο, έτοιμο υλικό για το social bot: εικόνες (κάθετη 1080x1350, τετράγωνη 1080x1080, οριζόντια 1200x630),
 //    μικρό κείμενο και ΠΑΝΤΑ λινκ στο άρθρο της εφημερίδας μας. Το Social Studio το διαβάζει από εδώ (δεν αλλάζουμε τα αρχεία του).
 const OG = (sl, f) => `${SITE}/.netlify/functions/og-image?news=${sl}&f=${f}`, TAGH = (t) => "#" + String(t).replace(/[^A-Za-zΑ-Ωα-ωΆ-ώ0-9]/g, "");
+{ let fixN = 0; for (const it of index.items) { if (fixN >= 3) break; if (!(it.img && NOPE_LATE(it.img))) continue; const A = rd(`data/a/${it.slug}.json`, null); if (!A) continue; fixN++;
+    const inT = (t) => (A.t + " " + (A.kw || []).join(" ")).includes(t); const tm = (A.teams && A.teams.length ? A.teams : TEAMS.map((t) => t.team)).filter(inT);
+    delete A.img; delete it.img; const img = await pickImage(tm, A.sp === "bk" ? "bk" : "fb", A.slug); if (img && !NOPE_LATE(img)) { A.img = img; it.img = img; } { const ai = (all.items || []).find((o) => o.slug === it.slug); if (ai) { delete ai.img; if (A.img) ai.img = A.img; } }
+    console.log("🖼 αλλαγή οπαδικής εικόνας:", A.slug, "→", img ? decodeURIComponent(img.u.split("/").pop().split("?")[0]) : "χωρίς εικόνα"); wr(`data/a/${A.slug}.json`, A); } }
 const social = index.items.slice(0, 40).map((o) => ({ slug: o.slug, up: o.up, mod: o.mod || null, sp: o.sp, tag: o.tag,
   link: `${SITE}/eidiseis/${o.slug}`, img: { pt: OG(o.slug, "pt"), sq: OG(o.slug, "sq"), og: OG(o.slug, "og") },
   text: `${o.t}\n\n${String(o.x || "").slice(0, 180).replace(/\s+\S*$/, "")}${String(o.x || "").length > 180 ? "…" : ""}\n\n👉 Όλο το άρθρο: ${SITE}/eidiseis/${o.slug}\n${[...new Set((o.teams || []).slice(0, 3).map(TAGH))].join(" ")} #ΜάθεΜπαλίτσα`.trim(),
