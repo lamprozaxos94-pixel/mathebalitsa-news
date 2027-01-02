@@ -1,116 +1,7 @@
 {
- "at": 1798873269746,
+ "at": 1798876873345,
  "apprOk": true,
  "items": [
-  {
-   "id": "196e9ff",
-   "kind": "new",
-   "t": "Στίβος: Οι προκλήσεις και οι διοργανώσεις του 2027 για τις εθνικές μας ομάδες",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/alla-spor/event/europi-alla-spor/article/15319550/stivos-oi-prokliseis-kai-oi-diorganoseis-tou-2027-gia-tis-ethnikes-mas-omades/",
-    "https://www.ertsports.gr/stivos/oi-megales-prokliseis-kai-oi-koryfaies-diorganoseis-tou-2027-gia-tis-ethnikes-mas-omades/"
-   ],
-   "at": 1798786879327
-  },
-  {
-   "id": "966t0i",
-   "kind": "new",
-   "t": "Θάντερ - Χιτ 114-109: Δεν έφτασε το double - double του Αντετοκούνμπο",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "Novasports",
-    "to10"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/nba/2599444/thanter-hit-114-109-den-eftase-double-double-toy-antetokoynmpo",
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319533/thanter-xit-114-109-itta-stis-leptomereies-aggikse-to-triple-double-o-antetokounmpo/",
-    "https://www.to10.gr/basket/nba/4531948/thanter-chit-114-109-o-antetokounbo-angixe-to-triple-double-alla-o-gkiltzious-alexanter-katadikase-to-maiami/"
-   ],
-   "at": 1798786879327
-  },
-  {
-   "id": "dicybs",
-   "kind": "new",
-   "t": "NBA: Ελεύθεροι οι Βούκτσεβιτς και Γκιλ",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/nba/2599446/nba-eleytheroi-oi-boyktsebits-kai-gkil"
-   ],
-   "at": 1798786879327
-  },
-  {
-   "id": "124z5ew",
-   "kind": "new",
-   "t": "Τα αποτελέσματα του NBA!",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Gazzetta",
-    "Athletic.gr",
-    "BasketNews",
-    "RealGM",
-    "BBC Sport"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319545/ta-apotelesmata-tou-nba-28/",
-    "https://www.gazzetta.gr/basketball/nba/2599366/nba-live-sto-gazzetta",
-    "https://www.athletic.gr/basket/1072081-ta-apotelesmata-tou-nba-treno-oi-spers-nikites-sto-ntermpi-oi-maberiks/"
-   ],
-   "at": 1798786879327
-  },
-  {
-   "id": "1rbck0t",
-   "kind": "new",
-   "t": "«Στο μεταγραφικό στόχαστρο των Τβέντε και Σαρλερουά ο Κωστούλας του ΟΦΗ»",
-   "slug": "",
-   "src": [
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/sto-metagrafiko-stochastro-ton-tvente-kai-sarleroya-o-kostoylas-toy-ofi-125738"
-   ],
-   "at": 1798790470132
-  },
-  {
-   "id": "1s4eono",
-   "kind": "new",
-   "t": "Σποέλστρα για Αντετοκούνμπο: «Δεν έχω παράπονο από τις αποφάσεις του, οι αντίπαλοι προσαρμόζουν τις άμυνες επάνω του»",
-   "slug": "",
-   "src": [
-    "to10",
-    "Athletiko",
-    "Novasports",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.to10.gr/basket/nba/4532026/spoelstra-gia-antetokounbo-den-echo-parapono-apo-tis-apofasis-tou-i-antipali-prosarmozoun-tis-amynes-epano-tou/",
-    "https://www.athletiko.gr/spoelstra-gia-gianni-den-echo-kanena-parapono-apo-tis-apofaseis-toy-oi-antipaloi-prosarmozoyn-tis-amynes-toys-epano-toy-125732",
-    "https://www.novasports.gr/sport/mpasket/event/nba/article/15319640/spoelstra-den-exo-parapono-apo-tis-apofaseis-tou-gianni/"
-   ],
-   "at": 1798790470132
-  },
-  {
-   "id": "1n6ltq1",
-   "kind": "new",
-   "t": "Ο Λούκα Γιόβιτς στην ακριβότερη ενδεκάδα της Super League",
-   "slug": "",
-   "src": [
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1898972/aek/aek-podosfairo/o-louka-giovits-stin-akrivoteri-endekada-tis-super-league.html"
-   ],
-   "at": 1798790470132
-  },
   {
    "id": "19t7oj8",
    "kind": "new",
@@ -801,7 +692,8 @@
    "src": [
     "Novasports",
     "ΕΡΤ Sports",
-    "Gazzetta"
+    "Metrosport",
+    "BasketNews"
    ],
    "urls": [
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
@@ -1042,10 +934,15 @@
    "t": "EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή",
    "slug": "",
    "src": [
-    "ΕΡΤ Sports"
+    "ΕΡΤ Sports",
+    "to10",
+    "Novasports",
+    "Athletiko"
    ],
    "urls": [
-    "https://www.ertsports.gr/omades/panathinaikos/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-ekselikseis-sti-mesi-anatoli/"
+    "https://www.ertsports.gr/omades/panathinaikos/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-ekselikseis-sti-mesi-anatoli/",
+    "https://www.to10.gr/basket/euroleague/4532941/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-nees-exelixis/",
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320769/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil/"
    ],
    "at": 1798873269746
   },
@@ -1087,6 +984,81 @@
     "https://www.athletiko.gr/espaniol-mpartselona-live-02-01-27-125829"
    ],
    "at": 1798873269746
+  },
+  {
+   "id": "8moeg7",
+   "kind": "new",
+   "t": "Καλαμάτα: «Ενεργοποίησε την οψιόν αγοράς του Βάργκας»-Πως εμπλέκεται η ΑΕΚ",
+   "slug": "",
+   "src": [
+    "Metrosport",
+    "Enwsi",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.metrosport.gr/kalamata-energopoihse-thn-opsion-agoras-toy-varga-pws-empleketai-h-aek-1338928",
+    "https://www.enwsi.gr/1899130/aek/aek-podosfairo/i-aek-ekane-krousi-gia-ton-keneth-vargkas-energopoiise-tin-opsion-agoras-i-kalamata.html",
+    "https://www.athletiko.gr/i-kalamata-energopoiise-tin-opsion-agoras-toy-vargkas-episimo-endiaferon-apo-tin-aek-125847"
+   ],
+   "at": 1798876873345
+  },
+  {
+   "id": "14na23q",
+   "kind": "new",
+   "t": "Ομάρ Ελ Καντουρί στο Fox Prime: «Ο ΠΑΟΚ του νταμπλ ήταν πραγματικά κορυφαία ομάδα»",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/football/2599071/omar-el-kantoyri-sto-fox-prime-o-paok-toy-ntampl-itan-pragmatika-koryfaia-omada",
+    "https://www.sportal.gr/podosfairo/article/omar-el-kantouri-sto-fox-prime-o-paok-tou-ntabl-itan-pragmatika-koryfaia-omada"
+   ],
+   "at": 1798876873345
+  },
+  {
+   "id": "1k4p0uu",
+   "kind": "new",
+   "t": "Ντεμπούτο στο NBA για τον Μπιμπέροβιτς στη νίκη των Μάβερικς, εντυπωσίασε ο Ντε Λαρέα",
+   "slug": "",
+   "src": [
+    "Athletiko",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/ntempoyto-sto-nba-gia-ton-mpimperovits-sti-niki-ton-maveriks-entyposiase-o-nte-larea-125863",
+    "https://www.novasports.gr/sport/mpasket/event/nba/article/15320756/ntempouto-gia-mpimperovits-sto-nba-ti-ekane-stin-proti-tou-emfanisi/"
+   ],
+   "at": 1798876873345
+  },
+  {
+   "id": "zlsgi3",
+   "kind": "new",
+   "t": "Τζέριαν Γκραντ: Η ανάρτηση για το 2026 με αναφορά/αιχμή στους Έλληνες διαιτητές (pic)",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "Novasports"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/heba-el/2058295/tzerian-gkrant-i-anartisi-gia-to-2026-me-anafora-stous-ellines-dietites-pic/",
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320763/panathinaikos-i-anafora-tou-gkrant-gia-tous-ellines-diaitites/"
+   ],
+   "at": 1798876873345
+  },
+  {
+   "id": "1tqdmuu",
+   "kind": "upd",
+   "t": "ΑΕΚ: Επιστροφή στα Σπάτα, μεταγραφές και απαιτητικός Ιανουάριος",
+   "slug": "aek-epistrofi-stis-proponiseis-kai-metagrafes",
+   "src": [
+    "Enwsi"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899136/aek/aek-podosfairo/epistrofi-sta-spata-gia-tin-aek-sikonei-manikia-gia-to-2027.html"
+   ],
+   "at": 1798876873345
   }
  ]
 }
