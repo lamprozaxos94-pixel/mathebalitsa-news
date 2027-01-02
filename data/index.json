@@ -1,6 +1,247 @@
 {
  "items": [
   {
+   "slug": "synagermossti-hapol-tel-aviv-ektos-polis-paiktes",
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Συναγερμός στη Χάποελ Τελ Αβίβ: Εκτός πόλης παίκτες και προπονητές",
+   "te": "Alarm at Hapoel Tel Aviv: Players and coaches moved out of the city",
+   "x": "Συναγερμός επικρατεί στη Χάποελ Τελ Αβίβ λόγω των εξελίξεων στο Ισραήλ και την αναβολή των αθλητικών διοργανώσεων.",
+   "xe": "Alarm prevails at Hapoel Tel Aviv following the joint attack with the US on Iran, leading to the postponement of football and basketball matches.",
+   "kw": [
+    "Χάποελ Τελ Αβίβ",
+    "Ευρωλίγκα",
+    "Ισραήλ",
+    "μπάσκετ",
+    "Τελ Αβίβ"
+   ],
+   "lk": [
+    {
+     "n": "Χάποελ Τελ Αβίβ",
+     "ne": "Hapoel Tel Aviv",
+     "h": "/prognostika/metagrafes-euroleague#t-χαποελ-τελ-αβιβ",
+     "he": "/prognostika/metagrafes-euroleague#t-χαποελ-τελ-αβιβ"
+    },
+    {
+     "n": "Ευρωλίγκα",
+     "ne": "Euroleague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    }
+   ],
+   "src": [
+    {
+     "n": "Novasports",
+     "u": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320827/synagermos-sti-xapoel-metaferthikan-paiktes-kai-proponites-ektos-tel-aviv/"
+    }
+   ],
+   "srcT": [
+    "Συναγερμός στη Χάποελ - Μεταφέρθηκαν παίκτες και προπονητές εκτός Τελ Αβίβ"
+   ],
+   "teams": [
+    "Χάποελ Τελ Αβίβ",
+    "Παρί Μπάσκετ"
+   ],
+   "keys": [
+    "bk_eu"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798881726000,
+   "up": 1798886327293,
+   "pr": 1,
+   "checked": 1798886327293
+  },
+  {
+   "slug": "tzerian-gkrant-aichmes-elliniki-diaitisia-2026",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Site_Olympique_Arena_Porte_Chapelle_Esplanade_Alice_Milliat_-_Paris_XVIII_%28FR75%29_-_2024-07-28_-_3.jpg/1280px-Site_Olympique_Arena_Porte_Chapelle_Esplanade_Alice_Milliat_-_Paris_XVIII_%28FR75%29_-_2024-07-28_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Site_Olympique_Arena_Porte_Chapelle_Esplanade_Alice_Milliat_-_Paris_XVIII_(FR75)_-_2024-07-28_-_3.jpg",
+    "what": "Αρένα Adidas"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Τζέριαν Γκραντ: Αιχμές και ειρωνεία για την ελληνική διαιτησία στο αντίο του 2026",
+   "te": "Jerian Grant: Hints and irony regarding Greek refereeing in goodbye to 2026",
+   "x": "Ο Τζέριαν Γκραντ έκανε την ανασκόπηση του 2026 και αποχαιρέτησε το έτος αφήνοντας αιχμές για την ελληνική διαιτησία. Ο Αμερικανός σχολίασε με ειρωνικό τρόπο τις εξελίξεις στο ελληνικό μπάσκετ.",
+   "xe": "Jerian Grant reviewed 2026 and bade farewell to the year with hints about Greek refereeing. The American commented ironically on the developments in Greek basketball.",
+   "kw": [
+    "Τζέριαν Γκραντ",
+    "ελληνική διαιτησία",
+    "ελληνικό μπάσκετ",
+    "Ευρωλίγκα",
+    "Παρί Μπάσκετ"
+   ],
+   "lk": [
+    {
+     "n": "Ευρωλίγκα",
+     "ne": "EuroLeague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    },
+    {
+     "n": "βαθμολογία της Ευρωλίγκας",
+     "ne": "EuroLeague standings",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/prognostika/vathmologia-euroleague"
+    },
+    {
+     "n": "Παρί Μπάσκετ",
+     "ne": "Paris Basketball",
+     "h": "/prognostika/metagrafes-euroleague#t-παρι-μπασκετ",
+     "he": "/prognostika/metagrafes-euroleague#t-παρι-μπασκετ"
+    }
+   ],
+   "src": [
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/basket/basket-league/4532929/o-gkrant-apocheretise-to-2026-me-echmes-gia-tin-elliniki-dietisia/"
+    }
+   ],
+   "srcT": [
+    "Ο Γκραντ αποχαιρέτησε το 2026 με αιχμές για την ελληνική διαιτησία"
+   ],
+   "teams": [
+    "Παρί Μπάσκετ"
+   ],
+   "keys": [
+    "bk_eu"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798875840000,
+   "up": 1798886327293,
+   "pr": 1,
+   "checked": 1798886327293
+  },
+  {
+   "slug": "fenerbaktse-symvolaio-wade-baldwin",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Interior_of_the_%C3%BClker_sports_arena.jpg/1280px-Interior_of_the_%C3%BClker_sports_arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Yigitylnz",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Interior_of_the_%C3%BClker_sports_arena.jpg",
+    "what": "Αρένα Ούλκερ Σπορτς"
+   },
+   "sp": "bk",
+   "tag": "con",
+   "t": "Φενέρμπαχτσε: Τα δεδομένα του συμβολαίου για τον Ουέιντ Μπόλντγουιν",
+   "te": "Fenerbahce: The Contract Details for Wade Baldwin",
+   "x": "Ο Τούρκος δημοσιογράφος Νίκο Γενιμπαγιάρκ ξεκαθάρισε τα δεδομένα γύρω από το συμβόλαιο του Ουέιντ Μπόλντγουιν στη Φενέρμπαχτσε, τονίζοντας πως δεν υπάρχει δικαίωμα αποχώρησης το καλοκαίρι του 2027.",
+   "xe": "Turkish journalist Niko Yenibayrak clarified the situation regarding Wade Baldwin's contract at Fenerbahce, stating there is no opt-out clause in the summer of 2027.",
+   "kw": [
+    "Ουέιντ Μπόλντγουιν",
+    "Φενέρμπαχτσε",
+    "Ευρωλίγκα",
+    "συμβόλαιο"
+   ],
+   "lk": [
+    {
+     "n": "Βαθμολογία Ευρωλίγκα",
+     "ne": "Euroleague Standings",
+     "h": "/prognostika/vathmologia-euroleague",
+     "he": "/en/predictions/euroleague-standings"
+    },
+    {
+     "n": "Προγνωστικά Ευρωλίγκα",
+     "ne": "Euroleague Predictions",
+     "h": "/prognostika/euroleague",
+     "he": "/en/predictions/euroleague"
+    },
+    {
+     "n": "Μεταγραφές Ευρωλίγκα",
+     "ne": "Euroleague Transfers",
+     "h": "/prognostika/metagrafes-euroleague",
+     "he": "/en/predictions/euroleague-transfers"
+    }
+   ],
+   "src": [
+    {
+     "n": "Sportal",
+     "u": "https://www.sportal.gr/basket/article/ta-dedomena-gia-to-symvolaio-tou-bolntgouin-den-borei-na-apochorisei-to-kalokairi-apo-ti-fenerbachtse"
+    }
+   ],
+   "srcT": [
+    "Τα δεδομένα για το συμβόλαιο του Μπόλντγουιν – Δεν μπορεί να αποχωρήσει το καλοκαίρι από τη Φενέρμπαχτσε"
+   ],
+   "teams": [
+    "Φενέρμπαχτσε",
+    "Φενέρμπαχτσε"
+   ],
+   "keys": [
+    "bk_eu",
+    "tr"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798878180000,
+   "up": 1798886327293,
+   "pr": 1,
+   "checked": 1798886327293
+  },
+  {
+   "slug": "makampi-chapoel-anastoli-drasis-israil-euroleague",
+   "img": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Yad_Eliyahu_Arena_Tel_Aviv_-_panoramio.jpg/1280px-Yad_Eliyahu_Arena_Tel_Aviv_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Anatoli Axelrod",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Yad_Eliyahu_Arena_Tel_Aviv_-_panoramio.jpg",
+    "what": "Μενόρα Μιβταχίμ Αρένα"
+   },
+   "sp": "bk",
+   "tag": "gen",
+   "t": "Μακάμπι και Χάποελ: Αναστολή δράσης στο Ισραήλ και τι ισχύει στην Ευρωλίγκα",
+   "te": "Maccabi and Hapoel: Sports suspended in Israel and EuroLeague implications",
+   "x": "Το υπουργείο Αθλητισμού του Ισραήλ αποφάσισε την αναστολή κάθε αθλητικής δραστηριότητας μετά τη νέα στρατιωτική επίθεση στο Ιράν, εξέλιξη που επηρεάζει άμεσα και την Ευρωλίγκα.",
+   "xe": "Israel's Ministry of Sports decided to suspend all athletic events following the new military strike in Iran, a development directly impacting the EuroLeague.",
+   "kw": [
+    "Μακάμπι Τελ Αβίβ",
+    "Χάποελ Τελ Αβίβ",
+    "Ευρωλίγκα",
+    "Ισραήλ"
+   ],
+   "lk": [
+    {
+     "n": "Ευρωλίγκας",
+     "ne": "EuroLeague",
+     "h": "/prognostika/euroleague",
+     "he": "/prognostika/euroleague"
+    },
+    {
+     "n": "Μακάμπι Τελ Αβίβ",
+     "ne": "Maccabi Tel Aviv",
+     "h": "/prognostika/metagrafes-euroleague#t-μακαμπι-τελ-αβιβ",
+     "he": "/prognostika/metagrafes-euroleague#t-μακαμπι-τελ-αβιβ"
+    },
+    {
+     "n": "Χάποελ Τελ Αβίβ",
+     "ne": "Hapoel Tel Aviv",
+     "h": "/prognostika/metagrafes-euroleague#t-χαποελ-τελ-αβιβ",
+     "he": "/prognostika/metagrafes-euroleague#t-χαποελ-τελ-αβιβ"
+    }
+   ],
+   "src": [
+    {
+     "n": "Eurohoops",
+     "u": "https://www.eurohoops.net/el/euroleague-el-2/2058308/makampi-chapoel-anastellonte-oles-i-athlitikes-ekdilosis-meta-ti-nea-epithesi-se-iran/"
+    }
+   ],
+   "srcT": [
+    "Μακάμπι & Χάποελ: Αναστέλλονται όλες οι αθλητικές εκδηλώσεις μετά τη νέα επίθεση σε Ιράν"
+   ],
+   "teams": [
+    "Μακάμπι Τελ Αβίβ",
+    "Χάποελ Τελ Αβίβ"
+   ],
+   "keys": [
+    "bk_eu"
+   ],
+   "lg": "Ευρωλίγκα",
+   "d": 1798878341000,
+   "up": 1798886327293,
+   "pr": 1,
+   "checked": 1798886327293
+  },
+  {
    "slug": "kalvert-liouin-apeiles-gia-ti-zoi-tis-oikogeneias-mou",
    "sp": "fb",
    "tag": "res",
@@ -3799,291 +4040,7 @@
    "up": 1798661354849,
    "pr": 2,
    "checked": 1798661354849
-  },
-  {
-   "slug": "panathinaikos-stasi-koulieraki-stoper-30-12",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Leoforos1.JPG/1280px-Leoforos1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Sportingn",
-    "lic": "Public domain",
-    "src": "https://commons.wikimedia.org/wiki/File:Leoforos1.JPG",
-    "what": "Γήπεδο Απόστολος Νικολαΐδης"
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Παναθηναϊκός: Η επίσημη στάση για Κουλιεράκη και οι στόπερ",
-   "te": "Panathinaikos: The official stance on Koulierakis and center-backs",
-   "x": "Ο Παναθηναϊκός τοποθετήθηκε επισήμως σχετικά με τα σενάρια για τον Κωνσταντίνο Κουλιεράκη και το σκεπτικό για την ενίσχυση στο κέντρο της άμυνας.",
-   "xe": "Panathinaikos made an official statement regarding rumors about Konstantinos Koulierakis and acquiring a center-back.",
-   "kw": [
-    "Παναθηναϊκός",
-    "Κουλιεράκης",
-    "μεταγραφές",
-    "στόπερ"
-   ],
-   "lk": [
-    {
-     "n": "Παναθηναϊκός",
-     "ne": "Panathinaikos",
-     "h": "/prognostika/metagrafes-super-league#t-παναθηναικος",
-     "he": "/prognostika/metagrafes-super-league#t-παναθηναικος"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2599095/panathinaikos-i-stasi-toy-gia-koylieraki-kai-i-logiki-piso-apo-tin"
-    }
-   ],
-   "srcT": [
-    "Παναθηναϊκός: Η στάση του για Κουλιεράκη και η λογική πίσω από την απόκτηση στόπερ"
-   ],
-   "teams": [
-    "Παναθηναϊκός",
-    "Παναθηναϊκός",
-    "Παναθηναϊκός"
-   ],
-   "keys": [
-    "bk_eu",
-    "bk_gr",
-    "sl"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798637426000,
-   "up": 1798661354849,
-   "pr": 1,
-   "checked": 1798661354849
-  },
-  {
-   "slug": "anthony-davis-warriors-wizards-trade",
-   "sp": "bk",
-   "tag": "rum",
-   "t": "Βόμβα στο NBA: Στους Γκόλντεν Στέιτ Γουόριορς ο Άντονι Ντέιβις",
-   "te": "NBA blockbuster: Anthony Davis traded to Golden State Warriors",
-   "x": "Οι Γκόλντεν Στέιτ Γουόριορς απέκτησαν τον Άντονι Ντέιβις από τους Γουόσινγκτον Γουίζαρντς σε μια μεγάλη ανταλλαγή που συγκλόνισε το NBA.",
-   "xe": "The Golden State Warriors acquired Anthony Davis from the Washington Wizards in a blockbuster trade.",
-   "kw": [
-    "Άντονι Ντέιβις",
-    "Γκόλντεν Στέιτ Γουόριορς",
-    "Γουόσινγκτον Γουίζαρντς",
-    "Ντρέιμοντ Γκριν",
-    "NBA"
-   ],
-   "lk": [
-    {
-     "n": "Γκόλντεν Στέιτ Γουόριορς",
-     "ne": "Golden State Warriors",
-     "h": "/prognostika/metagrafes-nba",
-     "he": "/prognostika/metagrafes-nba"
-    },
-    {
-     "n": "Γουόσινγκτον Γουίζαρντς",
-     "ne": "Washington Wizards",
-     "h": "/prognostika/metagrafes-nba",
-     "he": "/prognostika/metagrafes-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "ESPN NBA",
-     "u": "https://www.espn.com/nba/story/_/id/50911857/anthony-davis-draymond-green-warriors-wizards-reaction"
-    },
-    {
-     "n": "BasketNews",
-     "u": "https://basketnews.com/news-262157-warriors-al-horford-trade-after-anthony-davis-deal.html"
-    },
-    {
-     "n": "RealGM",
-     "u": "https://basketball.realgm.com/wiretap/289159/NBA-Execs-Praise-Wizards-Return-For-Anthony-Davis"
-    },
-    {
-     "n": "BasketNews",
-     "u": "https://basketnews.com/news-262167-washingon-wizards-next-move-after-anthony-davis-trade-revealed.html"
-    }
-   ],
-   "srcT": [
-    "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
-    "Warriors' next trade candidate revealed after Anthony Davis deal",
-    "NBA Execs Praise Wizards' Return For Anthony Davis",
-    "Washingon Wizards’ next move after Anthony Davis trade revealed"
-   ],
-   "teams": [],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798655760000,
-   "up": 1798660881932,
-   "pr": 4,
-   "checked": 1798660881932
-  },
-  {
-   "slug": "paok-metagrafes-mateous-erythros-asteras",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Paok-spartak_%282%29.jpg/1280px-Paok-spartak_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Эдгар Брещанов",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Paok-spartak_(2).jpg",
-    "what": "Γήπεδο Τούμπας"
-   },
-   "sp": "fb",
-   "tag": "rum",
-   "t": "ΠΑΟΚ: Οι αποκαλύψεις στη Σερβία για τον Ματέους και τον Ριέρα",
-   "te": "PAOK: Serbian revelations regarding Matheus and Riera",
-   "x": "Ο ΠΑΟΚ εξετάζει την περίπτωση του 34χρονο Βραζιλιάνου τερματοφύλακα του Ερυθρού Αστέρα, Ματέους Λίμα Μαγκαλιάες. Στη Σερβία αποκαλύπτουν το παρασκήνιο της ρήξης του παίκτη με τον προπονητή Άλμπερτ Ριέρα.",
-   "xe": "PAOK is considering Red Star's 34-year-old Brazilian goalkeeper Matheus Lima Magalhães. In Serbia, media reveal the background behind the player's fallout with manager Albert Riera.",
-   "kw": [
-    "ΠΑΟΚ",
-    "Ματέους",
-    "Ερυθρός Αστέρας",
-    "Ριέρα",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "μεταγραφές του ΠΑΟΚ",
-     "ne": "PAOK transfers",
-     "h": "/prognostika/metagrafes-super-league#t-παοκ",
-     "he": "/prognostika/metagrafes-super-league#t-παοκ"
-    },
-    {
-     "n": "Super League",
-     "ne": "Super League",
-     "h": "/prognostika/super-league",
-     "he": "/prognostika/super-league"
-    },
-    {
-     "n": "βαθμολογία Super League",
-     "ne": "Super League standings",
-     "h": "/prognostika/vathmologia-super-league",
-     "he": "/prognostika/vathmologia-super-league"
-    }
-   ],
-   "src": [
-    {
-     "n": "Metrosport",
-     "u": "https://www.metrosport.gr/o-paok-vlepei-mateoys-giati-mporei-na-fygei-amesa-apo-ton-erythro-astera-1338689"
-    },
-    {
-     "n": "Gazzetta",
-     "u": "https://www.gazzetta.gr/football/superleague/2599044/paok-senaria-apo-tin-italia-gia-ton-mateoys-toy-erythroy-astera"
-    },
-    {
-     "n": "Athletiko",
-     "u": "https://www.athletiko.gr/o-paok-vrisketai-se-diapragmateyseis-gia-ton-mateoys-toy-erythroy-astera-125489"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/sti-lista-tou-paok-o-mateous"
-    },
-    {
-     "n": "Enwsi",
-     "u": "https://www.enwsi.gr/1898722/podosfairo/stin-porta-tou-paok-o-34chronos-termatofylakas-mateous-tou-erythrou-astera.html"
-    },
-    {
-     "n": "Sportal",
-     "u": "https://www.sportal.gr/podosfairo/article/paok-giati-ta-espasan-mateous-kai-riera-ston-erythro-astera"
-    },
-    {
-     "n": "inPAOK",
-     "u": "https://inpaok.com/928425/oi-servoi-gia-paok-kai-mateous/"
-    }
-   ],
-   "srcT": [
-    "«Στην πόρτα του ΠΑΟΚ ο 34χρονος τερματοφύλακας Ματέους του Ερυθρού Αστέρα»",
-    "ΠΑΟΚ: Γιατί τα «έσπασαν» Ματέους και Ριέρα στον Ερυθρό Αστέρα",
-    "Οι Σέρβοι για ΠΑΟΚ και Ματέους"
-   ],
-   "teams": [
-    "ΠΑΟΚ",
-    "ΠΑΟΚ"
-   ],
-   "keys": [
-    "bk_gr",
-    "sl",
-    "br"
-   ],
-   "lg": "Basket League",
-   "d": 1798632933000,
-   "up": 1798633860438,
-   "mod": 1798639278383,
-   "pr": 7,
-   "checked": 1798639278383
-  },
-  {
-   "slug": "warriors-wizards-anthony-davis-draymond-green-trade",
-   "img": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Arena_Riga_Eurobasket_Women_2009.jpg/1280px-Arena_Riga_Eurobasket_Women_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "zilupe",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Arena_Riga_Eurobasket_Women_2009.jpg",
-    "what": ""
-   },
-   "sp": "bk",
-   "tag": "tr",
-   "t": "Ουόριορς: Απέκτησαν τον Άντονι Ντέιβις με ανταλλαγή - Στους Ουίζαρντς ο Γκριν",
-   "te": "Warriors trade for Anthony Davis; Draymond Green sent to Wizards",
-   "x": "Ο Άντονι Ντέιβις μετακομίζει στους Γκόλντεν Στέιτ Ουόριορς μέσω ανταλλαγής από τους Ουάσινγκτον Ουίζαρντς, με τον Ντρέιμοντ Γκριν να κάνει το αντίθετο δρομολόγιο προς την Ουάσινγκτον.",
-   "xe": "Anthony Davis is heading to the Golden State Warriors in a trade from the Washington Wizards, with Draymond Green moving to Washington.",
-   "kw": [
-    "Άντονι Ντέιβις",
-    "Γκόλντεν Στέιτ Ουόριορς",
-    "Ντρέιμοντ Γκριν",
-    "Στέφεν Κάρι",
-    "Ουάσινγκτον Ουίζαρντς"
-   ],
-   "lk": [
-    {
-     "n": "NBA",
-     "ne": "NBA",
-     "h": "/prognostika/nba",
-     "he": "/prognostika/nba"
-    },
-    {
-     "n": "ρεκόρ 16-17",
-     "ne": "16-17 record",
-     "h": "/prognostika/vathmologia-nba",
-     "he": "/prognostika/vathmologia-nba"
-    },
-    {
-     "n": "ανταλλαγή",
-     "ne": "trade",
-     "h": "/prognostika/metagrafes-nba",
-     "he": "/prognostika/metagrafes-nba"
-    }
-   ],
-   "src": [
-    {
-     "n": "ESPN NBA",
-     "u": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond"
-    },
-    {
-     "n": "RealGM",
-     "u": "https://basketball.realgm.com/wiretap/289157/Warriors-Felt-Anthony-Davis-Price-Had-Dropped-Enough-To-Make-Trade-Now"
-    }
-   ],
-   "srcT": [
-    "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
-    "Warriors Felt Anthony Davis' Price Had Dropped Enough To Make Trade Now"
-   ],
-   "teams": [],
-   "keys": [
-    "bk_nbae",
-    "bk_nbaw"
-   ],
-   "lg": "NBA",
-   "d": 1798636264000,
-   "up": 1798639278383,
-   "pr": 2,
-   "checked": 1798639278383
   }
  ],
- "at": 1798884718731
+ "at": 1798886327293
 }

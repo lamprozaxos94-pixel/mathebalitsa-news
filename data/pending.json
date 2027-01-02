@@ -1,5 +1,5 @@
 {
- "at": 1798884718731,
+ "at": 1798886327293,
  "apprOk": true,
  "items": [
   {
@@ -769,17 +769,17 @@
    "t": "EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή",
    "slug": "",
    "src": [
-    "ΕΡΤ Sports",
     "to10",
     "Novasports",
     "Athletiko",
     "Sportal",
-    "Sportime"
+    "Sportime",
+    "Gazzetta"
    ],
    "urls": [
-    "https://www.ertsports.gr/omades/panathinaikos/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-ekselikseis-sti-mesi-anatoli/",
     "https://www.to10.gr/basket/euroleague/4532941/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil-meta-tis-nees-exelixis/",
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320769/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil/"
+    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320769/euroleague-ston-aera-i-epistrofi-ton-agonon-sto-israil/",
+    "https://www.athletiko.gr/ston-aera-i-epistrofi-tis-euroleague-sto-israil-ta-dedomena-gia-panathinaiko-kai-olympiako-125866"
    ],
    "at": 1798873269746
   },
@@ -945,19 +945,6 @@
    "at": 1798883556087
   },
   {
-   "id": "1joilsx",
-   "kind": "new",
-   "t": "Συναγερμός στη Χάποελ - Μεταφέρθηκαν παίκτες και προπονητές εκτός Τελ Αβίβ",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320827/synagermos-sti-xapoel-metaferthikan-paiktes-kai-proponites-ektos-tel-aviv/"
-   ],
-   "at": 1798883556087
-  },
-  {
    "id": "1btqx67",
    "kind": "new",
    "t": "Τούρκος δημοσιογράφος για Μπόλντγουιν: «Πότε μπορεί να αποχωρήσει από τη Φενέρ»",
@@ -969,6 +956,64 @@
     "https://www.metrosport.gr/fenermpachtse-ti-ischyei-me-to-symvolaio-toy-mpolntgoyin-pote-mporei-na-apochorisei-1338936"
    ],
    "at": 1798883556087
+  },
+  {
+   "id": "1kzd89j",
+   "kind": "new",
+   "t": "ΟΦΗ: Εννέα χρόνια χωρίς τον Ευγένιο Γκέραρντ",
+   "slug": "",
+   "src": [
+    "Athletic.gr",
+    "Novasports",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.athletic.gr/ofi/1072113-ofi-ennea-chronia-choris-ton-eugenio-gkerarnt/",
+    "https://www.novasports.gr/category/san-simera/article/15316926/san-simera-2-ianouariou-2018-to-teleytaio-antio-ston-eygenio-gkerarnt/",
+    "https://basketnews.com/news-262272-euroleague-return-israel-games-in-jeopardy-iran-conflict.html"
+   ],
+   "at": 1798886327293
+  },
+  {
+   "id": "cpttze",
+   "kind": "new",
+   "t": "Ολυμπιακός: Ο πιο κρίσιμος μήνας της σεζόν!",
+   "slug": "",
+   "src": [
+    "Sportime",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://sportime.gr/podosfairo/olimpiakos-o-pio-krisimos-minas-tis-sezon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+    "https://www.athletiko.gr/enas-minas-misi-sezon-o-krisimos-ianoyarios-toy-olympiakoy-125867"
+   ],
+   "at": 1798886327293
+  },
+  {
+   "id": "12edjsg",
+   "kind": "new",
+   "t": "Χάποελ: Μετέφερε τους παίκτες της ομάδας σε ξενοδοχείο εκτός Τελ Αβίβ",
+   "slug": "",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/euroleague/2599630/hapoel-metefere-toys-paiktes-tis-omadas-se-xenodoheio-ektos-tel-abib"
+   ],
+   "at": 1798886327293
+  },
+  {
+   "id": "are5d9",
+   "kind": "new",
+   "t": "Παναθηναϊκός μεταγραφές: Ο Αλαφούζος έτοιμος να χώσει μια 20άρα…",
+   "slug": "",
+   "src": [
+    "Sportime"
+   ],
+   "urls": [
+    "https://sportime.gr/podosfairo/panathinaikos-metagrafes-o-alafouzos-etimos-na-chosi-mia-20ara?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+   ],
+   "at": 1798886327293
   }
  ]
 }

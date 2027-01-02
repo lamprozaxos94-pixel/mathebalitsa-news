@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798886327293,
+   "m": "write",
+   "w": 8,
+   "s": 4,
+   "e": 12
+  },
+  {
    "at": 1798884718731,
    "m": "write",
    "w": 0,
@@ -692,74 +699,126 @@
    "w": 7,
    "s": 2,
    "e": 12
-  },
-  {
-   "at": 1798578100569,
-   "m": "write",
-   "w": 4,
-   "s": 5,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798884718731,
+  "at": 1798886327293,
   "feeds": {
    "Metrosport": 50,
    "Athletiko": 50,
    "Sportime": 50,
    "Gazzetta": 48,
    "to10": 20,
-   "Sportal": 20,
-   "Sky Sports (en)": 9,
-   "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
-   "90min (en)": 90,
-   "BBC Sport (en)": 67,
    "Eurohoops": 20,
-   "inPAOK": 20,
-   "Enwsi": 20,
+   "Sky Sports (en)": 9,
+   "Sportal": 20,
+   "ESPN NBA (en)": 0,
+   "Athletic.gr": 20,
+   "RealGM (en)": 31,
+   "BBC Sport (en)": 67,
    "Novasports": 50,
+   "90min (en)": 90,
+   "Enwsi": 20,
    "Eurohoops (en)": 20,
+   "inPAOK": 20,
    "BasketNews (en)": 10,
-   "Ola Prasina 1908": 10,
-   "Kingsport": 20,
    "ΕΡΤ Sports": 35,
-   "Athletic.gr": 20
+   "Ola Prasina 1908": 10,
+   "Kingsport": 20
   },
-  "picked": 30,
-  "written": [],
-  "skipped": [
+  "picked": 33,
+  "written": [
    {
-    "t": "Χάποελ Τελ Αβίβ: Ο Γιανάι φέρεται να απείλησε με μήνυση την ποδοσφαιρική ομάδα",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "ΟΦΗ: Εννέα χρόνια χωρίς τον Ευγένιο Γκέραρντ",
+    "src": "Athletic.gr, Novasports, BasketNews"
    },
    {
-    "t": "Μπάγερν Μονάχου: Η ιστορία της τέταρτης θέσης",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ολυμπιακός: Ο πιο κρίσιμος μήνας της σεζόν!",
+    "src": "Sportime, Athletiko"
    },
    {
-    "t": "Βρήκε τον αντί-Σέκουλιτς η Μπαρτσελόνα: Συμφωνία με Γκαλμπιάτι μέχρι το 2029",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Χάποελ: Μετέφερε τους παίκτες της ομάδας σε ξενοδοχείο εκτός Τελ Αβίβ",
+    "src": "Gazzetta"
    },
    {
-    "t": "Ολυμπιακός: Το ρεκόρ του Βεζένκοφ και το 17-16 του 2026",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Παναθηναϊκός μεταγραφές: Ο Αλαφούζος έτοιμος να χώσει μια 20άρα…",
+    "src": "Sportime"
+   },
+   {
+    "slug": "makampi-chapoel-anastoli-drasis-israil-euroleague",
+    "t": "Μακάμπι και Χάποελ: Αναστολή δράσης στο Ισραήλ και τι ισχύει στην Ευρωλίγκα",
+    "src": "Eurohoops"
+   },
+   {
+    "slug": "fenerbaktse-symvolaio-wade-baldwin",
+    "t": "Φενέρμπαχτσε: Τα δεδομένα του συμβολαίου για τον Ουέιντ Μπόλντγουιν",
+    "src": "Sportal"
+   },
+   {
+    "slug": "tzerian-gkrant-aichmes-elliniki-diaitisia-2026",
+    "t": "Τζέριαν Γκραντ: Αιχμές και ειρωνεία για την ελληνική διαιτησία στο αντίο του 2026",
+    "src": "to10"
+   },
+   {
+    "slug": "synagermossti-hapol-tel-aviv-ektos-polis-paiktes",
+    "t": "Συναγερμός στη Χάποελ Τελ Αβίβ: Εκτός πόλης παίκτες και προπονητές",
+    "src": "Novasports"
    }
   ],
-  "errors": [],
+  "skipped": [
+   {
+    "t": "Ντουμπάι BC: Πιθανή επιστροφή στη Βοσνία λόγω της εμπόλεμης κατάστασης στη Μέση Ανατολή",
+    "why": "δέθηκε με το θέμα «EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή» (+2 πηγές)"
+   },
+   {
+    "t": "Τα δεδομένα για το συμβόλαιο του Μπόλντγουιν – Δεν μπορεί να αποχωρήσει το καλοκαίρι από τη Φενέρμπαχτσε",
+    "why": "ο επιμελητής διόρθωσε: Εντοπίστηκε σχεδόν αυτούσια αντιγραφή προτάσεων από την πηγή στη 2η παράγραφο («υπέγραψε πέρυσι νέο συμβόλαιο διάρκειας 2+1 ετών...»). Απαιτείται ανασύνταξη του κειμένου με πρωτότυπη διατύπωση."
+   },
+   {
+    "t": "Ο Γκραντ αποχαιρέτησε το 2026 με αιχμές για την ελληνική διαιτησία",
+    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιέχει άσχετες πληροφορίες για την Παρί Μπάσκετ και την Ευρωλίγκα που δεν σχετίζονται με τις πηγές, καθώς και ανακριβή προσθήκη περί αποφάσεων στη διοργάνωση."
+   },
+   {
+    "t": "Συναγερμός στη Χάποελ - Μεταφέρθηκαν παίκτες και προπονητές εκτός Τελ Αβίβ",
+    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιέχει αυτούσιες φράσεις από την πηγή (copy-paste) και προσθέτει πληροφορίες/συμπεράσματα από τα ΔΕΔΟΜΕΝΑ ΜΑΣ (Ευρωλίγκα) που δεν αναφέρονται καθόλου στην πηγή της είδησης."
+   }
+  ],
+  "errors": [
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-3.5-flash: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
+  ],
   "foreignJoined": 4,
-  "notSerious": 64,
+  "notSerious": 68,
   "foreignOnly": {
    "candidates": 2,
    "kept": 0
+  },
+  "wby": {
+   "gemini-flash-latest": 3,
+   "gemini-3.5-flash": 2,
+   "gemini-flash-lite-latest": 3
   },
   "mode": "write",
   "queue": 71
  },
  "lastReview": {
-  "at": 1798883556087,
+  "at": 1798886327293,
   "pub": 4,
-  "upd": 1,
-  "q": 75
+  "upd": 0,
+  "q": 71
  }
 }
