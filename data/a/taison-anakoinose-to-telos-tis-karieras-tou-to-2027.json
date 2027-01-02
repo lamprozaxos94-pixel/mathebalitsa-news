@@ -1,12 +1,5 @@
 {
  "slug": "taison-anakoinose-to-telos-tis-karieras-tou-to-2027",
- "img": {
-  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/View_of_Toumba_from_Gate-4.JPG/1280px-View_of_Toumba_from_Gate-4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "by": "Gparalikidis",
-  "lic": "CC0",
-  "src": "https://commons.wikimedia.org/wiki/File:View_of_Toumba_from_Gate-4.JPG",
-  "what": "Γήπεδο Τούμπας"
- },
  "sp": "fb",
  "tag": "gen",
  "t": "Τάισον: «Το 2027 θα είναι η τελευταία μου χρονιά ως ποδοσφαιριστής»",
@@ -87,5 +80,12 @@
  "d": 1798738976000,
  "up": 1798743898611,
  "pr": 4,
- "checked": 1798743898611
+ "checked": 1798743898611,
+ "img": {
+  "u": "https://upload.wikimedia.org/wikipedia/commons/4/42/Paok_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "by": "Sascha H.",
+  "lic": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Paok_stadium.jpg",
+  "what": "Γήπεδο Τούμπας"
+ }
 }

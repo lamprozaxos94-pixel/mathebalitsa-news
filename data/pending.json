@@ -1,5 +1,5 @@
 {
- "at": 1798878067683,
+ "at": 1798879212453,
  "apprOk": true,
  "items": [
   {
@@ -582,10 +582,12 @@
    "t": "Αργεί η επιστροφή του Φαν Ντάικ",
    "slug": "",
    "src": [
-    "Novasports"
+    "Novasports",
+    "Metrosport"
    ],
    "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319844/argei-i-epistrofi-tou-fan-ntaik/"
+    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319844/argei-i-epistrofi-tou-fan-ntaik/",
+    "https://www.metrosport.gr/euroleague-argei-i-epistrofi-ton-agonon-sto-israil-ti-ischyei-gia-panathinaiko-kai-olympiako-1338930"
    ],
    "at": 1798821582846
   },
@@ -749,9 +751,7 @@
    "src": [
     "Athletic.gr",
     "ΕΡΤ Sports",
-    "Sportal",
-    "Enwsi",
-    "Athletiko"
+    "Sportal"
    ],
    "urls": [
     "https://www.athletic.gr/europe-football/1072055-liberpoul-paramenei-ektos-o-fan-ntaik-agnosto-pote-tha-epistrepsei/",
@@ -1055,13 +1055,11 @@
    "slug": "",
    "src": [
     "Gazzetta",
-    "Athletiko",
-    "RealGM"
+    "Athletiko"
    ],
    "urls": [
     "https://www.gazzetta.gr/basketball/nba/2599609/nba-o-gm-ton-goyoriors-sholiase-arnitika-ti-symperifora-toy-porzingkis-ti",
-    "https://www.athletiko.gr/apantise-stin-epithesi-toy-gm-ton-goyoriors-o-porzingkis-eprepe-na-valo-tin-ygeia-moy-pano-ap-ola-125870",
-    "https://basketball.realgm.com/wiretap/289184/Jimmy-Butler-Return-Expected-In-Next-Few-Weeks-Warriors-Plan-To-Keep-Him-Past-Deadline"
+    "https://www.athletiko.gr/apantise-stin-epithesi-toy-gm-ton-goyoriors-o-porzingkis-eprepe-na-valo-tin-ygeia-moy-pano-ap-ola-125870"
    ],
    "at": 1798878067683
   },
@@ -1072,13 +1070,11 @@
    "slug": "",
    "src": [
     "Eurohoops",
-    "Gazzetta",
-    "RealGM"
+    "Gazzetta"
    ],
    "urls": [
     "https://www.eurohoops.net/el/nba-news-el/2058298/maveriks-stin-3i-thesi-me-ispaniki-ipografi-ke-choris-kanena-vasiko-to-megalo-diplo-kata-ton-rokets/",
-    "https://www.gazzetta.gr/basketball/nba/live-chioyston-rokets-ntalas-maveriks-perigrafi-02-01-2027",
-    "https://basketball.realgm.com/wiretap/289185/Cooper-Flagg-Sits-Mavs-Win-Over-Rockets-With-Arm-Contusion"
+    "https://www.gazzetta.gr/basketball/nba/live-chioyston-rokets-ntalas-maveriks-perigrafi-02-01-2027"
    ],
    "at": 1798878067683
   },
@@ -1108,9 +1104,61 @@
     "Sportime"
    ],
    "urls": [
-    "https://sportime.gr/podosfairo/panathinaikos-metagrafes-chrisoni-ton-bempa-alla-iparchi-ena-megalo-alla?utm_source=rss&utm_medium=feed&utm_campaign=feed_all"
+    "https://sportime.gr/podosfairo/panathinaikos-metagrafes-chrisoni-ton-bempa-alla-iparchi-ena-megalo-alla"
    ],
    "at": 1798878067683
+  },
+  {
+   "id": "107jq4w",
+   "kind": "new",
+   "t": "Άρης: Αναμένει επιστροφές για τα ντέρμπι ο Γρηγορίου",
+   "slug": "",
+   "src": [
+    "to10"
+   ],
+   "urls": [
+    "https://www.to10.gr/podosfero/superleague/4532920/aris-anameni-epistrofes-gia-ta-nterbi-o-grigoriou/"
+   ],
+   "at": 1798879212453
+  },
+  {
+   "id": "957j5m",
+   "kind": "new",
+   "t": "Μακάμπι & Χάποελ: Αναστέλλονται όλες οι αθλητικές εκδηλώσεις μετά τη νέα επίθεση σε Ιράν",
+   "slug": "",
+   "src": [
+    "Eurohoops"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/el/euroleague-el-2/2058308/makampi-chapoel-anastellonte-oles-i-athlitikes-ekdilosis-meta-ti-nea-epithesi-se-iran/"
+   ],
+   "at": 1798879212453
+  },
+  {
+   "id": "1umr5rf",
+   "kind": "new",
+   "t": "Τα δεδομένα για το συμβόλαιο του Μπόλντγουιν – Δεν μπορεί να αποχωρήσει το καλοκαίρι από τη Φενέρμπαχτσε",
+   "slug": "",
+   "src": [
+    "Sportal"
+   ],
+   "urls": [
+    "https://www.sportal.gr/basket/article/ta-dedomena-gia-to-symvolaio-tou-bolntgouin-den-borei-na-apochorisei-to-kalokairi-apo-ti-fenerbachtse"
+   ],
+   "at": 1798879212453
+  },
+  {
+   "id": "14afxi0",
+   "kind": "new",
+   "t": "Ο Γκραντ αποχαιρέτησε το 2026 με αιχμές για την ελληνική διαιτησία",
+   "slug": "",
+   "src": [
+    "to10"
+   ],
+   "urls": [
+    "https://www.to10.gr/basket/basket-league/4532929/o-gkrant-apocheretise-to-2026-me-echmes-gia-tin-elliniki-dietisia/"
+   ],
+   "at": 1798879212453
   }
  ]
 }
