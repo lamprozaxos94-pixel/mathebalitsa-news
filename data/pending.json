@@ -1,78 +1,7 @@
 {
- "at": 1798901222865,
+ "at": 1798902120668,
  "apprOk": true,
  "items": [
-  {
-   "id": "1ku6zqm",
-   "kind": "new",
-   "t": "Άρης: Στις προπονήσεις ο Χαραλαμπόπουλος μετά από 2.5 μήνες, διαθέσιμος για τον Ηρακλή",
-   "slug": "",
-   "src": [
-    "Eurohoops",
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.eurohoops.net/el/heba-el/2058191/aris-stis-proponisis-o-charalampopoulos-meta-apo-2-5-mines-diathesimos-gia-ton-irakli/",
-    "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15319758/aris-epestrepse-o-xaralampopoulos-atomiko-gia-treis-enopsei-irakli/"
-   ],
-   "at": 1798815445539
-  },
-  {
-   "id": "1kmr17h",
-   "kind": "new",
-   "t": "Του Γενάρη τα δώρα: από τον «κόμη» Εστερχάζι στον Βάργκα και ο στόπερ στη γωνία",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899054/aek/aek-podosfairo/tou-genari-ta-dora-apo-ton-komi-esterchazi-ston-vargka-kai-o-stoper-sti-gonia.html",
-    "https://www.gazzetta.gr/football/2599500/toy-genari-ta-dora-apo-ton-komi-esterhazi-ston-bargka-kai-o-stoper-sti-gonia"
-   ],
-   "at": 1798815445539
-  },
-  {
-   "id": "18l5e9c",
-   "kind": "new",
-   "t": "Ολυμπιακός: Τα νέα από το ιατρικό δελτίο και η επιστροφή του Πουέρτα στο Ρέντη",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319864/olympiakos-ta-nea-apo-to-iatriko-deltio-kai-i-epistrofi-tou-pouerta-sto-renti/"
-   ],
-   "at": 1798815445539
-  },
-  {
-   "id": "nk4hz6",
-   "kind": "new",
-   "t": "Η ΑΕΚ των δύο προσώπων: Το «κάστρο» της Φιλαδέλφειας και το… πρόβλημα στα εκτός έδρας (ΦΩΤΟ)",
-   "slug": "",
-   "src": [
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1898822/aek/aek-podosfairo/i-aek-ton-dyo-prosopon-to-kastro-tis-filadelfeias-kai-to-provlima-sta-ektos-edras-foto.html"
-   ],
-   "at": 1798815675270
-  },
-  {
-   "id": "2283hu",
-   "kind": "new",
-   "t": "Το μήνυμα του Βαγγέλη Μαρινάκη για το 2027: «Έχουμε ακόμη πολλά να πετύχουμε με τη Νότιγχαμ Φόρεστ»",
-   "slug": "",
-   "src": [
-    "Enwsi",
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1899049/podosfairo/to-minyma-tou-vangeli-marinaki-gia-to-2027-echoume-akomi-polla-na-petychoume-me-ti-notigcham-forest.html",
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319800/notigxam-forest-to-minyma-marinaki-gia-to-2027/"
-   ],
-   "at": 1798815675270
-  },
   {
    "id": "z7chc5",
    "kind": "new",
@@ -641,13 +570,14 @@
    "t": "Με Λίβερπουλ - Κόβεντρι, Άρσεναλ - Ίπσουιτς και Νότιγχαμ Φόρεστ - Φούλαμ οι μεταδόσεις της ημέρας",
    "slug": "",
    "src": [
-    "Novasports",
-    "Athletiko"
+    "Athletiko",
+    "to10",
+    "Sky Sports"
    ],
    "urls": [
-    "https://www.novasports.gr/category/psyxagwgia/article/15320225/me-liverpoul-koventri-arsenal-ipsouits-kai-notigxam-forest-foulam-oi-metadoseis-tis-imeras/",
-    "https://www.athletiko.gr/arsenal-ipsoyits-live-02-01-27-125841",
-    "https://www.athletiko.gr/notighcham-forest-foulam-live-02-01-27-125833"
+    "https://www.athletiko.gr/notighcham-forest-foulam-live-02-01-27-125833",
+    "https://www.to10.gr/matchcenter/5795601/",
+    "https://www.athletiko.gr/liverpoyl-koventri-live-02-01-27-125828"
    ],
    "at": 1798879598885
   },
@@ -870,6 +800,75 @@
     "https://www.sportal.gr/basket/article/se-prostatevmenous-chorous-oi-paiktes-tis-makabi-i-enimerosi-tis-omadas"
    ],
    "at": 1798900777648
+  },
+  {
+   "id": "1k06hs7",
+   "kind": "new",
+   "t": "«Ντόρτι» της Μπράιτον στη Γιουνάιτεντ!",
+   "slug": "",
+   "src": [
+    "inPAOK",
+    "Metrosport",
+    "ΕΡΤ Sports",
+    "Gazzetta",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://inpaok.com/928654/ntorti-tis-braiton-sti-giounaitent/",
+    "https://www.metrosport.gr/i-mpraiton-prosgeiose-ti-mantsester-gioynaitent-me-tessara-1338971",
+    "https://www.ertsports.gr/podosfairo/premier-league/i-mpraiton-patise-gkazi-sto-deytero-imixrono-kai-patise-tin-giounaitent/"
+   ],
+   "at": 1798902120668
+  },
+  {
+   "id": "hgv9pr",
+   "kind": "new",
+   "t": "Σάκοτα: «Να παίξουμε σαν πολεμιστές» – Προανήγγειλε αλλαγές στο ρόστερ της ΑΕΚ",
+   "slug": "",
+   "src": [
+    "Athletiko",
+    "Enwsi"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/sakota-na-paixoyme-san-polemistes-proaniggeile-allages-sto-roster-tis-aek-125907",
+    "https://www.enwsi.gr/1899214/aek/aek-basket/sakota-na-paixoume-san-polemistes-proaningeile-allages-apo-tin-epomeni-evdomada.html"
+   ],
+   "at": 1798902120668
+  },
+  {
+   "id": "snec78",
+   "kind": "rej",
+   "t": "Live οι «μάχες» της Premier League | Premier League",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Athletiko",
+    "Sky Sports",
+    "to10"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/football/premier-league/live-oi-mahes-tis-premier-league-02-01-2027",
+    "https://www.athletiko.gr/mprentfornt-kristal-palas-live-02-01-27-125827",
+    "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626"
+   ],
+   "at": 1798902120668
+  },
+  {
+   "id": "w0y6k9",
+   "kind": "new",
+   "t": "Η Φιορεντίνα θέλει τον Τσιμίκα",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Sportal",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899211/podosfairo/i-fioredina-thelei-ton-tsimika.html",
+    "https://www.sportal.gr/podosfairo/article/sto-proskinio-i-fiorentina-gia-ton-tsimika-ti-ischyei-me-ti-liverpoul-pic",
+    "https://www.athletiko.gr/thelei-tsimika-i-fiorentina-i-stasi-tis-liverpoyl-kai-oi-enallaktikes-125904"
+   ],
+   "at": 1798902120668
   }
  ]
 }
