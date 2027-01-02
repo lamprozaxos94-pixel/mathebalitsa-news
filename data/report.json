@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798869671803,
+   "m": "write",
+   "w": 4,
+   "s": 8,
+   "e": 0
+  },
+  {
    "at": 1798839726492,
    "m": "write",
    "w": 5,
@@ -692,120 +699,99 @@
    "w": 4,
    "s": 0,
    "e": 5
-  },
-  {
-   "at": 1798557222514,
-   "m": "write",
-   "w": 4,
-   "s": 3,
-   "e": 3
   }
  ],
  "last": {
-  "at": 1798839726492,
+  "at": 1798869671803,
   "feeds": {
-   "Gazzetta": 49,
+   "Gazzetta": 48,
    "Metrosport": 50,
    "Sportal": 20,
-   "to10": 20,
    "Athletiko": 50,
    "Sportime": 50,
+   "to10": 20,
    "Novasports": 50,
-   "Eurohoops (en)": 20,
    "Athletic.gr": 20,
+   "Eurohoops (en)": 20,
    "BasketNews (en)": 10,
-   "Sky Sports (en)": 7,
+   "Sky Sports (en)": 9,
    "RealGM (en)": 31,
    "ESPN NBA (en)": 0,
-   "Eurohoops": 20,
    "90min (en)": 90,
    "Enwsi": 20,
-   "BBC Sport (en)": 69,
-   "inPAOK": 20,
+   "BBC Sport (en)": 67,
+   "Eurohoops": 20,
+   "ΕΡΤ Sports": 35,
    "Ola Prasina 1908": 10,
-   "Kingsport": 20,
-   "ΕΡΤ Sports": 35
+   "inPAOK": 20,
+   "Kingsport": 20
   },
-  "picked": 4,
+  "picked": 8,
   "written": [
    {
-    "slug": "paok-thelei-daneiko-ton-roui-silva",
-    "t": "Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα, τι ζητά η Σπόρτινγκ",
-    "src": "Athletiko, Gazzetta, Novasports, Enwsi, to10"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Ο Τσούμπα Άκπομ χρειάστηκε 4.855 μέρες για να παίξει βασικός στην Premier League",
+    "src": "ΕΡΤ Sports, BBC Sport"
    },
    {
-    "slug": "kaodiritsi-akompountu-exiogkou-sti-mpalntalona-zalgiris",
-    "t": "Στην Μπανταλόνα δανεικός από τη Ζάλγκιρις ο Καοντιρίτσι Ακομπούντου-Εχιόγκου",
-    "src": "Sportal, Gazzetta, ΕΡΤ Sports"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Διέψευσε ο μάνατζερ του Λουκάκου τα περί συμφωνίας με τη Θέλτα",
+    "src": "ΕΡΤ Sports"
    },
    {
-    "slug": "premier-league-neos-nomos-ergasiaka-dikaiomata-2027",
-    "t": "Premier League: Πώς ο νέος νόμος για τα εργασιακά δικαιώματα επηρεάζει τις ομάδες",
-    "src": "Enwsi, Athletiko"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "Warriors GM criticizes Kristaps Porzingis: “He left us high and dry”",
+    "src": "Eurohoops, BasketNews, RealGM"
    },
    {
-    "slug": "sti-napoli-o-antre-louiz-to-kostos-tis-metagrafis",
-    "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής (ενημέρωση)",
-    "src": "ΕΡΤ Sports, Athletic.gr, Gazzetta, Sportime"
-   },
-   {
-    "slug": "monomaxia-giounaitent-kai-pari-gia-17chrono-stoper",
-    "t": "Μονομαχία Μάντσεστερ Γιουνάιτεντ και Παρί Σεν Ζερμέν για 17χρονο στόπερ",
-    "src": "Novasports"
+    "slug": "(στην ουρά για έλεγχο)",
+    "t": "NBA: Άνετες νίκες για Σπερς και Ράπτορς, πέρασαν από τη Γιούτα οι Σέλτικς",
+    "src": "to10, BasketNews"
    }
   ],
   "skipped": [
    {
-    "t": "«Ο ΠΑΟΚ θέλει δανεικό τον Ρουί Σίλβα»",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο περιλάμβανε στατιστικά της Super League που δεν σχετίζονται με το κύριο θέμα της μεταγραφής του Ρουί Σίλβα."
+    "t": "Μπάγερν Μονάχου: Στο στόχαστρο ο 18χρονος Ρίο Ενγκουόμα της Λίβερπουλ!",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Από τη Ζάλγκιρις στην Μπανταλόνα ο Καοντιρίτσι",
-    "why": "ο επιμελητής διόρθωσε: To athro eixe kapoia mikra sfalmata stin ilikia tou paikti opou stis piges anaferetai o enas ws 26 kai o allos ws 27, alla kai ston syndyasmo ton statistikon ton pigon. Episis stin teleutaia paragrafo ypirxe mia lanthasmeni parathesi ton dedomenon mas san kanoniko keimeno tou arthrou."
+    "t": "Ο Πενράις αποχαιρέτησε το 2026 με πολύ ΑΕΚ – Θυμήθηκε το οφσάιντ του Πιρόλα στο Καραϊσκάκης (ΦΩΤΟ)",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Πώς ο νέος Νόμος για τα Εργασιακά Δικαιώματα επηρεάζει την Premier League",
-    "why": "ο επιμελητής διόρθωσε: Αντιγραμμένες φράσεις από τις πηγές (π.χ. «πριν δείξουν την πόρτα της εξόδου στους προπονητές τους» αντί για «πριν πάρουν την απόφαση να...» ή απόδοση με δικά μας λόγια). · Επανάληψη της ημερομηνίας (1η Ιανουαρίου 2027) στην ίδια πρόταση."
+    "t": "Ποια μεταγραφή; Αυτό είναι το μόνο που απασχολεί τον Ζαφείρη",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Στη Νάπολι ο Αντρέ Λουίζ: Το κόστος και τα στοιχεία της μεταγραφής",
-    "why": "ο επιμελητής διόρθωσε: Το άρθρο ανακατεύει άσχετα θέματα (ενδιαφέρον Ολυμπιακού και Νότιγχαμ Φόρεστ) ενώ κύριο θέμα είναι η μεταγραφή στη Νάπολι. · Αφύσικη σύνδεση πρότασης: 'όπως εντάσσεται στις μεταγραφές Serie A'."
+    "t": "BCL: Με νικητήριο Λαρεντζάκη κι εντυπωσιακούς Μπράουν & Πέιν το Top-10 της Regular Season",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Σακραμέντο Κινγκς - Μπρούκλιν Νετς Live 01-01-2027 | NBA",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "O «πύρινος λόγος» του Μάριου Ηλιόπουλου στην φιέστα του πρωταθλήματος στο αποχαιρετιστήριο VIDEO της ΑΕΚ για το 2026!",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Νάγκετς, η επιστροφή: Νίκη-δήλωση στην Μινεσότα με… γήινο Γιόκιτς",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+   },
+   {
+    "t": "Τόλιου: «Στόχος η διπλή πρόκριση στο ομαδικό σε Ευρωπαϊκό πρωτάθλημα και Ευρωπαϊκούς Αγώνες»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    }
   ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 2,
-  "notSerious": 115,
+  "errors": [],
+  "foreignJoined": 3,
+  "notSerious": 14,
   "foreignOnly": {
-   "candidates": 5,
-   "kept": 0
-  },
-  "wby": {
-   "gemini-flash-lite-latest": 9,
-   "gemini-3.5-flash": 1
+   "candidates": 2,
+   "kept": 1
   },
   "mode": "write",
-  "queue": 75
+  "queue": 70
  },
  "lastReview": {
   "at": 1798839726492,

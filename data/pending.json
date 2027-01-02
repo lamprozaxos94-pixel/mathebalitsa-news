@@ -1,131 +1,7 @@
 {
- "at": 1798839726492,
+ "at": 1798869671803,
  "apprOk": true,
  "items": [
-  {
-   "id": "1d8dr9e",
-   "kind": "upd",
-   "t": "Υπέγραψε για 2,5 χρόνια στον ΠΑΟΚ ο Ομέρ Γιουρτσέβεν",
-   "slug": "omer-giourtseven-kleinei-ston-paok",
-   "src": [
-    "Athletiko",
-    "ΕΡΤ Sports",
-    "Metrosport",
-    "Novasports",
-    "inPAOK",
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/to-depth-chart-toy-paok-meta-tin-apoktisi-toy-omer-gioyrtseven-125197",
-    "https://www.ertsports.gr/mpasket/ston-paok-o-omer-giourtseven/",
-    "https://www.metrosport.gr/episimo-paiktis-toy-paok-o-omer-gioyrtseven-pote-anamenetai-sti-thessaloniki-1338804"
-   ],
-   "at": 1798718476032
-  },
-  {
-   "id": "1qpzpbb",
-   "kind": "new",
-   "t": "Μπάγερν Μονάχου: Στο στόχαστρο ο 18χρονος Ρίο Ενγκουόμα της Λίβερπουλ!",
-   "slug": "",
-   "src": [
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/mpagern-monachoy-sto-stochastro-o-18chronos-rio-engkoyoma-tis-liverpoyl-1338835"
-   ],
-   "at": 1798757315371
-  },
-  {
-   "id": "seu40w",
-   "kind": "new",
-   "t": "Ο Πενράις αποχαιρέτησε το 2026 με πολύ ΑΕΚ – Θυμήθηκε το οφσάιντ του Πιρόλα στο Καραϊσκάκης (ΦΩΤΟ)",
-   "slug": "",
-   "src": [
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1898965/aek/aek-podosfairo/o-penrais-apochairetise-to-2026-me-poly-aek-thymithike-to-ofsaid-tou-pirola-sto-karaiskakis-foto.html"
-   ],
-   "at": 1798757315371
-  },
-  {
-   "id": "15lkkdf",
-   "kind": "new",
-   "t": "Ποια μεταγραφή; Αυτό είναι το μόνο που απασχολεί τον Ζαφείρη",
-   "slug": "",
-   "src": [
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.metrosport.gr/poia-metagrafi-ayto-einai-to-mono-poy-apascholei-ton-zafeiri-1338831"
-   ],
-   "at": 1798757315371
-  },
-  {
-   "id": "1uz8jv4",
-   "kind": "new",
-   "t": "BCL: Με νικητήριο Λαρεντζάκη κι εντυπωσιακούς Μπράουν & Πέιν το Top-10 της Regular Season",
-   "slug": "",
-   "src": [
-    "Eurohoops"
-   ],
-   "urls": [
-    "https://www.eurohoops.net/el/fiba-champions-league-el/2058061/bcl-me-nikitirio-larentzaki-ke-entiposiakous-braoun-pein-to-top-10-tis-regular-season/"
-   ],
-   "at": 1798757315371
-  },
-  {
-   "id": "u3cpon",
-   "kind": "new",
-   "t": "Σακραμέντο Κινγκς - Μπρούκλιν Νετς Live 01-01-2027 | NBA",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/nba/live-sakramento-kingks-mproyklin-nets-perigrafi-01-01-2027"
-   ],
-   "at": 1798763067576
-  },
-  {
-   "id": "5s9vh2",
-   "kind": "new",
-   "t": "O «πύρινος λόγος» του Μάριου Ηλιόπουλου στην φιέστα του πρωταθλήματος στο αποχαιρετιστήριο VIDEO της ΑΕΚ για το 2026!",
-   "slug": "",
-   "src": [
-    "Enwsi"
-   ],
-   "urls": [
-    "https://www.enwsi.gr/1898935/aek/aek-podosfairo/o-pyrinos-logos-tou-mariou-iliopoulou-stin-fiesta-tou-protathlimatos-sto-apochairetistirio-video-tis-aek-gia-to-2026.html"
-   ],
-   "at": 1798763067576
-  },
-  {
-   "id": "1hu4f26",
-   "kind": "new",
-   "t": "Νάγκετς, η επιστροφή: Νίκη-δήλωση στην Μινεσότα με… γήινο Γιόκιτς",
-   "slug": "",
-   "src": [
-    "Eurohoops"
-   ],
-   "urls": [
-    "https://www.eurohoops.net/el/nba-news-el/2058081/nagkets-i-epistrofi-niki-dilosi-stin-minesota-me-giino-giokits/"
-   ],
-   "at": 1798763067576
-  },
-  {
-   "id": "1bmpi16",
-   "kind": "new",
-   "t": "Τόλιου: «Στόχος η διπλή πρόκριση στο ομαδικό σε Ευρωπαϊκό πρωτάθλημα και Ευρωπαϊκούς Αγώνες»",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/alla-spor/event/europi-alla-spor/article/15318974/toliou-stoxos-i-dipli-prokrisi-sto-omadiko-se-eyropaiko-protathlima-kai-eyropaikous-agones/"
-   ],
-   "at": 1798783270958
-  },
   {
    "id": "196e9ff",
    "kind": "new",
@@ -1082,6 +958,66 @@
     "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320078/sto-stoxastro-tis-giouventous-o-ait-nouri/"
    ],
    "at": 1798837417430
+  },
+  {
+   "id": "1t7tffs",
+   "kind": "new",
+   "t": "Ο Τσούμπα Άκπομ χρειάστηκε 4.855 μέρες για να παίξει βασικός στην Premier League",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports",
+    "BBC Sport"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/podosfairo/diethni-podosfairo/o-tsoumpa-akpom-xreiastike-4-855-meres-gia-na-paiksei-vasikos-stin-premier-league/",
+    "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+   ],
+   "at": 1798869671803
+  },
+  {
+   "id": "1t8w97v",
+   "kind": "new",
+   "t": "Διέψευσε ο μάνατζερ του Λουκάκου τα περί συμφωνίας με τη Θέλτα",
+   "slug": "",
+   "src": [
+    "ΕΡΤ Sports"
+   ],
+   "urls": [
+    "https://www.ertsports.gr/podosfairo/la-liga/diepseyse-o-manatzer-tou-loukakou-ta-peri-symfonias-me-ti-thelta/"
+   ],
+   "at": 1798869671803
+  },
+  {
+   "id": "1bwrffv",
+   "kind": "new",
+   "t": "Warriors GM criticizes Kristaps Porzingis: “He left us high and dry”",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "BasketNews",
+    "RealGM"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/en/nba-news/2058267/warriors-gm-criticizes-kristaps-porzingis-he-left-us-high-and-dry/",
+    "https://basketnews.com/news-262262-kristaps-porzingis-responds-warriors-gm-mike-dunleavy-accusations.html",
+    "https://basketball.realgm.com/wiretap/289181/Mike-Dunleavy-Criticizes-Kristaps-Porzingis-For-Not-Honoring-$20M-Contract"
+   ],
+   "at": 1798869671803
+  },
+  {
+   "id": "1se3jnl",
+   "kind": "new",
+   "t": "NBA: Άνετες νίκες για Σπερς και Ράπτορς, πέρασαν από τη Γιούτα οι Σέλτικς",
+   "slug": "",
+   "src": [
+    "to10",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.to10.gr/basket/nba/4532812/nba-anetes-nikes-gia-spers-ke-raptors-perasan-apo-ti-giouta-i-seltiks/",
+    "https://basketnews.com/news-262263-paul-george-injury-update-celtics-jazz-elbow-funny-bone.html"
+   ],
+   "at": 1798869671803
   }
  ]
 }
