@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798904731415,
+   "m": "write",
+   "w": 0,
+   "s": 0,
+   "e": 0
+  },
+  {
    "at": 1798904521553,
    "m": "write",
    "w": 4,
@@ -692,117 +699,42 @@
    "w": 6,
    "s": 3,
    "e": 6
-  },
-  {
-   "at": 1798638401536,
-   "m": "write",
-   "w": 4,
-   "s": 3,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798904521553,
+  "at": 1798904731415,
   "feeds": {
-   "Gazzetta": 49,
-   "Sportal": 20,
-   "Metrosport": 50,
    "Sportime": 50,
-   "Athletiko": 50,
-   "to10": 20,
-   "Novasports": 50,
+   "Metrosport": 50,
+   "ESPN NBA (en)": 10,
    "Eurohoops": 20,
-   "Athletic.gr": 20,
-   "Sky Sports (en)": 14,
+   "BasketNews": "ERR HTTP 403",
+   "Athletiko": 50,
    "Eurohoops (en)": 20,
-   "ESPN NBA (en)": 0,
-   "RealGM (en)": 31,
-   "Enwsi": 20,
-   "BBC Sport (en)": 65,
+   "Sky Sports (en)": 14,
    "90min (en)": 90,
-   "BasketNews (en)": 10,
-   "ΕΡΤ Sports": 35,
-   "Ola Prasina 1908": 10,
+   "RealGM (en)": 31,
+   "Athletic.gr": 20,
+   "to10": 20,
+   "Gazzetta": 49,
+   "BBC Sport (en)": 65,
+   "Kingsport": "ERR HTTP 415",
+   "Enwsi": 0,
+   "Sportal": 20,
    "inPAOK": 20,
-   "Kingsport": 20
+   "Novasports": 50,
+   "Ola Prasina 1908": 10,
+   "ΕΡΤ Sports": 35
   },
-  "picked": 36,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "«Αυτά συμφώνησαν ΠΑΟΚ και Σάμσουνσπορ για τον Εντιαγέ»",
-    "src": "to10, Novasports, Metrosport"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Φενέρμπαχτσε – Γαλατάσαραϊ 93 – 80: Με απίθανο Χόρτον-Τάκερ!",
-    "src": "Novasports, Sportal"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Χωρίς Χαραλαμπόπουλο ο Άρης απέναντι στον Ηρακλή",
-    "src": "Metrosport, Sportal"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Μάτος: “Θα πιστεύουμε μέχρι το τέλος!” (pic)",
-    "src": "Novasports, Metrosport"
-   }
-  ],
-  "skipped": [
-   {
-    "t": "Η πρώτη εμφάνιση του Ράφα Μπενίτεθ ως προπονητής της Ίπσουιτς – Βλέπει το ματς με την Άρσεναλ (pic)",
-    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+4 πηγές)"
-   },
-   {
-    "t": "«Ο Κουέστα είναι στο στόχαστρο της Καλαμάτας»",
-    "why": "δέθηκε με το θέμα «Στο στόχαστρο της Καλαμάτας ο Χουλιάν Κουέστα» (+1 πηγές)"
-   },
-   {
-    "t": "Αλλαγή ώρας στο ΠΑΟΚ-Φοίνικας Σύρου",
-    "why": "δέθηκε με το θέμα «ΠΑΟΚ - Φοίνικας Σύρου Live 02-01-27» (+1 πηγές)"
-   },
-   {
-    "t": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
-    "why": "ο επιμελητής διόρθωσε: Υπάρχει ανάμικτη γραφή στο όνομα του Κάιρι Ίρβινγκ (Κايρι Ίρβινγκ), ορθογραφικό λάθος. · Η φράση '11 επιθετικά ῥιμπάουντ' περιέχει πολυτονικό χαρακτήρα (ῥ) που δεν χρησιμοποιείται στα νέα ελληνικά."
-   },
-   {
-    "t": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
-    "why": "πάνω από 6 σύνδεσμοι"
-   },
-   {
-    "t": "Μακάμπι Τελ Αβίβ: «Όλοι οι παίκτες και το σταφ βρίσκονται στα σπίτια τους σε προστατευμένους χώρους»",
-    "why": "ευαίσθητο/εκτός θέματος"
-   }
-  ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "github openai/gpt-4.1: 200 {}",
-   "github openai/gpt-4o: 200 {}",
-   "github openai/gpt-4.1-mini: 200 {}",
-   "επιμελητής: δεν απάντησε — ξανά στον επόμενο έλεγχο"
-  ],
-  "foreignJoined": 2,
-  "notSerious": 109,
+  "picked": 31,
+  "written": [],
+  "skipped": [],
+  "errors": [],
+  "foreignJoined": 3,
+  "notSerious": 103,
   "foreignOnly": {
-   "candidates": 1,
-   "kept": 0
-  },
-  "wby": {
-   "gemini-flash-lite-latest": 4
+   "candidates": 4,
+   "kept": 3
   },
   "mode": "write",
   "queue": 66

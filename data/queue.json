@@ -2574,9 +2574,7 @@
     "Ο Ράφα Μπενίτεθ ανέλαβε την Ίπσουιτς και επιστρέφει στην Premier League (pic)",
     "Επιστροφή στην Premier League για τον Μπενίτεθ – Ανακοινώθηκε από την Ίπσουιτς",
     "Η πρώτη εμφάνιση του Ράφα Μπενίτεθ ως προπονητής της Ίπσουιτς – Βλέπει το ματς με την Άρσεναλ (pic)",
-    "Στο «Emirates» ο Ράφα Μπενίτεθ για να δει τη νέα του ομάδα κόντρα στην Αρσεναλ του Τζόλη",
-    "'It's a real shock' - Merse 'flabbergasted' by Benitez's Ipswich appointment",
-    "Pochettino sees 'a lot of positives' despite Brighton defeat"
+    "Στο «Emirates» ο Ράφα Μπενίτεθ για να δει τη νέα του ομάδα κόντρα στην Αρσεναλ του Τζόλη"
    ],
    "_s": [
     {
@@ -2632,24 +2630,6 @@
      "url": "https://www.athletiko.gr/sto-emireits-o-rafa-mpeniteth-gia-na-dei-arsenal-tzoli-kai-ti-nea-toy-omada-photo-125919",
      "d": 1798902720000,
      "text": "Ο Ράφα Μπενίτεθ δεν έχασε καθόλου χρόνο και έπιασε αμέσως δουλειά μετά την επιστροφή του στους πάγκους. Ο πολύπειρος Ισπανός τεχνικός, ο οποίος ..."
-    },
-    {
-     "src": "Sky Sports",
-     "lang": "en",
-     "fan": false,
-     "title": "'It's a real shock' - Merse 'flabbergasted' by Benitez's Ipswich appointment",
-     "url": "https://www.skysports.com/football/news/12040/13629344/rafael-benitez-ipswichs-appointment-of-spaniard-leaves-paul-merson-flabbergasted-in-real-shock",
-     "d": 1798897500000,
-     "text": "Paul Merson was left “flabbergasted” by Ipswich’s shock appointment of Rafael Benitez as their new manager."
-    },
-    {
-     "src": "BBC Sport",
-     "lang": "en",
-     "fan": false,
-     "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
-     "url": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo?at_medium=RSS&at_campaign=rss",
-     "d": 1798903405000,
-     "text": "Mauricio Pochettino believes Manchester United are \"moving in the right direction,\" despite suffering a 4-2 away defeat to Brighton in the Premier League."
     }
    ],
    "at": 1798890930242,
@@ -2882,7 +2862,8 @@
    ],
    "at": 1798900777648,
    "more": 1,
-   "pt": 3
+   "pt": 3,
+   "ap": "ok"
   },
   {
    "id": "1ebbf0p",
@@ -3561,5 +3542,5 @@
    "more": 1
   }
  ],
- "at": 1798904521553
+ "at": 1798904731415
 }
