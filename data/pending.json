@@ -1,35 +1,7 @@
 {
- "at": 1798893510159,
+ "at": 1798894875537,
  "apprOk": true,
  "items": [
-  {
-   "id": "s3e9pf",
-   "kind": "new",
-   "t": "The Athletic: Οι κορυφαίες καλοκαιρινές μεταγραφές της Premier League – Πού βρίσκονται Τζολάκης και Τζόλης",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/the-athletic-oi-koryfaies-kalokairines-metagrafes-tis-premier-league-pou-vriskontai-tzolakis-kai-tzolis",
-    "https://www.metrosport.gr/christos-tzolis-i-megali-anodos-sti-lista-axiologisis-ton-therinon-metagrafon-tis-premier-league-1338884"
-   ],
-   "at": 1798807953952
-  },
-  {
-   "id": "47ezas",
-   "kind": "new",
-   "t": "Πέλικανς - Λέικερς 111-116: Νίκη με... μαγεία Ντόντσιτς",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/nba/2599450/pelikans-leikers-111-116-niki-me-mageia-ntontsits"
-   ],
-   "at": 1798807953952
-  },
   {
    "id": "1nh0pjm",
    "kind": "new",
@@ -1042,14 +1014,11 @@
    "slug": "",
    "src": [
     "Gazzetta",
-    "to10",
-    "Athletiko",
-    "Sportime"
+    "to10"
    ],
    "urls": [
     "https://www.gazzetta.gr/football/premier-league/live-mpraiton-mantsester-gioynaitent-perigrafi-02-01-2027",
-    "https://www.to10.gr/matchcenter/5795598/",
-    "https://www.athletiko.gr/mpraiton-mantsester-gioynaitent-me-enischymeno-skorer-ton-kostoyla-125688"
+    "https://www.to10.gr/matchcenter/5795598/"
    ],
    "at": 1798893510159
   },
@@ -1095,6 +1064,64 @@
     "https://www.sportal.gr/podosfairo/article/pos-o-polemos-sto-iran-borei-na-allaxei-ta-metagrafika-dedomena-sti-super-league"
    ],
    "at": 1798893510159
+  },
+  {
+   "id": "1s5xs0",
+   "kind": "new",
+   "t": "Ηρακλής: Με δύο απουσίες απέναντι στον Άρη",
+   "slug": "",
+   "src": [
+    "Gazzetta",
+    "Metrosport"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/basket-league/2599651/iraklis-me-dyo-apoysies-apenanti-ston-ari",
+    "https://www.metrosport.gr/iraklis-xekinima-sto-2027-me-ntermpi-kontra-ston-ari-1338957"
+   ],
+   "at": 1798894875537
+  },
+  {
+   "id": "1lveujv",
+   "kind": "new",
+   "t": "Alperen Sengun urges Rockets to “grow up” after fourth straight loss",
+   "slug": "",
+   "src": [
+    "Eurohoops",
+    "BasketNews"
+   ],
+   "urls": [
+    "https://www.eurohoops.net/en/nba-news/2058370/alperen-sengun-urges-rockets-to-grow-up-after-fourth-straight-loss/",
+    "https://basketnews.com/news-262275-76ers-knicks-bucks-kelel-ware-trade-interest-four-teams.html"
+   ],
+   "at": 1798894875537
+  },
+  {
+   "id": "1ii69xu",
+   "kind": "new",
+   "t": "Σενάριο επιστροφής του Κουέστα στην Ελλάδα για την Καλαμάτα",
+   "slug": "",
+   "src": [
+    "Enwsi"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899165/podosfairo/senario-epistrofis-tou-kouesta-stin-ellada-gia-tin-kalamata.html"
+   ],
+   "at": 1798894875537
+  },
+  {
+   "id": "szrtx",
+   "kind": "new",
+   "t": "«Η Παρί πιέζει για τον Γιλντίζ – Στα 120 εκατ. ευρώ οι απαιτήσεις της Γιουβέντους» (pic)",
+   "slug": "",
+   "src": [
+    "to10",
+    "Enwsi"
+   ],
+   "urls": [
+    "https://www.to10.gr/podosfero/serie-a/4533115/i-pari-piezi-gia-ton-gilntiz-sta-120-ekat-evro-i-apetisis-tis-giouventous-pic/",
+    "https://www.enwsi.gr/1899163/podosfairo/i-giouvedous-aperripse-protasi-100-ekat-evro-tis-pari-gia-ton-gildiz.html"
+   ],
+   "at": 1798894875537
   }
  ]
 }

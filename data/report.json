@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798894875537,
+   "m": "write",
+   "w": 4,
+   "s": 2,
+   "e": 0
+  },
+  {
    "at": 1798893510159,
    "m": "write",
    "w": 5,
@@ -692,99 +699,75 @@
    "w": 6,
    "s": 8,
    "e": 6
-  },
-  {
-   "at": 1798617672927,
-   "m": "write",
-   "w": 9,
-   "s": 3,
-   "e": 18
   }
  ],
  "last": {
-  "at": 1798893510159,
+  "at": 1798894875537,
   "feeds": {
    "Gazzetta": 47,
-   "to10": 20,
-   "Sportal": 20,
    "Metrosport": 50,
+   "Sportal": 20,
    "Athletiko": 50,
+   "to10": 20,
    "Sportime": 50,
-   "Eurohoops (en)": 20,
-   "Sky Sports (en)": 11,
+   "Eurohoops": 20,
    "Novasports": 50,
+   "Sky Sports (en)": 12,
    "BasketNews (en)": 10,
    "Athletic.gr": 20,
-   "ESPN NBA (en)": 0,
    "RealGM (en)": 31,
-   "Eurohoops": 20,
-   "BBC Sport (en)": 67,
    "90min (en)": 90,
+   "ESPN NBA (en)": 0,
    "Enwsi": 20,
-   "inPAOK": 20,
-   "ΕΡΤ Sports": 35,
+   "BBC Sport (en)": 67,
+   "Eurohoops (en)": 20,
    "Ola Prasina 1908": 10,
+   "ΕΡΤ Sports": 35,
+   "inPAOK": 20,
    "Kingsport": 20
   },
-  "picked": 22,
+  "picked": 17,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "LIVE: Μπράιτον-Μάντσεστερ Γιουνάιτεντ",
-    "src": "Gazzetta, to10, Athletiko, Sportime"
+    "t": "Ηρακλής: Με δύο απουσίες απέναντι στον Άρη",
+    "src": "Gazzetta, Metrosport"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Νέο δημοσίευμα για ΠΑΟΚ και Λαπούχοφ",
-    "src": "Sportal, Athletiko"
+    "t": "Alperen Sengun urges Rockets to “grow up” after fourth straight loss",
+    "src": "Eurohoops, BasketNews"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Αμφίβολη η αναμέτρηση του Άρη με τη Χάποελ Ιερουσαλήμ λόγω της κατάστασης στο Ισραήλ",
-    "src": "to10, Metrosport"
+    "t": "Σενάριο επιστροφής του Κουέστα στην Ελλάδα για την Καλαμάτα",
+    "src": "Enwsi"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Πώς ο πόλεμος στο Ιράν μπορεί να αλλάξει τα μεταγραφικά δεδομένα στη Super League",
-    "src": "Sportal"
-   },
-   {
-    "slug": "aek-toon-raemaekers-ferencvaros-metagrafes",
-    "t": "ΑΕΚ: Στο στόχαστρο ο Τουν Ράμακερς της Φερεντσβάρος",
-    "src": "Sportime"
+    "t": "«Η Παρί πιέζει για τον Γιλντίζ – Στα 120 εκατ. ευρώ οι απαιτήσεις της Γιουβέντους» (pic)",
+    "src": "to10, Enwsi"
    }
   ],
   "skipped": [
    {
-    "t": "Αβέβαιη η διεξαγωγή της αναμέτρησης του Άρη με τη Χάποελ Ιερουσαλήμ λόγω της έντασης στη Μέση Ανατολή",
-    "why": "δέθηκε με το θέμα «EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή» (+2 πηγές)"
+    "t": "The Athletic: Οι κορυφαίες καλοκαιρινές μεταγραφές της Premier League – Πού βρίσκονται Τζολάκης και Τζόλης",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Επιστροφή στην Premier League για τον Μπενίτεθ – Ανέλαβε την Ίπσουιτς",
-    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+2 πηγές)"
-   },
-   {
-    "t": "ΑΕΚ μεταγραφές: Αρέσει στον Νίκολιτς ο Ράμακερς – Ανοιχτή η πόρτα της Φερεντσβάρος!",
-    "why": "ο επιμελητής διόρθωσε: Αναφέρεται ο Νίκολιτς στο άρθρο ενώ δεν υπάρχει στις ΠΗΓΕΣ."
+    "t": "Πέλικανς - Λέικερς 111-116: Νίκη με... μαγεία Ντόντσιτς",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    }
   ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 2,
-  "notSerious": 91,
+  "errors": [],
+  "foreignJoined": 5,
+  "notSerious": 93,
   "foreignOnly": {
-   "candidates": 3,
-   "kept": 0
-  },
-  "wby": {
-   "gemini-3.5-flash": 1,
-   "gemini-flash-lite-latest": 1
+   "candidates": 4,
+   "kept": 1
   },
   "mode": "write",
-  "queue": 76
+  "queue": 78
  },
  "lastReview": {
   "at": 1798893510159,
