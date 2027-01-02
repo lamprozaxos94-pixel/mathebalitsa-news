@@ -1,5 +1,5 @@
 {
- "at": 1798900777648,
+ "at": 1798901222865,
  "apprOk": true,
  "items": [
   {
@@ -814,200 +814,15 @@
    "at": 1798890930242
   },
   {
-   "id": "cqrepl",
-   "kind": "new",
-   "t": "Γουίζαρντς – Σπερς με τα βλέμματα στον τρομερό Γουεμπανιαμά",
-   "slug": "",
-   "src": [
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.athletiko.gr/goyizarnts-spers-me-ta-vlemmata-ston-tromero-goyempaniama-125692"
-   ],
-   "at": 1798890930242
-  },
-  {
-   "id": "e7ho8u",
-   "kind": "new",
-   "t": "Νότιγχαμ Φόρεστ: «Πόρτα» από Ίπσουιτς για Λέιφ Ντέιβις",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15320890/notigxam-forest-porta-apo-ipsouits-gia-leif-nteivis/",
-    "https://www.gazzetta.gr/football/premier-league/2599597/notigham-forest-ohi-tis-ipsoyits-sti-megali-protasi-poy-katethese"
-   ],
-   "at": 1798891273298
-  },
-  {
-   "id": "1pinl39",
-   "kind": "new",
-   "t": "Παπαδόπουλος: «Παντού πρέπει να παίζουμε για τη νίκη»",
-   "slug": "",
-   "src": [
-    "Athletic.gr"
-   ],
-   "urls": [
-    "https://www.athletic.gr/alla-spor/volley/1072121-papadopoulos-pantou-prepei-na-paizoume-gia-ti-niki/"
-   ],
-   "at": 1798891273298
-  },
-  {
-   "id": "10bhiso",
-   "kind": "new",
-   "t": "Βασικός ο Κωστούλας κόντρα στη Γιουνάιτεντ",
-   "slug": "",
-   "src": [
-    "Sportal",
-    "Athletiko"
-   ],
-   "urls": [
-    "https://www.sportal.gr/podosfairo/article/vasikos-o-kostoulas-kontra-sti-giounaitent",
-    "https://www.athletiko.gr/vasikos-o-kostoylas-sto-mpraiton-mantsester-gioynaitent-125895"
-   ],
-   "at": 1798891273298
-  },
-  {
-   "id": "12fcq52",
-   "kind": "new",
-   "t": "Μπράιτον - Μάντσεστερ Γιουνάιτεντ Live 02-01-2027 | Premier League",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "to10"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/premier-league/live-mpraiton-mantsester-gioynaitent-perigrafi-02-01-2027",
-    "https://www.to10.gr/matchcenter/5795598/"
-   ],
-   "at": 1798893510159
-  },
-  {
-   "id": "1s5xs0",
-   "kind": "new",
-   "t": "Ηρακλής: Με δύο απουσίες απέναντι στον Άρη",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "Metrosport"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/basket-league/2599651/iraklis-me-dyo-apoysies-apenanti-ston-ari",
-    "https://www.metrosport.gr/iraklis-xekinima-sto-2027-me-ntermpi-kontra-ston-ari-1338957"
-   ],
-   "at": 1798894875537
-  },
-  {
-   "id": "1skxsc7",
-   "kind": "new",
-   "t": "Η ανασκόπηση του Φουρνιέ: Οι «ερυθρόλευκοι» Peaky Blinders και ο… κ@λ@μπαράς Γουόρντ! (pic)",
-   "slug": "",
-   "src": [
-    "to10",
-    "Eurohoops"
-   ],
-   "urls": [
-    "https://www.to10.gr/basket/euroleague/4533199/i-anaskopisi-tou-fournie-i-erythrolefki-peaky-blinders-ke-o-klbaras-gouornt-pic/",
-    "https://www.eurohoops.net/el/euroleague-el-2/2058375/fournie-i-apithani-anartisi-gia-to-2026-me-feta-choriatiki-ke-peaky-blinders/"
-   ],
-   "at": 1798897109813
-  },
-  {
-   "id": "1z8krw",
-   "kind": "new",
-   "t": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
-   "slug": "",
-   "src": [
-    "RealGM"
-   ],
-   "urls": [
-    "https://basketball.realgm.com/wiretap/289188/Kevin-Durant-On-Rockets-Losing-Streak-I-Hate-Where-We-Are-Right-Now"
-   ],
-   "at": 1798897109813
-  },
-  {
-   "id": "udv7rg",
-   "kind": "new",
-   "t": "ΟΦΗ: Επιστροφή στις προπονήσεις, μπήκαν Θεοδοσουλάκης και Ντίκμαν",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "Athletic.gr"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/superleague/2599663/ofi-epistrofi-stis-proponiseis-mpikan-theodosoylakis-kai-ntikman",
-    "https://www.athletic.gr/ofi/1072128-ofi-proponithikan-kanonika-ntikman-kai-theodosoulakis/"
-   ],
-   "at": 1798897109813
-  },
-  {
-   "id": "1lrarrt",
-   "kind": "new",
-   "t": "Σέλτικς: Δεν βλέπουν… κανέναν ακόμα και χωρίς Τέιτουμ, στο 14-0 το σερί των νικών",
-   "slug": "",
-   "src": [
-    "Eurohoops"
-   ],
-   "urls": [
-    "https://www.eurohoops.net/el/nba-news-el/2058303/seltiks-den-vlepoun-kanenan-akoma-ke-choris-teitoum-sto-14-0-to-seri-ton-nikon/"
-   ],
-   "at": 1798897109813
-  },
-  {
-   "id": "19mp595",
-   "kind": "new",
-   "t": "Μασταντουόνο: Εκτός βασικής ενδεκάδας στη Φιορεντίνα – Τι ισχύει με το σενάριο επιστροφής στη Ρεάλ Μαδρίτης",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15321019/mastantouono-ektos-vasikis-endekadas-sti-fiorentina-ti-isxyei-me-to-senario-epistrofis-sti-real-madritis/"
-   ],
-   "at": 1798898475170
-  },
-  {
-   "id": "6o870w",
-   "kind": "new",
-   "t": "ΑΕΚ: Εκτός μάχης τρεις ενόψει Καρδίτσας",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/basket-league/2599665/aek-ektos-mahis-treis-enopsei-karditsas"
-   ],
-   "at": 1798898475170
-  },
-  {
-   "id": "tdhthm",
-   "kind": "new",
-   "t": "Φιορεντίνα - Λάτσιο Live 02-01-2027 | Serie A",
-   "slug": "",
-   "src": [
-    "Gazzetta",
-    "to10"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/football/seriea/live-fiorentina-latsio-perigrafi-02-01-2027",
-    "https://www.to10.gr/matchcenter/5749804/"
-   ],
-   "at": 1798898475170
-  },
-  {
    "id": "e46n1a",
    "kind": "new",
    "t": "Έξι ευρωπαϊκοί σύλλογοι στο «κυνήγι» του Τετέι!",
    "slug": "",
    "src": [
-    "Ola Prasina 1908",
-    "BasketNews"
+    "Ola Prasina 1908"
    ],
    "urls": [
-    "https://olaprasina1908.gr/%cf%80%ce%bf%ce%b4%cf%8c%cf%83%cf%86%ce%b1%ce%b9%cf%81%ce%bf/exi-evropaikoi-syllogoi-sto-kynigi-tou-tetei/?utm_source=rss&utm_medium=rss&utm_campaign=exi-evropaikoi-syllogoi-sto-kynigi-tou-tetei",
-    "https://basketnews.com/news-262281-east-contender-emerges-as-norman-powell-suitor-trade-package-revealed.html"
+    "https://olaprasina1908.gr/%cf%80%ce%bf%ce%b4%cf%8c%cf%83%cf%86%ce%b1%ce%b9%cf%81%ce%bf/exi-evropaikoi-syllogoi-sto-kynigi-tou-tetei/"
    ],
    "at": 1798900777648
   },

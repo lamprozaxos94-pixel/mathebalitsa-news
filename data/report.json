@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798901222865,
+   "m": "write",
+   "w": 0,
+   "s": 12,
+   "e": 0
+  },
+  {
    "at": 1798900777648,
    "m": "write",
    "w": 9,
@@ -692,159 +699,94 @@
    "w": 6,
    "s": 2,
    "e": 6
-  },
-  {
-   "at": 1798633860438,
-   "m": "write",
-   "w": 7,
-   "s": 5,
-   "e": 6
   }
  ],
  "last": {
-  "at": 1798900777648,
+  "at": 1798901222865,
   "feeds": {
-   "Gazzetta": 47,
-   "Sportal": 20,
    "Metrosport": 50,
-   "to10": 20,
-   "Athletiko": 50,
-   "Novasports": 50,
+   "Gazzetta": 47,
    "Sportime": 50,
-   "Eurohoops (en)": 20,
-   "BasketNews (en)": 10,
+   "Athletiko": 50,
+   "to10": 20,
+   "Sportal": 20,
+   "Eurohoops": 20,
    "Sky Sports (en)": 14,
-   "Athletic.gr": 20,
-   "Enwsi": 20,
-   "RealGM (en)": 31,
    "90min (en)": 90,
    "ESPN NBA (en)": 0,
-   "Eurohoops": 20,
+   "RealGM (en)": 31,
+   "Novasports": 50,
    "BBC Sport (en)": 68,
-   "ΕΡΤ Sports": 35,
-   "Ola Prasina 1908": 10,
+   "Enwsi": 20,
    "inPAOK": 20,
-   "Kingsport": 20
+   "BasketNews (en)": 10,
+   "Ola Prasina 1908": 10,
+   "Eurohoops (en)": 20,
+   "ΕΡΤ Sports": 35,
+   "Kingsport": 20,
+   "Athletic.gr": 20
   },
-  "picked": 30,
-  "written": [
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Έξι ευρωπαϊκοί σύλλογοι στο «κυνήγι» του Τετέι!",
-    "src": "Ola Prasina 1908, BasketNews"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Σκαριόλο: «Μπαίνουμε και βγαίνουμε από το καταφύγιο – Φεύγουμε από το Ισραήλ»",
-    "src": "Novasports, Gazzetta"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Ο Σκαριόλο αποκάλυψε το σχέδιο απομάκρυνσης της Χάποελ Τελ Αβίβ από την εμπόλεμη ζώνη",
-    "src": "Sportal, Athletiko"
-   },
-   {
-    "slug": "(στην ουρά για έλεγχο)",
-    "t": "Μακάμπι Τελ Αβίβ: «Όλοι οι παίκτες και το σταφ βρίσκονται στα σπίτια τους σε προστατευμένους χώρους»",
-    "src": "ΕΡΤ Sports, Sportal"
-   },
-   {
-    "slug": "polemos-sto-iran-kai-metagrafes-super-league",
-    "t": "Πώς ο πόλεμος στο Ιράν μπορεί να επηρεάσει τις μεταγραφές",
-    "src": "Sportal"
-   },
-   {
-    "slug": "alperen-sengun-rokers-maveriks-114-104",
-    "t": "Αλπερέν Σενγκούν: «Πρέπει να μεγαλώσουμε» μετά από τέσσερις σερί ήττες",
-    "src": "Eurohoops"
-   },
-   {
-    "slug": "senario-epistrofis-kouesta-kalamata",
-    "t": "Σενάριο για Κουέστα και Καλαμάτα",
-    "src": "Enwsi"
-   },
-   {
-    "slug": "fenerbahce-maksvytis-rytas-apochorisi",
-    "t": "Τέλος συνεργασίας της Φενέρμπαχτσε με τον Μακσβίτις (ενημέρωση)",
-    "src": "Gazzetta, Athletiko, ΕΡΤ Sports"
-   },
-   {
-    "slug": "sakil-o-nil-giokis-leikers",
-    "t": "Σακίλ Ο’Νιλ: «Έχω ακούσει φήμες για Γιόκιτς στους Λέικερς με Ντόντσιτς» (ενημέρωση)",
-    "src": "Gazzetta, Enwsi, Athletiko, Novasports, Eurohoops"
-   }
-  ],
+  "picked": 27,
+  "written": [],
   "skipped": [
    {
-    "t": "Με γεμάτο PAOK Sports Arena και στόχο την επιστροφή στις νίκες κάνει ποδαρικό στο 2027 ο ΠΑΟΚ",
+    "t": "Γουίζαρντς – Σπερς με τα βλέμματα στον τρομερό Γουεμπανιαμά",
     "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Επίσημο: Εποχή Γκαλμπιάτι στον πάγκο της Μπαρτσελόνα",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Νότιγχαμ Φόρεστ: «Πόρτα» από Ίπσουιτς για Λέιφ Ντέιβις",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Ποδαρικό στο 2027 με τριπλό Goal/Goal και Ενισχυμένο Παρολί στο 5.70 στη Superbet!",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Παπαδόπουλος: «Παντού πρέπει να παίζουμε για τη νίκη»",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Μαρινάκης: «Πιο ισχυρή από ποτέ η δέσμευση για μία ανταγωνιστική Νότιγχαμ σε Αγγλία και Ευρώπη» (pic)",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Βασικός ο Κωστούλας κόντρα στη Γιουνάιτεντ",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Άρης: Με επιστροφές και ερωτηματικά η προετοιμασία για το ντέρμπι με τον Ηρακλή",
-    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
+    "t": "Μπράιτον - Μάντσεστερ Γιουνάιτεντ Live 02-01-2027 | Premier League",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Ακυρώσεις πτήσεων από Αθήνα προς Μέση Ανατολή!",
-    "why": "δέθηκε με το θέμα «EuroLeague: Στον “αέρα” η επιστροφή των αγώνων στο Ισραήλ μετά τις εξελίξεις στη Μέση Ανατολή» (+2 πηγές)"
+    "t": "Ηρακλής: Με δύο απουσίες απέναντι στον Άρη",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Από τον Παναθηναϊκό στην Premier League ο Μπενίτεθ, με συμβόλαιο ως το 2029!",
-    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+2 πηγές)"
+    "t": "Η ανασκόπηση του Φουρνιέ: Οι «ερυθρόλευκοι» Peaky Blinders και ο… κ@λ@μπαράς Γουόρντ! (pic)",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    },
    {
-    "t": "Alperen Sengun urges Rockets to “grow up” after fourth straight loss",
-    "why": "ο επιμελητής διόρθωσε: Λάθη ελληνικών/τυπογραφικά: 'Κაίρι Ίρβινγκ' (ελληνικό/λατινικό 'a'), 'ῥιμπάουντ' (αρχαία δασεία). · Αντιγραμμένες φράσεις από τις πηγές και μη φυσιολογική απόδοση στα ελληνικά."
+    "t": "ΟΦΗ: Επιστροφή στις προπονήσεις, μπήκαν Θεοδοσουλάκης και Ντίκμαν",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
+   },
+   {
+    "t": "Σέλτικς: Δεν βλέπουν… κανέναν ακόμα και χωρίς Τέιτουμ, στο 14-0 το σερί των νικών",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
+   },
+   {
+    "t": "Μασταντουόνο: Εκτός βασικής ενδεκάδας στη Φιορεντίνα – Τι ισχύει με το σενάριο επιστροφής στη Ρεάλ Μαδρίτης",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
+   },
+   {
+    "t": "ΑΕΚ: Εκτός μάχης τρεις ενόψει Καρδίτσας",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
+   },
+   {
+    "t": "Φιορεντίνα - Λάτσιο Live 02-01-2027 | Serie A",
+    "why": "❌ ο ιδιοκτήτης δεν το ήθελε"
    }
   ],
-  "errors": [
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: The operation was aborted due to timeout",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-lite-latest: 503 {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please ",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
-   "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
-  ],
-  "foreignJoined": 5,
-  "notSerious": 114,
+  "errors": [],
+  "foreignJoined": 4,
+  "notSerious": 110,
   "foreignOnly": {
    "candidates": 2,
    "kept": 0
   },
-  "wby": {
-   "gemini-flash-lite-latest": 9,
-   "gemini-3.5-flash": 1
-  },
   "mode": "write",
-  "queue": 74
+  "queue": 62
  },
  "lastReview": {
   "at": 1798900777648,
