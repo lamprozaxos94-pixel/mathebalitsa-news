@@ -1,6 +1,13 @@
 {
  "runs": [
   {
+   "at": 1798912993355,
+   "m": "write",
+   "w": 5,
+   "s": 3,
+   "e": 3
+  },
+  {
    "at": 1798912188226,
    "m": "write",
    "w": 4,
@@ -692,109 +699,97 @@
    "w": 4,
    "s": 9,
    "e": 4
-  },
-  {
-   "at": 1798643034283,
-   "m": "write",
-   "w": 4,
-   "s": 4,
-   "e": 4
   }
  ],
  "last": {
-  "at": 1798912188226,
+  "at": 1798912993355,
   "feeds": {
    "Gazzetta": 49,
-   "Athletic.gr": 20,
    "Metrosport": 50,
    "Athletiko": 50,
-   "Sportal": 20,
-   "Sportime": 50,
    "to10": 20,
+   "Sportime": 50,
+   "Sportal": 20,
    "Novasports": 50,
-   "BasketNews (en)": 10,
    "Eurohoops": 20,
-   "RealGM (en)": 31,
-   "ESPN NBA (en)": 0,
-   "90min (en)": 90,
    "Eurohoops (en)": 20,
+   "Sky Sports (en)": 13,
+   "Athletic.gr": 20,
+   "BasketNews (en)": 10,
+   "90min (en)": 90,
+   "ESPN NBA (en)": 0,
+   "RealGM (en)": 31,
+   "BBC Sport (en)": 65,
    "Enwsi": 20,
-   "BBC Sport (en)": 63,
    "Ola Prasina 1908": 10,
    "inPAOK": 20,
    "Kingsport": 20,
-   "Sky Sports (en)": 13,
    "ΕΡΤ Sports": 35
   },
-  "picked": 45,
+  "picked": 41,
   "written": [
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Premier League: Η Άρσεναλ ξέφυγε στο +7, νέα ανατροπή για τη Λίβερπουλ",
-    "src": "Enwsi, Kingsport, Metrosport, Gazzetta, Sky Sports, BBC Sport"
+    "t": "Τι αναφέρουν οι Τούρκοι για τη συμφωνία ΠΑΟΚ με τη Σαμσουνσπόρ για τον Εντιαγέ",
+    "src": "Enwsi, Athletiko"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Νίκη στο ρελαντί για την πρωταθλήτρια Άρσεναλ",
-    "src": "inPAOK, ΕΡΤ Sports, Sky Sports, BBC Sport"
+    "t": "Ο Νίκο Παζ έριξε «άκυρο» μέσω βιντεοκλήσης στον Μουρίνιο για επιστροφή στην Ρεάλ Μαδρίτης!",
+    "src": "Athletiko"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Αρμάνι Μιλάνο: Ανησυχία με Ράιτ",
-    "src": "Gazzetta, Eurohoops"
+    "t": "Ποδαρικό με επιβλητική νίκη για τον ΠΑΟΚ",
+    "src": "inPAOK, RealGM"
    },
    {
     "slug": "(στην ουρά για έλεγχο)",
-    "t": "Γιουβέντους - Ζάλγκιρις Κάουνας 82-105: Έκανε το πρώτο βήμα",
+    "t": "Μπάγερν Μονάχου - Ουλμ 85-68: Μπήκαν στο 2027 με νίκη οι Βαυαροί",
     "src": "Gazzetta"
+   },
+   {
+    "slug": "panetolikos-leandro-suhr-metagrafi",
+    "t": "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ – Έρχεται στην Ελλάδα για υπογραφές",
+    "src": "to10, Gazzetta"
    }
   ],
   "skipped": [
    {
-    "t": "Λεβάντε – Βαλένθια 0-0: Χωρίς νικητή το «Derbi del Turia»",
-    "why": "δέθηκε με το θέμα «Λεβάντε - Βαλένθια Live 02-01-27» (+2 πηγές)"
+    "t": "EuroLeague: Το buzzer-beater του Βεζένκοβ κόντρα στη Μακάμπι, το πιο τρελό σουτ της χρονιάς",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Σκαριόλο: «Δεν αισθάνομαι κανέναν κίνδυνο» – Το σχέδιο αποχώρησης της Χάποελ από το Ισραήλ",
-    "why": "δέθηκε με το θέμα «Σκαριόλο: «Μπαίνουμε και βγαίνουμε από το καταφύγιο – Φεύγουμε από το Ισραήλ»» (+1 πηγές)"
+    "t": "«Ρίβερ για Ντομίνγκες - Παρακολουθεί τις εξελίξεις και ο Ολυμπιακός!»",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    },
    {
-    "t": "Μπενίτεθ: Φοβερό σκηνικό στο Sky Sports με την επιστροφή του στην Premier League",
-    "why": "δέθηκε με το θέμα «Στην Ίπσουιτς ο Ράφα Μπενίτεθ» (+2 πηγές)"
-   },
-   {
-    "t": "LIVE: Μπόρνμουθ – Άστον Βίλα",
-    "why": "δέθηκε με το θέμα «Live οι «μάχες» της Premier League | Premier League» (+2 πηγές)"
-   },
-   {
-    "t": "Νότιγχαμ Φόρεστ-Φούλαμ 1-0: Νίκησε με Γουίλιαμς, κινδύνευσε με Ντελάπ (highlights)",
-    "why": "δέθηκε με το θέμα «Με Λίβερπουλ - Κόβεντρι, Άρσεναλ - Ίπσουιτς και Νότιγχαμ Φόρεστ - Φούλαμ οι μεταδόσεις της ημέρας» (+2 πηγές)"
-   },
-   {
-    "t": "Μακάμπι Τελ Αβίβ: «Όλοι οι παίκτες και το σταφ βρίσκονται στα σπίτια τους σε προστατευμένους χώρους»",
-    "why": "ευαίσθητο/εκτός θέματος"
+    "t": "Μπαρτσελόνα: Επιστρέφει ο Γιαμάλ",
+    "why": "⌛ 24 ώρες χωρίς απάντηση — παλιό πια"
    }
   ],
   "errors": [
    "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
+   "gemini gemini-flash-latest: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information",
    "gemini gemini-3.5-flash: 429 {\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information"
   ],
-  "foreignJoined": 9,
+  "foreignJoined": 6,
   "notSerious": 103,
   "foreignOnly": {
-   "candidates": 5,
+   "candidates": 4,
    "kept": 0
   },
   "wby": {
+   "gemini-3.5-flash": 1,
    "gemini-flash-lite-latest": 1
   },
   "mode": "write",
   "queue": 63
  },
  "lastReview": {
-  "at": 1798909381366,
-  "pub": 3,
+  "at": 1798912993355,
+  "pub": 1,
   "upd": 0,
-  "q": 59
+  "q": 63
  }
 }

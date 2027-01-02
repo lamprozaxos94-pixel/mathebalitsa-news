@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "slug": "panetolikos-leandro-suhr-metagrafi",
+   "sp": "fb",
+   "tag": "tr",
+   "t": "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ – Έρχεται στην Ελλάδα για υπογραφές",
+   "te": "Panetolikos seal deal for Leandro Suhr",
+   "x": "Ο Παναιτωλικός συμφώνησε για την απόκτηση του Λεάντρο Σουρ, με τον Ουρουγουανό εξτρέμ να αναμένεται στην Ελλάδα για την ολοκλήρωση της μεταγραφής.",
+   "xe": "Panetolikos have agreed to sign Leandro Suhr, with the Uruguayan winger expected in Greece to complete the move.",
+   "kw": [
+    "Παναιτωλικός",
+    "Λεάντρο Σουρ",
+    "Super League",
+    "μεταγραφές"
+   ],
+   "lk": [
+    {
+     "n": "Μεταγραφές Παναιτωλικός",
+     "ne": "Panetolikos Transfers",
+     "h": "/prognostika/metagrafes-super-league#t-παναιτωλικος",
+     "he": "/prognostika/metagrafes-super-league#t-παναιτωλικος"
+    },
+    {
+     "n": "Μεταγραφές Super League",
+     "ne": "Super League Transfers",
+     "h": "/prognostika/metagrafes-super-league",
+     "he": "/prognostika/metagrafes-super-league"
+    },
+    {
+     "n": "Βαθμολογία Super League",
+     "ne": "Super League Standings",
+     "h": "/prognostika/vathmologia-super-league",
+     "he": "/prognostika/vathmologia-super-league"
+    }
+   ],
+   "src": [
+    {
+     "n": "to10",
+     "u": "https://www.to10.gr/podosfero/superleague/4533511/panetolikos-eklise-ton-leantro-sour-erchete-stin-ellada-gia-ypografes/"
+    },
+    {
+     "n": "Gazzetta",
+     "u": "https://www.gazzetta.gr/football/superleague/2599670/panaitolikos-ekleise-ton-leantor-soyr"
+    }
+   ],
+   "srcT": [
+    "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ – Έρχεται στην Ελλάδα για υπογραφές",
+    "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ"
+   ],
+   "teams": [
+    "Παναιτωλικός"
+   ],
+   "keys": [
+    "sl"
+   ],
+   "lg": "Super League",
+   "d": 1798906844000,
+   "up": 1798912993355,
+   "pr": 2,
+   "checked": 1798912993355
+  },
+  {
    "slug": "sto-stoxastro-tis-fiorentina-o-kostas-tsimikas",
    "img": {
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Anfield_Stadium.jpg/1280px-Anfield_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3905,68 +3965,7 @@
    "up": 1798757315371,
    "pr": 2,
    "checked": 1798757315371
-  },
-  {
-   "slug": "pari-sen-zermen-sto-stochastro-o-makalister-tis-liverpoul",
-   "sp": "fb",
-   "tag": "rum",
-   "t": "Παρί Σεν Ζερμέν: Στο στόχαστρο ο ΜακΆλιστερ, παρακολουθεί η Ρεάλ Μαδρίτης",
-   "te": "Paris Saint-Germain: Mac Allister targeted, Real Madrid also monitoring",
-   "x": "Ενδιαφέρον για την απόκτηση του Αλέξις ΜακΆλιστερ από τη Λίβερπουλ φέρεται να εκδηλώνει η Παρί Σεν Ζερμέν, ενώ την περίπτωσή του παρακολουθεί και η Ρεάλ Μαδρίτης.",
-   "xe": "Paris Saint-Germain are reportedly interested in Liverpool midfielder Alexis Mac Allister, with Real Madrid also monitoring the situation.",
-   "kw": [
-    "Παρί Σεν Ζερμέν",
-    "Ρεάλ Μαδρίτης",
-    "Λίβερπουλ",
-    "Αλέξις ΜακΆλιστερ",
-    "μεταγραφές"
-   ],
-   "lk": [
-    {
-     "n": "Μεταγραφές Παρί Σεν Ζερμέν",
-     "ne": "Paris Saint-Germain Transfers",
-     "h": "/prognostika/metagrafes-ligue-1#t-παρι-σεν-ζερμεν",
-     "he": "/predictions/transfers-ligue-1#t-paris-saint-germain"
-    },
-    {
-     "n": "Μεταγραφές Ρεάλ Μαδρίτης",
-     "ne": "Real Madrid Transfers",
-     "h": "/prognostika/metagrafes-la-liga#t-ρεαλ-μαδριτης",
-     "he": "/predictions/transfers-la-liga#t-real-madrid"
-    },
-    {
-     "n": "Μεταγραφές Λίβερπουλ",
-     "ne": "Liverpool Transfers",
-     "h": "/prognostika/metagrafes-premier-league#t-λιβερπουλ",
-     "he": "/predictions/transfers-premier-league#t-liverpool"
-    }
-   ],
-   "src": [
-    {
-     "n": "Novasports",
-     "u": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15318949/pari-sen-zermen-thelei-ton-makalister-apo-ti-liverpoul/"
-    }
-   ],
-   "srcT": [
-    "Παρί Σεν Ζερμέν: Θέλει τον ΜακΆλιστερ από τη Λίβερπουλ!"
-   ],
-   "teams": [
-    "Ρεάλ Μαδρίτης",
-    "Παρί Σεν Ζερμέν",
-    "Ρεάλ Μαδρίτης",
-    "Λίβερπουλ"
-   ],
-   "keys": [
-    "bk_eu",
-    "l1",
-    "ll"
-   ],
-   "lg": "Ευρωλίγκα",
-   "d": 1798736905000,
-   "up": 1798747271622,
-   "pr": 1,
-   "checked": 1798747271622
   }
  ],
- "at": 1798912188226
+ "at": 1798912993355
 }

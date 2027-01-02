@@ -1,35 +1,7 @@
 {
- "at": 1798912188226,
- "apprOk": false,
+ "at": 1798912993355,
+ "apprOk": true,
  "items": [
-  {
-   "id": "1ixtx3p",
-   "kind": "new",
-   "t": "EuroLeague: Το buzzer-beater του Βεζένκοβ κόντρα στη Μακάμπι, το πιο τρελό σουτ της χρονιάς",
-   "slug": "",
-   "src": [
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599539/euroleague-buzzer-beater-toy-bezenkob-kontra-sti-makampi-pio-trelo"
-   ],
-   "at": 1798826473444
-  },
-  {
-   "id": "1uch80l",
-   "kind": "new",
-   "t": "«Ρίβερ για Ντομίνγκες - Παρακολουθεί τις εξελίξεις και ο Ολυμπιακός!»",
-   "slug": "",
-   "src": [
-    "Novasports",
-    "ΕΡΤ Sports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319962/river-gia-ntomingkes-parakolouthei-tis-ekselikseis-kai-o-olympiakos/",
-    "https://www.ertsports.gr/super-league/olympiakos-parakolouthei-tis-ekselikseis-gyro-apo-ton-nikolas-ntomingkes/"
-   ],
-   "at": 1798826473444
-  },
   {
    "id": "19wvqd0",
    "kind": "upd",
@@ -43,19 +15,6 @@
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319969/ntreimont-gkrin-lempron-tzeims-to-paraskinio-tis-piesis-stous-siksers-kai-i-stasi-ton-ouizarnts/",
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15319936/to-antio-tou-stiv-ker-ston-ntreimont-gkrin/",
     "https://www.novasports.gr/sport/mpasket/event/nba/article/15320135/kari-se-ntreimont-gkrin-to-no-23-ton-ouoriors-tha-einai-athanato/"
-   ],
-   "at": 1798826473444
-  },
-  {
-   "id": "hudog3",
-   "kind": "new",
-   "t": "Μπαρτσελόνα: Επιστρέφει ο Γιαμάλ",
-   "slug": "",
-   "src": [
-    "Novasports"
-   ],
-   "urls": [
-    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15320051/mpartselona-epistrefei-o-giamal/"
    ],
    "at": 1798826473444
   },
@@ -286,13 +245,11 @@
    "slug": "",
    "src": [
     "Athletiko",
-    "Novasports",
-    "ΕΡΤ Sports"
+    "Novasports"
    ],
    "urls": [
     "https://www.athletiko.gr/levante-valenthia-live-02-01-27-125839",
-    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15321541/levante-valenthia-0-0-xoris-nikiti-to-derbi-del-turia/",
-    "https://www.ertsports.gr/podosfairo/la-liga/xoris-nikiti-to-ntermpi-tis-valenthia/"
+    "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15321541/levante-valenthia-0-0-xoris-nikiti-to-derbi-del-turia/"
    ],
    "at": 1798873269746
   },
@@ -411,9 +368,7 @@
    "slug": "",
    "src": [
     "Athletiko",
-    "to10",
-    "Novasports",
-    "Sky Sports"
+    "to10"
    ],
    "urls": [
     "https://www.athletiko.gr/notighcham-forest-foulam-live-02-01-27-125833",
@@ -540,8 +495,7 @@
     "to10",
     "Athletiko",
     "Enwsi",
-    "Novasports",
-    "Gazzetta"
+    "Novasports"
    ],
    "urls": [
     "https://www.athletic.gr/europe-football/1072133-epistrofi-stin-premier-league-gia-ton-mpeniteth-anakoinothike-apo-tin/",
@@ -657,8 +611,7 @@
    "slug": "",
    "src": [
     "Gazzetta",
-    "Athletiko",
-    "to10"
+    "Athletiko"
    ],
    "urls": [
     "https://www.gazzetta.gr/football/premier-league/live-oi-mahes-tis-premier-league-02-01-2027",
@@ -823,21 +776,6 @@
    "at": 1798909381366
   },
   {
-   "id": "16qdm0i",
-   "kind": "new",
-   "t": "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ – Έρχεται στην Ελλάδα για υπογραφές",
-   "slug": "",
-   "src": [
-    "to10",
-    "Gazzetta"
-   ],
-   "urls": [
-    "https://www.to10.gr/podosfero/superleague/4533511/panetolikos-eklise-ton-leantro-sour-erchete-stin-ellada-gia-ypografes/",
-    "https://www.gazzetta.gr/football/superleague/2599670/panaitolikos-ekleise-ton-leantor-soyr"
-   ],
-   "at": 1798909381366
-  },
-  {
    "id": "npqp4v",
    "kind": "new",
    "t": "Φενέρμπαχτσε - Γαλατάσαραϊ 93-80: Πήραν το ντέρμπι οι γηπεδούχοι",
@@ -876,9 +814,7 @@
     "Enwsi",
     "Kingsport",
     "Metrosport",
-    "Gazzetta",
-    "Sky Sports",
-    "BBC Sport"
+    "Gazzetta"
    ],
    "urls": [
     "https://www.enwsi.gr/1899270/podosfairo/premier-league-i-arsenal-xefyge-sto-7-nea-anatropi-gia-ti-liverpoul.html",
@@ -894,14 +830,11 @@
    "slug": "",
    "src": [
     "inPAOK",
-    "ΕΡΤ Sports",
-    "Sky Sports",
-    "BBC Sport"
+    "ΕΡΤ Sports"
    ],
    "urls": [
     "https://inpaok.com/928661/niki-sto-relanti-gia-tin-protathlitria-arsenal/",
-    "https://www.ertsports.gr/podosfairo/premier-league/niki-sto-relanti-gia-tin-protathlitria-arsenal-isopalia-me-8-gkol-sto-londino-gia-mprentfornt-kai-kristal-palas/",
-    "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630"
+    "https://www.ertsports.gr/podosfairo/premier-league/niki-sto-relanti-gia-tin-protathlitria-arsenal-isopalia-me-8-gkol-sto-londino-gia-mprentfornt-kai-kristal-palas/"
    ],
    "at": 1798912188226
   },
@@ -911,12 +844,10 @@
    "t": "Αρμάνι Μιλάνο: Ανησυχία με Ράιτ",
    "slug": "",
    "src": [
-    "Gazzetta",
-    "Eurohoops"
+    "Gazzetta"
    ],
    "urls": [
-    "https://www.gazzetta.gr/basketball/euroleague/2599710/armani-milano-anisyhia-me-rait",
-    "https://www.eurohoops.net/en/euroleague/2058426/kyle-allman-sidelined-with-hamstring-injury/"
+    "https://www.gazzetta.gr/basketball/euroleague/2599710/armani-milano-anisyhia-me-rait"
    ],
    "at": 1798912188226
   },
@@ -932,6 +863,62 @@
     "https://www.gazzetta.gr/basketball/mpasket-lithoyania/2599698/gioybentoys-zalgkiris-kaoynas-82-105-ekane-proto-bima"
    ],
    "at": 1798912188226
+  },
+  {
+   "id": "14wt8w3",
+   "kind": "new",
+   "t": "Τι αναφέρουν οι Τούρκοι για τη συμφωνία ΠΑΟΚ με τη Σαμσουνσπόρ για τον Εντιαγέ",
+   "slug": "",
+   "src": [
+    "Enwsi",
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.enwsi.gr/1899251/podosfairo/ti-anaferoun-oi-tourkoi-gia-ti-symfonia-paok-me-ti-samsounspor-gia-ton-ediage.html",
+    "https://www.athletiko.gr/oi-toyrkoi-apokalypsan-toys-oroys-tis-symfonias-toy-paok-me-ti-samsoynspor-gia-ton-entiage-125915"
+   ],
+   "at": 1798912993355
+  },
+  {
+   "id": "1spvwd3",
+   "kind": "new",
+   "t": "Ο Νίκο Παζ έριξε «άκυρο» μέσω βιντεοκλήσης στον Μουρίνιο για επιστροφή στην Ρεάλ Μαδρίτης!",
+   "slug": "",
+   "src": [
+    "Athletiko"
+   ],
+   "urls": [
+    "https://www.athletiko.gr/o-niko-paz-erixe-akyro-ston-moyrinio-gia-epistrofi-stin-real-madritis-meso-vinteoklisis-125925"
+   ],
+   "at": 1798912993355
+  },
+  {
+   "id": "xfjtzc",
+   "kind": "new",
+   "t": "Ποδαρικό με επιβλητική νίκη για τον ΠΑΟΚ",
+   "slug": "",
+   "src": [
+    "inPAOK",
+    "RealGM"
+   ],
+   "urls": [
+    "https://inpaok.com/928667/podariko-me-epivlitiki-niki-gia-ton-paok/",
+    "https://basketball.realgm.com/wiretap/289189/Karim-Lopez-Out-For-Season-After-Hamstring-Surgery;-Richie-Saunders-Set-To-Make-Grizzlies-Debut"
+   ],
+   "at": 1798912993355
+  },
+  {
+   "id": "1mv5380",
+   "kind": "new",
+   "t": "Μπάγερν Μονάχου - Ουλμ 85-68: Μπήκαν στο 2027 με νίκη οι Βαυαροί",
+   "slug": "",
+   "src": [
+    "Gazzetta"
+   ],
+   "urls": [
+    "https://www.gazzetta.gr/basketball/mpasket-germania/2599689/mpagern-monahoy-oylm-85-68-mpikan-sto-2027-me-niki-oi-bayaroi"
+   ],
+   "at": 1798912993355
   }
  ]
 }

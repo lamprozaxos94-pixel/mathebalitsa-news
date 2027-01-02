@@ -1,6 +1,22 @@
 {
- "at": 1798912188226,
+ "at": 1798912993355,
  "items": [
+  {
+   "slug": "panetolikos-leandro-suhr-metagrafi",
+   "up": 1798912993355,
+   "mod": null,
+   "sp": "fb",
+   "tag": "tr",
+   "link": "https://mathebalitsa.gr/eidiseis/panetolikos-leandro-suhr-metagrafi",
+   "img": {
+    "pt": "https://mathebalitsa.gr/.netlify/functions/og-image?news=panetolikos-leandro-suhr-metagrafi&f=pt",
+    "sq": "https://mathebalitsa.gr/.netlify/functions/og-image?news=panetolikos-leandro-suhr-metagrafi&f=sq",
+    "og": "https://mathebalitsa.gr/.netlify/functions/og-image?news=panetolikos-leandro-suhr-metagrafi&f=og"
+   },
+   "text": "Παναιτωλικός: Έκλεισε τον Λεάντρο Σουρ – Έρχεται στην Ελλάδα για υπογραφές\n\nΟ Παναιτωλικός συμφώνησε για την απόκτηση του Λεάντρο Σουρ, με τον Ουρουγουανό εξτρέμ να αναμένεται στην Ελλάδα για την ολοκλήρωση της\n\n👉 Όλο το άρθρο: https://mathebalitsa.gr/eidiseis/panetolikos-leandro-suhr-metagrafi\n#Παναιτωλικός #ΜάθεΜπαλίτσα",
+   "textEn": "Panetolikos seal deal for Leandro Suhr\n\n👉 https://mathebalitsa.gr/en/news/panetolikos-leandro-suhr-metagrafi",
+   "credit": ""
+  },
   {
    "slug": "sto-stoxastro-tis-fiorentina-o-kostas-tsimikas",
    "up": 1798909381366,
@@ -624,22 +640,6 @@
    "text": "Σενάρια για ΝτεΡόζαν: Σπερς ή Μπακς του Γιάννη;\n\nΟ Ντεμάρ ΝτεΡόζαν φέρεται να απασχολεί τους Σαν Αντόνιο Σπερς και τους Μαϊάμι Χιτ του Γιάννη Αντετοκούνμπο, βάσει ρεπορτάζ του Κρις\n\n👉 Όλο το άρθρο: https://mathebalitsa.gr/eidiseis/senaria-gia-nterozan-sper-h-mpaks-gianni\n#ΣανΑντόνιοΣπερς #ΝτένβερΝάγκετς #ΜάθεΜπαλίτσα",
    "textEn": "Rumors for DeRozan: Spurs or Giannis Bucks?\n\n👉 https://mathebalitsa.gr/en/news/senaria-gia-nterozan-sper-h-mpaks-gianni",
    "credit": "Φωτ.: Larry D. Moore / Wikimedia (CC BY 4.0)"
-  },
-  {
-   "slug": "nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-   "up": 1798803912783,
-   "mod": 1798832887577,
-   "sp": "bk",
-   "tag": "rum",
-   "link": "https://mathebalitsa.gr/eidiseis/nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-   "img": {
-    "pt": "https://mathebalitsa.gr/.netlify/functions/og-image?news=nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards&f=pt",
-    "sq": "https://mathebalitsa.gr/.netlify/functions/og-image?news=nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards&f=sq",
-    "og": "https://mathebalitsa.gr/.netlify/functions/og-image?news=nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards&f=og"
-   },
-   "text": "Τρίσταν Βούκσεβιτς: Θα μπορούσε να παίξει στην Ελλάδα;\n\nΟ Τρίσταν Βούκσεβιτς έμεινε ελεύθερος από τους Ουάσινγκτον Γουίζαρντς και το όνομα του 23χρονου ψηλού εξετάζεται ως πιθανότητα για τις ελληνικές\n\n👉 Όλο το άρθρο: https://mathebalitsa.gr/eidiseis/nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards\n#ΓκόλντενΣτέιτΟυόριορς #ΟυάσινγκτονΓουίζαρντς #ΜάθεΜπαλίτσα",
-   "textEn": "Tristan Vukcevic: Could he play in Greece?\n\n👉 https://mathebalitsa.gr/en/news/nba-apodesmeftike-o-tristan-vouksevits-apo-tous-wizards",
-   "credit": "Φωτ.: Gregory Varnum / Wikimedia (CC BY-SA 4.0)"
   }
  ]
 }
